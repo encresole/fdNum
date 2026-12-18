@@ -49,7 +49,7 @@
       <p><%= course.institution %> · <%= course.region %></p>
     </div>
     <% if(course.url){ %>
-      <a href="<%= course.url %>" aria-label="Consulter la fiche de la formation <%= course.title %>">Consulter ↗</a>
+      <a class="btn small outline" href="<%= course.url %>" aria-label="Consulter la fiche de la formation <%= course.title %>">Consulter ↗</a>
     <% } %>
   </article>
 <% } %>

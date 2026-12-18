@@ -76,6 +76,27 @@ footer {
     }
   }
 
+  .social {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    min-height: 44px;
+    font-weight: bold;
+
+    span {
+      transition: transform var(--speed);
+    }
+
+    &:is(:hover, :focus-visible) {
+      color: var(--gold);
+      text-decoration: none;
+
+      span {
+        transform: translate(3px, -3px);
+      }
+    }
+  }
+
   @media (max-width: 900px) {
     nav {
       grid-template-columns: repeat(2, 1fr);

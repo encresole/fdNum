@@ -1,15 +1,16 @@
 .structure-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
-  column-gap: var(--gap);
+  gap: 12px;
   margin-top: 24px;
 
   a {
-    padding-block: 14px;
-    border-top: 1px solid var(--line);
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
 
     &:hover {
-      text-decoration: underline;
+      border-color: var(--gold);
     }
   }
 }
@@ -118,9 +119,6 @@ form[action='/annuaire'] {
     margin: 6px 0 0;
   }
 
-  a:hover {
-    text-decoration: underline;
-  }
 }
 
 @media (max-width: 840px) {

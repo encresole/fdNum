@@ -234,7 +234,32 @@ async function check(browser, width, height, javaScriptEnabled = true) {
     assert.ok(await page.locator('a[href="/annuaire"]:visible').count());
   }
   await directory(page);
+  if (javaScriptEnabled && (width === 1440 || touch)) {
+    await visit(page, '/annuaire');
+    const profile = page.locator('.profile').first();
+    await profile.hover();
+    await profile.evaluate(async (el) => {
+      await Promise.all(el.getAnimations({ subtree: true }).map((a) => a.finished));
+    });
+    const frame = await profile.boundingBox();
+    const badge = await profile.locator('span').boundingBox();
+    const arrow = await profile.locator('svg').boundingBox();
+    assert.ok(badge.x >= frame.x + 8);
+    assert.ok(arrow.x + arrow.width <= frame.x + frame.width - 8);
+  }
   await visit(page, '/formations');
+  if (width === 1440) {
+    const button = page.locator('form button');
+    await button.hover({ position: { x: 20, y: 12 } });
+    await page.waitForFunction(() =>
+      getComputedStyle(document.querySelector('form button')).backgroundImage.includes('radial-gradient'),
+    );
+    await page.locator('footer a[href="/contact"]').click();
+    await page.waitForURL('**/contact');
+    await page.goBack();
+    await page.waitForURL('**/formations');
+    assert.equal(await page.evaluate(() => scrollY), 0);
+  }
   await page.locator('[name=level]').selectOption('M1');
   await page.locator('form button').click();
   await page.locator('svg a[aria-label^="Corse"]').click();

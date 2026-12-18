@@ -27,11 +27,6 @@
       <div>
         <strong>Contact</strong>
         <a href="/contact">Contacter la FDNum</a>
-        <% if(linkedinUrl){ %>
-          <a href="<%= linkedinUrl %>">LinkedIn ↗</a>
-        <% }else{ %>
-          <small>LinkedIn · Lien à confirmer</small>
-        <% } %>
       </div>
     </nav>
     <div class="footer-base">
@@ -41,6 +36,11 @@
     <div class="footer-base">
       <small>Prototype FDNum · Contenus de démonstration</small>
       <a href="/contact#mentions">Mentions et confidentialité</a>
+      <% if(linkedinUrl){ %>
+        <a class="social" href="<%= linkedinUrl %>"><span aria-hidden="true">↗</span> LinkedIn</a>
+      <% }else{ %>
+        <small>LinkedIn · Lien à confirmer</small>
+      <% } %>
     </div>
   </div>
 </footer>

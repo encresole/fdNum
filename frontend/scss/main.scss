@@ -2,6 +2,7 @@
 @use 'spotlight';
 @use 'footer';
 @use 'catalog';
+@use 'motion';
 $ink: #102a4c;
 $gold: #cda887;
 $line: #d9dee7;
@@ -42,7 +43,7 @@ $duration: 240ms;
   }
 
   .btn:not(.outline):hover {
-    background: var(--gold);
+    background-color: white;
   }
 
   .profile:hover span {
@@ -125,7 +126,7 @@ p {
   font-weight: 700;
   font-size: 1rem;
   transition:
-    background var(--speed),
+    background-color var(--speed),
     transform var(--speed);
 }
 .btn {
@@ -156,13 +157,16 @@ p {
 .profile svg {
   transition: transform var(--speed);
 }
+.text:has(svg) {
+  padding: 5px 6px;
+}
 .text:hover svg,
 .btn:not(.outline):hover svg,
 .profile:hover svg {
   transform: translateX(4px);
 }
 .text:hover,
-article a:hover,
+article a:not(.btn):hover,
 footer a:hover,
 .crumb:hover {
   text-decoration: underline;
@@ -387,11 +391,18 @@ footer strong {
     gap: 130px;
   }
 }
+.profile {
+  padding-inline: clamp(12px, 1.4vw, 20px);
+  border-radius: var(--radius);
+}
 .profile span {
   white-space: nowrap;
   flex: none;
   background: var(--wash);
-  padding: 16px;
+  display: grid;
+  place-items: center;
+  width: 3.25em;
+  aspect-ratio: 1;
   font-weight: bold;
   border-radius: 50%;
 }
