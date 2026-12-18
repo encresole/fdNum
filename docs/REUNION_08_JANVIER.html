@@ -1,0 +1,96 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>FDNum — Réunion du 8 janvier 2027</title>
+<style>
+@page {size:A4;margin:0}
+@font-face{font-family:Lato;src:url(../node_modules/@fontsource/lato/files/lato-latin-400-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:700;src:url(../node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2)}
+*{box-sizing:border-box}
+body{margin:0;color:#102a4c;background:#d9dee7;font:11pt/1.44 Lato,Arial,sans-serif}
+section{width:210mm;height:296mm;position:relative;background:white;margin:auto;padding:16mm 18mm;break-after:page}
+section:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;font-size:10pt}
+header{border-bottom:2px solid #cda887;padding-bottom:12px}
+footer{position:absolute;bottom:13mm;left:18mm;right:18mm;border-top:1px solid #d9dee7;padding-top:10px}
+img{width:135px}
+h1,h2{font-family:Montserrat;line-height:1.15}
+h1{font-size:24pt;margin:25px 0 16px;letter-spacing:-.7px}
+h2{font-size:14pt;margin:22px 0 8px}
+p,ul,ol{margin:8px 0}
+li{margin:5px 0}
+ul,ol{padding-left:22px}
+aside{background:#102a4c;color:white;border-left:5px solid #cda887;padding:15px 18px;margin:15px 0}
+table{border-collapse:collapse;width:100%;font-size:10.4pt}
+td,th{text-align:left;vertical-align:top;padding:9px;border-bottom:1px solid #d9dee7}
+th{background:#edf0f5}
+td:first-child{width:23%;font-weight:bold}
+a{color:inherit;text-underline-offset:2px}
+small{display:block;font-size:9.5pt;margin-top:12px}
+</style>
+<section><header><img src="../public/logos/fdnum.svg" alt="FDNum">Stage L3 · Document de travail</header><footer>Réunion du 8 janvier 2027 · JJ417 <span>01 / 04</span></footer>
+<h1>Cahier des charges du site FDNum</h1>
+<p>Document de travail pour la réunion du vendredi 8 janvier 2027 à 16 h 30, salle JJ417. Préparation de Jonathan, stage de licence 3.</p>
+<aside>Objectif proposé — Permettre à un étudiant de choisir une formation, à un doctorant de trouver une équipe et à la Fédération de publier ses informations sans dépendre du développeur après le stage.</aside>
+<h2>Parcours à garantir au lancement</h2>
+<table><tr><th>Public</th><th>Parcours attendu</th><th>Critère de réussite</th></tr>
+<tr><td>Étudiant</td><td>Choisir un niveau et une région sur la carte ou dans la liste.</td><td>Les deux entrées donnent les mêmes résultats. Le lien du diplôme est visible si disponible.</td></tr>
+<tr><td>Doctorant</td><td>Rechercher un membre par nom, thème ou laboratoire.</td><td>Une recherche sans accents retrouve la fiche et ses rattachements.</td></tr>
+<tr><td>Chercheur</td><td>Consulter la veille, une thèse et les appels ouverts.</td><td>Les sources sont identifiées et les échéances passées quittent l’agenda.</td></tr>
+<tr><td>Visiteur</td><td>Comprendre les missions, trouver un contact et savoir comment adhérer.</td><td>Un responsable valide les textes et teste la prise de contact.</td></tr>
+<tr><td>Équipe éditoriale</td><td>Créer un événement, le faire relire puis le publier.</td><td>Un éditeur réalise le parcours sans modifier de fichier.</td></tr></table>
+<h2>Point de départ</h2>
+<p>Le prototype contient 103 fiches de membres, 99 entrées de formation, 40 sources de veille et 138 notices bibliographiques. Ces volumes décrivent les données disponibles. Les rattachements et les liens restent à vérifier.</p>
+<p>La carte, les filtres et les pages sont déjà démontrables. Le site utilise encore des fichiers JSON. L’administration éditoriale reste à construire et les annonces de démonstration à remplacer.</p>
+<h2>À différer sauf besoin prioritaire</h2>
+<p>Espace privé, paiement, newsletter, synchronisation HAL et version anglaise. Chaque option demande un responsable et du temps de maintenance.</p>
+</section>
+<section><header><img src="../public/logos/fdnum.svg" alt="FDNum">Stage L3 · Document de travail</header><footer>Réunion du 8 janvier 2027 · JJ417 <span>02 / 04</span></footer>
+<h1>Quel abonnement WordPress choisir ?</h1>
+<aside>Demander d’abord à la DSI si elle propose déjà un WordPress administré. À défaut, tester WordPress.com Personnel pour une première version. Retenir Business si l’équipe veut une restauration intégrée en un clic et des sauvegardes en temps réel.</aside>
+<h2>Budget indicatif en euros</h2>
+<table><tr><th>Solution</th><th>Coût annuel</th><th>Dans quel cas la retenir ?</th></tr>
+<tr><td>WordPress institutionnel</td><td>À demander à la DSI</td><td>Si l’université assure l’hébergement, les mises à jour et les sauvegardes, et accepte les outils d’annuaire.</td></tr>
+<tr><td>Personnel</td><td>4 € × 12 = 48 €</td><td>Pour démarrer avec des extensions. Vérifier la compatibilité des filtres, de la carte et de l’import des données.</td></tr>
+<tr><td>Premium</td><td>8 € × 12 = 96 €</td><td>À envisager pour des besoins vidéo ou graphiques identifiés. Aucun besoin prioritaire ne justifie encore ce palier.</td></tr>
+<tr><td>Business</td><td>25 € × 12 = 300 €</td><td>Pour faciliter la restauration du site et bénéficier d’une assistance prioritaire. Surcoût de 252 € par an par rapport à Personnel.</td></tr></table>
+<small>Base de calcul tirée des <a href="https://wordpress.com/fr/pricing/">tarifs WordPress.com</a> avec paiement annuel. Relever le prix final, les taxes et le renouvellement avant commande. Chiffrer séparément domaine après la première année, messagerie, licences et maintenance. Voir la <a href="https://wordpress.com/fr/support/com-vs-org/">différence entre WordPress.com et WordPress auto-hébergé</a>.</small>
+<h2>Ce que le passage à WordPress implique</h2>
+<p>Le prototype fonctionne sous Node.js avec Express et EJS. Un abonnement ne le convertit pas. Il faudrait reprendre la charte dans un thème, créer les types de contenus, importer les données puis reconstruire la recherche et la carte.</p>
+<p><b>Essai proposé avant achat.</b> Importer dix fiches et cinq formations dans un environnement de test. Corriger une fiche, filtrer par région, publier un événement et restaurer une version antérieure. Consigner les licences requises et les limites rencontrées.</p>
+<p>Si WordPress reste facultatif, comparer ce travail au coût d’ajout d’une administration au prototype actuel. Prévoir dans les deux cas un compte et un domaine détenus par la structure responsable.</p>
+</section>
+<section><header><img src="../public/logos/fdnum.svg" alt="FDNum">Stage L3 · Document de travail</header><footer>Réunion du 8 janvier 2027 · JJ417 <span>03 / 04</span></footer>
+<h1>Organisation et validation du site</h1>
+<h2>Qui met à jour quoi ?</h2>
+<table><tr><th>Contenus</th><th>Responsable proposé</th><th>Fréquence proposée</th></tr>
+<tr><td>Annuaire</td><td>Référent de chaque laboratoire</td><td>À chaque correction et une fois par semestre</td></tr>
+<tr><td>Formations</td><td>Responsables pédagogiques</td><td>Avant chaque campagne de candidatures</td></tr>
+<tr><td>Agenda</td><td>Équipe de communication</td><td>Chaque semaine et en cas de changement</td></tr>
+<tr><td>Veille et ouvrages</td><td>Binôme doctorant et enseignant</td><td>Sélection mensuelle et contrôle trimestriel des liens</td></tr></table>
+<h2>Comment améliorer la veille et la bibliographie ?</h2>
+<ol><li>Contrôler un premier lot de dix sources françaises et européennes. Noter l’organisme, le périmètre, le lien officiel, la date de contrôle et le responsable.</li>
+<li>Comparer les ouvrages au <a href="https://www.sudoc.abes.fr/">Sudoc</a> et les thèses à <a href="https://theses.fr/">theses.fr</a>. Rapprocher les doublons par auteur, titre et année en conservant les éditions distinctes.</li>
+<li>Repérer les thèmes peu couverts. Tester une sélection sur l’IA en santé avec les publications de la <a href="https://www.cnil.fr/">CNIL</a> et les textes européens sur <a href="https://eur-lex.europa.eu/">EUR-Lex</a>. Distinguer textes, décisions et commentaires.</li></ol>
+<h2>Conditions de mise en ligne proposées</h2>
+<ul><li>Valider les fiches nominatives, les modalités de correction, les droits sur les visuels, les mentions du site et le contact avec le responsable de publication.</li>
+<li>Tester sur téléphone et ordinateur, au clavier, avec zoom à 200 % et animations réduites. Rendre les formations accessibles sans utiliser la carte.</li>
+<li>Prévoir comptes individuels, droits par rôle, double authentification des administrateurs, sauvegardes et essai de restauration.</li>
+<li>Retirer les exemples, vérifier les liens et remettre à l’équipe un guide de publication, un export des données et la procédure de reprise.</li></ul>
+<aside>Livraison proposée en trois étapes — Valider les parcours et le budget, tester l’édition avec deux utilisateurs, puis ouvrir le site après une dernière relecture collective.</aside>
+</section>
+<section><header><img src="../public/logos/fdnum.svg" alt="FDNum">Stage L3 · Document de travail</header><footer>Réunion du 8 janvier 2027 · JJ417 <span>04 / 04</span></footer>
+<h1>Réunion du 8 janvier</h1>
+<h2>Décisions à obtenir</h2>
+<ol><li>La note évoque une association créée en 2020. S’agit-il de relancer cette structure ou de créer une nouvelle association ? Qui possède les statuts et le numéro RNA ?</li>
+<li>WordPress est-il imposé ? Qui peut consulter la DSI et quel est le plafond annuel, renouvellement compris ?</li>
+<li>Qui détient le domaine, paie les factures, administre le site et valide les publications après le stage ?</li>
+<li>Quelles rubriques doivent être prêtes pour le lancement ? À quelle date et avec quels contenus officiels ?</li>
+<li>Qui valide les fiches des membres, les partenariats, les coordonnées de contact et les modalités d’adhésion ?</li></ol>
+<h2>Premières démarches associatives</h2>
+<p><b>Si la structure existe</b>, retrouver le récépissé, la publication au JOAFE, les statuts et les derniers procès-verbaux. Vérifier les mandats et les règles de convocation. Pour le régime général, les <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34797">changements d’administration concernés</a> doivent être déclarés dans les trois mois.</p>
+<p><b>Si une création est retenue</b>, définir le nom, l’objet, le siège, les catégories de membres et les règles de décision. Préparer les statuts signés, le procès-verbal constitutif et la liste des dirigeants. Effectuer la <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1119">déclaration initiale</a>, puis vérifier la publication au JOAFE et archiver les justificatifs.</p>
+<h2>Trois idées pour attirer étudiants et doctorants</h2>
+<ul><li><b>Mon mémoire en trois minutes.</b> Un étudiant présente sa question et reçoit les conseils d’un doctorant. Publier les sujets et lectures recommandées.</li>
+<li><b>Clinique de veille.</b> Chaque mois, un binôme commente une décision récente et produit une fiche relue par un enseignant.</li>
+<li><b>Concours de plaidoirie.</b> Tester un cas fictif sur les données de santé avec deux équipes et un jury interuniversitaire.</li></ul>
+<aside>4 février 2027 · Toulouse Capitole — Colloque sur l’IA et la santé mentale. Confirmer l’heure du départ d’Albi et l’aide attendue. Pour le compte rendu, relever par intervention la question, les arguments, les références et les points de débat.</aside>
+<small><a href="https://www.ut-capitole.fr/accueil/recherche/tout-lagenda/colloques-conferences-seminaires/edtr-gmr-ariane-colloque-international-intelligence-artificielle-et-sante-mentale">Programme transmis dans le courriel</a> · Horaires à confirmer auprès de l’équipe.</small>
+</section></html>
