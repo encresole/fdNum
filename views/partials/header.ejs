@@ -1,0 +1,22 @@
+<header class="site-header">
+<div class="wrap bar">
+<a href="/" class="brand"><img src="/logos/fdnum.svg" width="175" height="50" alt="FDNum — Accueil"></a>
+<button id="mobile" aria-controls="primary" aria-expanded="false">Menu <span></span></button>
+<nav id="primary" aria-label="Principale">
+<% const links=[
+ ['Accueil','/'],['La Fédération','/federation',['Présentation','Missions','Axes de recherche','Partenaires']],
+ ['Annuaire','/annuaire'],['Actualités','/actualites'],['Événements','/evenements'],['Ressources','/ressources',['Légifrance','EUR-Lex','CNIL']],['Contact','/contact']]
+for(const [label,url,items] of links){ %>
+<div class="entry <%= path===url || (url!=='/' && path.startsWith(url+'/'))?'active':'' %>">
+<% if(items){ const id=url==='/federation'?'panel':'resources' %>
+<button class="trigger" aria-expanded="false" aria-controls="<%= id %>"><%= label %></button>
+<a class="fallback" href="<%= url %>"><%= label %></a>
+<div id="<%= id %>" class="panel"><div class="wrap">
+<p class="label"><%= label %></p>
+<% items.forEach((item,i)=>{ %><a href="<%= url %>#section-<%= i %>"><%= item %></a><% }) %>
+<% if(id==='panel'){ %><a href="/contact#adhesion">Adhésion</a><% }else{ %><a href="/ressources">Toutes les ressources</a><% } %>
+</div></div>
+<% }else{ %>
+<a href="<%= url %>" <%- path===url?'aria-current="page"':'' %> class="<%= url==='/contact'?'btn small':'' %>"><%= label %><% if(url==='/contact'){ %> <%- include('../components/arrow') %><% } %></a>
+<% } %></div><% } %>
+</nav></div></header>

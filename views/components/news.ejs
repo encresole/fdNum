@@ -1,0 +1,9 @@
+<div class="news">
+<% news.forEach((item,i)=>{ %>
+<article class="reveal">
+<img width="600" height="300" loading="lazy" alt="" src="/images/story-<%= i%3 %>.svg">
+<p class="label"><%= item.category %></p>
+<h3><% if(item.url){ %><a href="<%= item.url %>"><%= item.title %> ↗</a><% }else{ %><%= item.title %><% } %></h3>
+<p><%= item.description %></p>
+<small><time datetime="<%= item.date %>"><%= dateFr(item.date) %></time> · <%= item.source %></small>
+</article><% }) %></div>

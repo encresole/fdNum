@@ -1,0 +1,80 @@
+.spotlight {
+  .covers:empty { display: none; }
+  h2 { margin-bottom: var(--gap); }
+  article {
+    border-block-start: 1px solid var(--line);
+    padding-block: 20px;
+  }
+  article:last-of-type { border-bottom: 1px solid var(--line); }
+  .stories > a { margin-top: 24px; }
+  button {
+    display: none;
+    width: 100%;
+    text-align: left;
+    text-wrap: balance;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    letter-spacing: inherit;
+    transition: color var(--speed);
+    &::after { content: '+'; font-size: 1.4rem; }
+    &[aria-expanded='true']::after { content: '−'; }
+    &[aria-expanded='false']:not(:hover) { color: #102a4cbc; }
+  }
+  &.interactive button { display: flex; }
+  .summary {
+    p { margin: 12px 0; }
+    small { display: block; }
+    a { margin-top: 12px; }
+  }
+  .cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background: var(--ink);
+    border-radius: calc(2 * var(--radius));
+    margin-top: 20px;
+    color: white;
+    strong {
+      padding: var(--gap);
+      font-size: clamp(1.4rem, 2.6vw, 2.6rem);
+      line-height: 1.15;
+      letter-spacing: -.04em;
+    }
+    img { width: 100%; height: auto; }
+    span {
+      padding: 18px var(--gap);
+      text-align: right;
+      font: 1rem monospace;
+      color: var(--gold);
+    }
+  }
+  @media (min-width: 901px) {
+    &.interactive .block {
+      display: grid;
+      grid-template-columns: 41% 53%;
+      justify-content: space-between;
+      align-items: start;
+    }
+    &.interactive .stories {
+      position: sticky;
+      top: 110px;
+    }
+    .covers {
+      display: grid;
+      gap: 24px;
+    }
+    .covers .cover {
+      aspect-ratio: 1;
+      margin: 0;
+      box-shadow: var(--shadow);
+      transition: opacity var(--speed);
+      &:not(.current) { opacity: .8; }
+      img { min-height: 0; object-fit: cover; }
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .summary, .current img { animation: enter .32s backwards; }
+  }
+}

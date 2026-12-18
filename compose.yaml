@@ -1,0 +1,21 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PORT:-3000}:${PORT:-3000}"
+    environment:
+      PORT: ${PORT:-3000}
+      SITE_URL: ${SITE_URL:-}
+      CONTACT_EMAIL: ${CONTACT_EMAIL:-}
+      RSS_URLS: ${RSS_URLS:-}
+      RSS_INTERVAL_MINUTES: ${RSS_INTERVAL_MINUTES:-60}
+      LINKEDIN_URL: ${LINKEDIN_URL:-}
+    read_only: true
+    cap_drop: [ALL]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:'+process.env.PORT+'/health').then(r=>process.exit(r.ok?0:1))"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 5s

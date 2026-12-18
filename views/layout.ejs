@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= title %> · FDNum</title>
+<meta name="description" content="<%= title %> — Retrouvez la Fédération Nationale du Droit du Numérique, ses membres, ses actualités et ses rencontres.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="<%= title %> · FDNum">
+<meta property="og:description" content="Le droit appliqué aux enjeux du numérique. Découvrez la FDNum et son annuaire.">
+<% if(origin){ %><meta property="og:url" content="<%= origin+path %>"><meta property="og:image" content="<%= origin %>/images/share.png"><% } %>
+<link rel="icon" href="/logos/favicon.svg">
+<link rel="stylesheet" href="/css/main.css">
+<script type="module" src="/js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<%- include('partials/header') %>
+<main id="contenu">
+<% if(page!=='home'){ %><div class="wrap inner"><a class="crumb" href="/">Accueil</a> / <%= title %><h1><%= title %></h1><% } %>
+<%- include('pages/'+page) %>
+<% if(page!=='home'){ %></div><% } %>
+</main>
+<%- include('partials/footer') %>
+</body></html>

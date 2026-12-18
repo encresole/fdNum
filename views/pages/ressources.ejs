@@ -1,0 +1,2 @@
+<p>Sélection de démonstration pour consulter les textes français et européens et les dossiers sur la protection des données.</p>
+<% let i=0; for(const [label,href] of [['Légifrance','https://www.legifrance.gouv.fr/'],['EUR-Lex','https://eur-lex.europa.eu/'],['CNIL','https://www.cnil.fr/']]){ %><p id="section-<%= i++ %>"><%- include('../components/link',{label,href,kind:'text'}) %></p><% } %>

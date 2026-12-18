@@ -1,0 +1,5 @@
+<div class="federation"><div><section id="section-0"><h2>Présentation</h2><p>La Fédération Nationale du Droit du Numérique (FDNum) s’intéresse aux questions juridiques soulevées par les technologies numériques.</p></section>
+<section id="section-1"><h2>Missions</h2><p class="note">Propositions à valider par la Fédération</p><p>Faciliter les échanges entre juristes et chercheurs, rendre leurs travaux accessibles et organiser des rencontres autour des usages numériques.</p></section></div><%- include('../components/temple') %></div>
+<section id="section-2"><h2>Axes de recherche</h2><p>Trois thématiques illustrent l’annuaire fictif. Choisissez un axe pour découvrir les profils associés.</p>
+<% for(const topic of topics){ %><p><%- include('../components/link',{href:'/annuaire?topic='+encodeURIComponent(topic),label:topic,kind:'text'}) %></p><% } %></section>
+<section id="section-3"><h2>Partenaires</h2><p>La liste des établissements partenaires reste à confirmer.</p></section>

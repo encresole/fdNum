@@ -1,0 +1,5 @@
+<p class="note">Agenda de démonstration</p>
+<% for(const event of events){ %>
+<article class="event reveal"><time datetime="<%= event.date %>"><%= dateFr(event.date) %></time>
+<div><h3><%= event.title %></h3><p><%= event.description %></p></div><strong><%= event.place %></strong></article>
+<% } %>

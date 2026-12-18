@@ -1,0 +1,53 @@
+<svg class="temple" aria-hidden="true" viewBox="0 0 720 580" fill="none" stroke="currentColor">
+<defs>
+<pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="currentColor" stroke="none"/></pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4 4 0" stroke-width=".8"/></pattern>
+<g id="pillar" fill="white" stroke-width="1.6">
+<path d="M-14 61H14L18 221H-18Z"/>
+<path d="M-10 65-13 218M-5 65-7 218M0 65V218M5 65 7 218M10 65 13 218"/>
+<path fill="currentColor" d="M11 61H15L19 221H13ZM-21 49H21L15 63H-15Z"/>
+<path d="M-23 45H23V52H-23ZM-18 56H18V60H-18ZM-18 220H18V225H-18ZM-22 225H22V231H-22Z"/>
+</g>
+<mask id="break"><path fill="white" stroke="none" d="M0 0H720V580H0Z"/>
+<path fill="black" stroke="none" d="M440 0V135H464V166H500V188H523V218H553V248H575V285H612V320H635V359H615V385H630V421H610V440H588V467H565V580H720V0Z"/>
+<% for(const [x,y,w] of [[443,164,13],[464,196,22],[504,230,17],[542,274,30],[571,315,14],[590,349,28],[599,405,18],[575,433,11],[550,459,14],[574,387,9],[411,132,11],[482,239,8],[540,320,13],[394,182,12]]){ %><rect x="<%= x %>" y="<%= y %>" width="<%= w %>" height="<%= w %>" fill="black"/><% } %></mask>
+</defs>
+<path fill="url(#grid)" stroke="none" opacity=".23" d="M55 120H340V480H55ZM351 43H665V463H351Z"/>
+<g opacity=".24" stroke-width=".9">
+<path d="M20 233 370 156 690 280M50 524 440 438 672 528M108 88V554M265 26V530M430 42V505M635 132V543M40 435 688 292M38 288 695 544M64 206 349 40M30 520 682 377"/>
+<circle cx="344" cy="280" r="237" stroke-dasharray="3 7"/>
+</g>
+<g stroke="var(--gold)" stroke-width="1.5">
+<path d="M40 380H69L163 286M71 331H23M310 140V76L350 36H416M360 168V97L400 57H473L503 27M440 314 594 160H689M490 326 622 194H663M530 334H650L696 288M496 464V497L541 542H629M244 455 164 535H90M214 535 290 459M331 444 275 500H261L207 554H136"/>
+<% for(const [x,y] of [[40,380],[23,331],[416,36],[503,27],[689,160],[663,194],[696,288],[629,542],[90,535],[214,535],[136,554]]){ %><circle cx="<%= x %>" cy="<%= y %>" r="4" fill="white"/><% } %>
+</g>
+<g mask="url(#break)" stroke-width="2" fill="white" stroke-linejoin="round">
+<g transform="matrix(1 .39 0 1 430 143)">
+<path d="M0 -1H197V233H0Z" fill="currentColor"/>
+<path d="M0 40H200V230H0Z" fill="url(#hatch)" stroke="white" opacity=".24"/>
+<% for(let i=0;i<5;i++){ %><use href="#pillar" x="<%= 12+i*43 %>"/><% } %>
+<path d="M0 4H206V14H0ZM0 20H199V37H0ZM0 40H201V46H0ZM0 231H206V240H0ZM0 243H212V252H0ZM0 255H218V265H0Z"/>
+<path d="M0 22H196V36H0Z" fill="url(#hatch)"/>
+</g>
+<g transform="matrix(1 -.22 0 1 100 216)">
+<path d="M0 0 165 -99 330 0V238H0Z"/>
+<path fill="currentColor" d="M10 45H320V230H10Z"/>
+<% for(let i=0;i<5;i++){ %><path fill="url(#grid)" d="M<%= 44+i*54 %> 105h28v125h-28z" stroke="white" opacity=".55"/><% } %>
+<% for(let i=0;i<6;i++){ %><use href="#pillar" x="<%= 30+i*54 %>"/><% } %>
+<path d="M-5 231H335V241H-5ZM-12 243H342V253H-12ZM-20 255H350V266H-20Z"/>
+<path fill="currentColor" d="M-5 238H335V242H-5ZM-12 250H342V254H-12ZM-20 263H350V268H-20Z"/>
+<path d="M-5 40H335V46H-5ZM0 15H330V38H0ZM-8 5H338V14H-8Z"/>
+<path d="M1 17H329M0 34H330" stroke-width="3"/>
+<% for(let i=0;i<32;i++){ %><path d="M<%= 9+i*10 %> 19v13" stroke-width="4"/><% } %>
+<path d="M-12 4 165 -99 342 4Z" fill="currentColor"/>
+<path d="M9 -3 165 -92 321 -3Z"/>
+<path d="M26 -9 165 -84 304 -9Z" fill="url(#hatch)"/>
+<path d="M47 -15 165 -76 283 -15Z"/>
+<path d="M-14 -1 165 -107 344 -1 342 5 165 -97 -12 5Z"/>
+<path d="M165 -62V-24M139 -53H191M139 -53 126 -30H152ZM191 -53 178 -30H204ZM151 -24H179" stroke-width="2.6"/>
+<path d="M126 -30q13 17 26 0M178 -30q13 17 26 0" fill="currentColor"/>
+</g></g>
+<g class="pixels" stroke="none">
+<% [[380,104,11],[408,79,20],[444,108,27],[436,151,15],[481,123,15],[470,73,11],[503,92,28],[522,53,16],[561,30,10],[538,135,13],[566,88,21],[615,55,14],[593,128,9],[501,159,23],[524,193,24],[560,171,13],[600,215,19],[566,231,25],[593,269,12],[614,288,23],[652,248,14],[644,361,12],[635,404,17],[607,462,13],[629,435,8],[582,485,17],[665,386,7],[463,203,12],[407,181,16],[359,53,7],[66,260,11],[33,306,6],[66,476,10],[395,475,14],[426,493,9],[352,506,6],[537,512,9],[662,111,8],[661,310,7]].forEach(([x,y,w],i)=>{ %>
+<rect x="<%= x %>" y="<%= y %>" width="<%= w %>" height="<%= w %>" fill="<%= i%4===0?'currentColor':'var(--gold)' %>"/>
+<% }) %></g></svg>

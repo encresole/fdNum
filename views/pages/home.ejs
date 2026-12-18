@@ -1,0 +1,16 @@
+<section class="hero wrap">
+<div class="intro">
+<h1>Fédération<br>Nationale du Droit<br>du Numérique<span></span></h1>
+<p>La FDNum réunit les acteurs du droit du numérique pour éclairer les enjeux juridiques des nouvelles technologies.</p>
+<div class="actions"><%- include('../components/link',{label:'Découvrir la Fédération',href:'/federation',kind:'btn'}) %>
+<a class="btn outline" href="/annuaire"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 6 0 0 1 14 0v1M15 5a3.5 3.5 0 0 1 0 6.5M18 14q4 1 4 6"/></svg>Annuaire</a></div>
+</div>
+<%- include('../components/temple') %>
+</section>
+<%- include('../components/spotlight') %>
+<section class="wrap block">
+<div class="heading"><h2>Prochains événements</h2><%- include('../components/link',{label:'Tout l’agenda',href:'/evenements',kind:'text'}) %></div>
+<%- include('../components/events') %></section>
+<section class="night"><div class="wrap block split reveal"><div><p class="label">La Fédération</p><h2>Le droit face aux usages numériques</h2></div><div><p>Comment protéger les données personnelles, encadrer les décisions automatisées ou partager une œuvre en ligne ? Explorez ces pistes de recherche et les missions proposées pour la FDNum.</p>
+<%- include('../components/link',{label:'Missions, axes et partenaires',href:'/federation#section-1',kind:'text'}) %></div></div></section>
+<section class="wrap block"><div class="heading"><h2>Annuaire des membres</h2><%- include('../components/link',{label:'Voir l’annuaire',href:'/annuaire',kind:'text'}) %></div><%- include('../components/profiles') %></section>

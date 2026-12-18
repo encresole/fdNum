@@ -1,0 +1,6 @@
+<p class="note" role="status"><%= members.length %> profil<%= members.length>1?'s':'' %> · Données fictives</p>
+<div class="profiles"><% for(const m of members){ %>
+<a class="profile" href="/annuaire/<%= m.id %>"><span aria-hidden="true"><%= m.name.split(' ').map(s=>s[0]).join('') %></span>
+<div><h3><%= m.name %></h3><%= m.role %> · <%= m.city %><br><%= m.topic %></div><%- include('arrow') %></a>
+<% } %></div>
+<% if(!members.length){ %><h2>Aucun résultat</h2><p>Essayez un autre nom ou élargissez votre recherche.</p><% } %>

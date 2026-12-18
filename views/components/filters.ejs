@@ -1,0 +1,8 @@
+<form action="/annuaire" method="get">
+<label>Recherche<input name="q" maxlength="80" placeholder="Nom, ville, fonction…" value="<%= q %>"></label>
+<label>Thématique<select name="topic"><option value="">Toutes les thématiques</option>
+<% for(const t of topics){ %><option <%= topic===t?'selected':'' %>><%= t %></option><% } %></select></label>
+<label>Trier par<select name="sort"><option value="asc">Nom A – Z</option><option value="desc" <%= sort==='desc'?'selected':'' %>>Nom Z – A</option></select></label>
+<button class="btn">Rechercher</button>
+<a href="/annuaire">Réinitialiser</a>
+</form>

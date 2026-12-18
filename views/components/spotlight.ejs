@@ -1,0 +1,31 @@
+<section class="wash spotlight" aria-labelledby="latest">
+  <div class="wrap block">
+    <div class="stories">
+      <h2 id="latest">Actualités</h2>
+      <% news.forEach((item, i) => { %>
+        <article>
+          <h3>
+            <button type="button" aria-controls="story-<%= i %>" aria-expanded="true">
+              <%= item.title %>
+            </button>
+            <noscript><%= item.title %></noscript>
+          </h3>
+          <div id="story-<%= i %>" class="summary">
+            <p><%= item.description %></p>
+            <small><time datetime="<%= item.date %>"><%= dateFr(item.date) %></time> · <%= item.source %></small>
+            <% if(item.url){ %>
+              <%- include('link',{label:'Lire à la source',href:item.url,kind:'text'}) %>
+            <% } %>
+            <div class="cover">
+              <strong><%= item.category %></strong>
+              <img src="/images/story-<%= i %>.svg" alt="" width="600" height="300" loading="lazy">
+              <span aria-hidden="true">0<%= i+1 %> / 0<%= news.length %></span>
+            </div>
+          </div>
+        </article>
+      <% }) %>
+      <%- include('link',{label:'Toutes les actualités',href:'/actualites',kind:'text'}) %>
+    </div>
+    <div class="covers"></div>
+  </div>
+</section>
