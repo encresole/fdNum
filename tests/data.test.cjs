@@ -9,9 +9,9 @@ test('Données de démonstration', async () => {
   assert.equal(new Set(members.map((m) => m.id)).size, 103);
   for (const m of members) {
     assert.doesNotMatch(JSON.stringify(m), /@|à vérifier|pressenti/i);
-    if (process.env.DIRECTORY_PREVIEW !== '1')
-      assert.equal(m.name, 'Profil ' + m.id);
+    assert.ok(m.lastName.trim());
   }
+  assert.equal(members.filter((m) => m.firstName).length, 102);
   const today = new Date().toISOString().slice(0, 10);
   assert.deepEqual(
     await content.getEvents(),

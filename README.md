@@ -6,12 +6,12 @@ Le site s’ouvre en mode clair, même si le système utilise le mode sombre. Le
 
 ## Portail scientifique
 
-- [Annuaire](http://localhost:3000/annuaire) et [structures](http://localhost:3000/structures) — 103 profils numérotés, dont 95 dans la sélection France. Les affiliations ne prouvent aucune adhésion.
+- [Annuaire](http://localhost:3000/annuaire) et [structures](http://localhost:3000/structures) — 103 membres, dont 95 dans la sélection France.
 - [Formations](http://localhost:3000/formations) — carte métropolitaine et filtre pour toutes les zones, 99 entrées.
 - [Recherche](http://localhost:3000/recherche), [bibliographie](http://localhost:3000/bibliographie) et [veille](http://localhost:3000/ressources) — 138 références et 40 sources à contrôler.
 - [Agenda](http://localhost:3000/evenements) — rencontres, soutenances, appels, recrutements et projet de concours.
 
-Consulter [la provenance et les limites des données](docs/DONNEES.md) avant toute diffusion. L’aperçu nominatif est réservé à un poste de travail isolé. Ne jamais le brancher au tunnel public.
+Consulter [la provenance et les limites des données](docs/DONNEES.md) avant toute diffusion.
 
 ## Mettre à jour le site
 

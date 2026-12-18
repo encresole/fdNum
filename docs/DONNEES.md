@@ -8,33 +8,7 @@ La note de réflexion sur la relance de la FDNum sert de base éditoriale. Les p
 
 Les 103 lignes de la feuille Chercheurs de « Chercheurs_droit_numerique_France-2.xlsx » alimentent data/chercheurs.json. Chaque fiche porte un identifiant à trois chiffres immuable. Ne jamais le réaffecter après un tri. L’interface sépare 95 entrées classées France de huit rattachements internationaux ou mixtes. Le filtre « Tous les profils » réunit les deux. Les disciplines sont regroupées par mots-clés, avec conservation du domaine détaillé dans la fiche. Les structures incluent laboratoires, facultés et autres unités. Les rattachements multiples ou historiques sont à contrôler.
 
-Les numéros remplacent les noms par défaut. Les combinaisons de domaines et de rattachements peuvent néanmoins rendre une personne identifiable. Vérifier la diffusion de chaque profil et prévoir un contact de rectification avant ouverture publique. L’annuaire ne constitue pas un registre des adhérents.
-
-## Aperçu nominatif réservé à la relecture
-
-Le fichier local private/identities.json est exclu de Git et du contexte Docker. Il contient 102 identités avec prénom disponible. Le rôle n’est repris que pour les lignes dont le statut est indiqué comme vérifié dans la source. Une mention de vérification ne vaut pas autorisation de publication. Les noms d’auteurs déjà cités dans les références bibliographiques restent dans leurs notices.
-
-Pour reconstituer ce fichier sur un poste autorisé, reprendre les colonnes prénom et nom, rattachées à l’identifiant de la fiche après contrôle manuel de la correspondance. Ne jamais importer la feuille entière. Exemple de structure fictive :
-
-```json
-{"001":{"name":"Exemple fictif","role":""}}
-```
-
-Le mode de relecture rend les noms visibles à toute personne pouvant accéder au serveur. Utiliser uniquement sur un poste isolé sans tunnel ni proxy. Avec le fichier privé présent, depuis PowerShell :
-
-```powershell
-$env:PORT=3197
-docker compose -p fdnum-relecture -f compose.yaml -f compose.preview.yaml up -d --build --wait
-```
-
-Ouvrir http://127.0.0.1:3197/annuaire puis arrêter la relecture dès la fin du contrôle :
-
-```powershell
-docker compose -p fdnum-relecture -f compose.yaml -f compose.preview.yaml down
-Remove-Item Env:PORT
-```
-
-La configuration Compose normale n’active jamais cette option. Ne pas conserver les recherches nominatives dans des captures ou journaux partagés.
+L’annuaire affiche par défaut les 103 membres indiqués par le responsable du projet. Les noms et les 102 prénoms disponibles figurent dans le dépôt et dans l’image Docker. La fiche 096 conserve le seul nom de famille fourni. Les fonctions non confirmées sont signalées et les mentions sans intitulé exploitable sont omises. Les coordonnées et les notes internes restent hors du catalogue.
 
 ## Catalogue des formations
 

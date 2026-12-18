@@ -16,9 +16,9 @@ Inspection à 1440 × 900 avec survol de [Mac chez Apple](https://www.apple.com/
 
 ## Résultats de la V2
 
-Avec les catalogues publics et les flux désactivés, Chrome 159 a parcouru 210 pages et vérifié 445 ancres sur ordinateur puis sur mobile. Les cinq captures ont été relues. Le parcours couvre aussi les filtres de l’annuaire, la carte des formations en Corse, les thèses et une catégorie vide de l’agenda. Les liens externes restent à contrôler séparément.
+Avec les catalogues publics et les flux désactivés, Chrome 159 a parcouru 211 pages et vérifié 447 ancres sur ordinateur puis sur mobile. Les cinq captures ont été relues. Le parcours couvre aussi les filtres de l’annuaire, la carte des formations en Corse, les thèses et une catégorie vide de l’agenda. Les liens externes restent à contrôler séparément.
 
-Les tests npm et le démarrage Docker avec contrôle de /health ont réussi. L’image publique exclut les identités. Le montage privé facultatif a été testé séparément avec 102 identités.
+Les tests npm et le démarrage Docker avec contrôle de /health ont réussi. Les tests couvrent les 103 noms et la recherche dans les deux ordres. Le montage privé facultatif a été testé séparément avec 102 identités.
 
 ## Résultats historiques de la V1
 

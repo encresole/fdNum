@@ -174,7 +174,7 @@ pages.get(['/annuaire', '/structures'], async (req, res) => {
     sort = 'asc',
     institution = '',
     unit = '',
-    scope = 'france',
+    scope = 'all',
   } = req.query;
   if (
     typeof q !== 'string' ||
@@ -204,17 +204,23 @@ pages.get(['/annuaire', '/structures'], async (req, res) => {
         normalize(
           [
             m.id,
-            m.name,
+            m.firstName,
+            m.lastName,
             m.role,
             m.institution,
             ...m.units,
             ...m.topics,
             m.bio,
+            m.lastName,
+            m.firstName,
           ].join(' '),
         ).includes(query),
     )
     .sort(
-      (a, b) => a.name.localeCompare(b.name, 'fr') * (sort === 'desc' ? -1 : 1),
+      (a, b) =>
+        (a.lastName.localeCompare(b.lastName, 'fr') ||
+          a.firstName.localeCompare(b.firstName, 'fr')) *
+        (sort === 'desc' ? -1 : 1),
     );
   res.render('layout', {
     page: 'directory',
@@ -236,5 +242,6 @@ pages.get('/annuaire/:id', async (req, res, next) => {
     (m) => m.id === req.params.id,
   );
   if (!member) return next();
-  res.render('layout', { page: 'member', title: member.name, member });
+  const title = [member.firstName, member.lastName].filter(Boolean).join(' ');
+  res.render('layout', { page: 'member', title, member });
 });

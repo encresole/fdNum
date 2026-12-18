@@ -1,5 +1,5 @@
 <form action="/annuaire" method="get">
-<label>Recherche<input name="q" maxlength="80" placeholder="Profil, sujet, université…" value="<%= q %>"></label>
+<label>Recherche<input name="q" maxlength="80" placeholder="Nom, prénom, sujet, université…" value="<%= q %>"></label>
 <label>Périmètre<select name="scope">
   <option value="france" <%= scope==='france'?'selected':'' %>>France</option>
   <option value="international" <%= scope==='international'?'selected':'' %>>Liens internationaux</option>
@@ -11,7 +11,7 @@
 <% for(const value of units){ %><option <%= unit===value?'selected':'' %>><%= value %></option><% } %></select></label>
 <label>Thématique<select name="topic"><option value="">Toutes les thématiques</option>
 <% for(const t of topics){ %><option <%= topic===t?'selected':'' %>><%= t %></option><% } %></select></label>
-<label>Trier par<select name="sort"><option value="asc">Profil croissant</option><option value="desc" <%= sort==='desc'?'selected':'' %>>Profil décroissant</option></select></label>
+<label>Trier par<select name="sort"><option value="asc">Nom de A à Z</option><option value="desc" <%= sort==='desc'?'selected':'' %>>Nom de Z à A</option></select></label>
 <button class="btn">Rechercher</button>
 <a href="/annuaire">Réinitialiser</a>
 </form>

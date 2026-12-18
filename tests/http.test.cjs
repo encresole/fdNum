@@ -63,7 +63,10 @@ test('Pages publiques, erreurs, échappement et en-têtes', async (t) => {
   assert.match(res.headers.get('content-security-policy'), /script-src 'self'/);
   assert.match(await res.text(), /&lt;script&gt;/);
   for (const [filters, count] of [
-    ['', 95],
+    ['', 103],
+    ['scope=france', 95],
+    ['q=julie%20traulle', 1],
+    ['q=traulle%20julie', 1],
     ['scope=all', 103],
     ['scope=international', 8],
     ['unit=DANTE', 5],
@@ -71,6 +74,10 @@ test('Pages publiques, erreurs, échappement et en-têtes', async (t) => {
   ]) {
     const body = await (await get('/annuaire?' + filters)).text();
     assert.equal(body.match(/class="profile"/g)?.length, count, filters);
+    if (filters.startsWith('q=traulle')) {
+      assert.match(body, /href="\/annuaire\/101"/);
+      assert.match(body, /Julie Traullé/);
+    }
   }
   assert.equal((await get('/annuaire?unit=unknown')).status, 400);
 });

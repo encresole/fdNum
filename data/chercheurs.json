@@ -1,6 +1,10 @@
 [
   {
     "id": "001",
+    "firstName": "Célia",
+    "lastName": "Zolynski",
+    "role": "Professeure des universités (agrégée)",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -16,6 +20,10 @@
   },
   {
     "id": "002",
+    "firstName": "Judith",
+    "lastName": "Rochfeld",
+    "role": "Professeure des universités (agrégée)",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -30,6 +38,10 @@
   },
   {
     "id": "003",
+    "firstName": "Alexandra",
+    "lastName": "Bensamoun",
+    "role": "Professeure des universités (agrégée)",
+    "roleConfirmed": true,
     "institution": "Université Paris-Saclay / Université d'Évry",
     "units": [
       "CERDI",
@@ -44,6 +56,10 @@
   },
   {
     "id": "004",
+    "firstName": "Thibault",
+    "lastName": "Douville",
+    "role": "Professeur des universités (agrégé), 1ère classe",
+    "roleConfirmed": true,
     "institution": "Université de Caen Normandie",
     "units": [
       "Institut caennais de recherche juridique (ICReJ)"
@@ -57,6 +73,10 @@
   },
   {
     "id": "005",
+    "firstName": "Samuel Jacques",
+    "lastName": "Priso-Essawe",
+    "role": "Professeur des universités",
+    "roleConfirmed": true,
     "institution": "Avignon Université",
     "units": [
       "LBNC"
@@ -70,6 +90,10 @@
   },
   {
     "id": "006",
+    "firstName": "William",
+    "lastName": "Gilles",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "École de droit de la Sorbonne"
@@ -82,6 +106,10 @@
   },
   {
     "id": "007",
+    "firstName": "Irène",
+    "lastName": "Bouhadana",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [],
     "international": false,
@@ -93,6 +121,10 @@
   },
   {
     "id": "008",
+    "firstName": "Pierre",
+    "lastName": "Sirinelli",
+    "role": "Professeur émérite",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [],
     "international": false,
@@ -103,6 +135,10 @@
   },
   {
     "id": "009",
+    "firstName": "Bruno",
+    "lastName": "Dondero",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "CAVEJ"
@@ -116,6 +152,10 @@
   },
   {
     "id": "010",
+    "firstName": "Tristan",
+    "lastName": "Azzi",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "École de droit de la Sorbonne"
@@ -128,6 +168,10 @@
   },
   {
     "id": "011",
+    "firstName": "Marine",
+    "lastName": "Ranouil",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [],
     "international": false,
@@ -138,6 +182,10 @@
   },
   {
     "id": "012",
+    "firstName": "Jérôme",
+    "lastName": "Passa",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris-Panthéon-Assas",
     "units": [],
     "international": false,
@@ -148,6 +196,10 @@
   },
   {
     "id": "013",
+    "firstName": "Camille",
+    "lastName": "Broyelle",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris-Panthéon-Assas",
     "units": [],
     "international": false,
@@ -158,6 +210,10 @@
   },
   {
     "id": "014",
+    "firstName": "Antoine",
+    "lastName": "Gouëzel",
+    "role": "Professeur des universités (responsable pédagogique M2 DNUM)",
+    "roleConfirmed": true,
     "institution": "Université de Rennes",
     "units": [
       "Faculté de droit et de science politique"
@@ -170,6 +226,10 @@
   },
   {
     "id": "015",
+    "firstName": "Tanguy",
+    "lastName": "Allain",
+    "role": "Maître de conférences (responsable pédagogique M2 DNUM)",
+    "roleConfirmed": true,
     "institution": "Université de Rennes",
     "units": [
       "Faculté de droit et de science politique"
@@ -182,6 +242,10 @@
   },
   {
     "id": "016",
+    "firstName": "Agnès",
+    "lastName": "Robin",
+    "role": "Maître de conférences HDR",
+    "roleConfirmed": true,
     "institution": "Université de Montpellier",
     "units": [
       "LICeM"
@@ -196,6 +260,10 @@
   },
   {
     "id": "017",
+    "firstName": "Philippe",
+    "lastName": "Achilleas",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris-Saclay",
     "units": [
       "Graduate School Droit"
@@ -209,6 +277,10 @@
   },
   {
     "id": "018",
+    "firstName": "Mélanie",
+    "lastName": "Clément-Fontaine",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris-Saclay – UVSQ",
     "units": [
       "DANTE"
@@ -223,6 +295,10 @@
   },
   {
     "id": "019",
+    "firstName": "Julie",
+    "lastName": "Groffe-Charrier",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris-Saclay",
     "units": [
       "Graduate School Droit"
@@ -235,6 +311,10 @@
   },
   {
     "id": "020",
+    "firstName": "Catherine",
+    "lastName": "Ledig",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université de Strasbourg",
     "units": [],
     "international": false,
@@ -245,6 +325,10 @@
   },
   {
     "id": "021",
+    "firstName": "Bruno",
+    "lastName": "Trescher",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université de Strasbourg",
     "units": [],
     "international": false,
@@ -255,6 +339,10 @@
   },
   {
     "id": "022",
+    "firstName": "Bénédicte",
+    "lastName": "Girard",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université de Strasbourg",
     "units": [],
     "international": false,
@@ -265,6 +353,10 @@
   },
   {
     "id": "023",
+    "firstName": "Jessica",
+    "lastName": "Eynard",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université Toulouse 1 Capitole",
     "units": [
       "IRDEIC",
@@ -280,6 +372,10 @@
   },
   {
     "id": "024",
+    "firstName": "Laurence",
+    "lastName": "Calandri",
+    "role": "Maître de conférences / Professeure",
+    "roleConfirmed": false,
     "institution": "Université Toulouse 1 Capitole",
     "units": [],
     "international": false,
@@ -290,6 +386,10 @@
   },
   {
     "id": "025",
+    "firstName": "Pascale",
+    "lastName": "Zaraté",
+    "role": "Professeure des universités (informatique)",
+    "roleConfirmed": false,
     "institution": "Université Toulouse 1 Capitole",
     "units": [
       "IRIT"
@@ -302,6 +402,10 @@
   },
   {
     "id": "026",
+    "firstName": "Céline",
+    "lastName": "Castets-Renard",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université d'Ottawa (anciennement Toulouse 1 Capitole)",
     "units": [],
     "international": true,
@@ -313,6 +417,10 @@
   },
   {
     "id": "027",
+    "firstName": "Hervé",
+    "lastName": "Isar",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Aix-Marseille Université",
     "units": [
       "Faculté de droit"
@@ -325,6 +433,10 @@
   },
   {
     "id": "028",
+    "firstName": "Alexandra",
+    "lastName": "Touboul",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Aix-Marseille Université",
     "units": [],
     "international": false,
@@ -335,6 +447,10 @@
   },
   {
     "id": "029",
+    "firstName": "Valérie-Laure",
+    "lastName": "Bénabou",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Aix-Marseille Université",
     "units": [],
     "international": false,
@@ -345,6 +461,10 @@
   },
   {
     "id": "030",
+    "firstName": "Nicolas",
+    "lastName": "Balat",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Aix-Marseille Université",
     "units": [
       "IDA"
@@ -358,6 +478,10 @@
   },
   {
     "id": "031",
+    "firstName": "Marcel",
+    "lastName": "Moritz",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [],
     "international": false,
@@ -368,6 +492,10 @@
   },
   {
     "id": "032",
+    "firstName": "Lucie",
+    "lastName": "Cluzel-Métayer",
+    "role": "Professeure des universités",
+    "roleConfirmed": true,
     "institution": "Université Paris Nanterre",
     "units": [
       "CRDP"
@@ -380,6 +508,10 @@
   },
   {
     "id": "033",
+    "firstName": "Sébastien",
+    "lastName": "Raimond",
+    "role": "Maître de conférences",
+    "roleConfirmed": true,
     "institution": "Université Paris Nanterre",
     "units": [
       "CRDP"
@@ -392,6 +524,10 @@
   },
   {
     "id": "034",
+    "firstName": "Linda",
+    "lastName": "Arcelin",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université de La Rochelle",
     "units": [],
     "international": false,
@@ -402,6 +538,10 @@
   },
   {
     "id": "035",
+    "firstName": "André",
+    "lastName": "Giudicelli",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université de Corse Pascal Paoli",
     "units": [],
     "international": false,
@@ -412,6 +552,10 @@
   },
   {
     "id": "036",
+    "firstName": "Emmanuel",
+    "lastName": "Netter",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Avignon Université",
     "units": [
       "LBNC"
@@ -425,6 +569,10 @@
   },
   {
     "id": "037",
+    "firstName": "Annie",
+    "lastName": "Blandin",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "IMT Atlantique",
     "units": [],
     "international": false,
@@ -436,6 +584,10 @@
   },
   {
     "id": "038",
+    "firstName": "Julie",
+    "lastName": "Charpenet",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université Côte d'Azur",
     "units": [],
     "international": false,
@@ -446,6 +598,10 @@
   },
   {
     "id": "039",
+    "firstName": "Walid",
+    "lastName": "Chaiehloudj",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université Côte d'Azur",
     "units": [],
     "international": false,
@@ -457,6 +613,10 @@
   },
   {
     "id": "040",
+    "firstName": "Bertrand",
+    "lastName": "Cassar",
+    "role": "Professeur associé",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "CEIPI"
@@ -470,6 +630,10 @@
   },
   {
     "id": "041",
+    "firstName": "Pierre-Emmanuel",
+    "lastName": "Audit",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université Paris-Panthéon-Assas",
     "units": [],
     "international": false,
@@ -480,6 +644,10 @@
   },
   {
     "id": "042",
+    "firstName": "Emmanuel",
+    "lastName": "Jeuland",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [],
     "international": false,
@@ -490,6 +658,10 @@
   },
   {
     "id": "043",
+    "firstName": "Loïc",
+    "lastName": "Cadiet",
+    "role": "Professeur émérite",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [],
     "international": false,
@@ -500,6 +672,10 @@
   },
   {
     "id": "044",
+    "firstName": "Frédérique",
+    "lastName": "Coulée",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris-Saclay",
     "units": [],
     "international": false,
@@ -510,6 +686,10 @@
   },
   {
     "id": "045",
+    "firstName": "Florence",
+    "lastName": "Bellivier",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris Cité",
     "units": [],
     "international": false,
@@ -521,6 +701,10 @@
   },
   {
     "id": "046",
+    "firstName": "Mustapha",
+    "lastName": "Mekki",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Sorbonne Paris Nord (ex-Paris 13)",
     "units": [],
     "international": false,
@@ -531,6 +715,10 @@
   },
   {
     "id": "047",
+    "firstName": "Grégoire",
+    "lastName": "Loiseau",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [],
     "international": false,
@@ -542,6 +730,10 @@
   },
   {
     "id": "048",
+    "firstName": "Caroline",
+    "lastName": "Le Goffic",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -556,6 +748,10 @@
   },
   {
     "id": "049",
+    "firstName": "Frédéric",
+    "lastName": "Vauvillé",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -568,6 +764,10 @@
   },
   {
     "id": "050",
+    "firstName": "Juliette",
+    "lastName": "Sénéchal",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -580,6 +780,10 @@
   },
   {
     "id": "051",
+    "firstName": "Gaël",
+    "lastName": "Chantepie",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -593,6 +797,10 @@
   },
   {
     "id": "052",
+    "firstName": "Sandrine",
+    "lastName": "Chassagnard-Pinet",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -605,6 +813,10 @@
   },
   {
     "id": "053",
+    "firstName": "Anaïs",
+    "lastName": "Depinoy",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -618,6 +830,10 @@
   },
   {
     "id": "054",
+    "firstName": "Thibault",
+    "lastName": "Gisclard",
+    "role": "Maître de conférences HDR",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -631,6 +847,10 @@
   },
   {
     "id": "055",
+    "firstName": "Simon",
+    "lastName": "Farges",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -644,6 +864,10 @@
   },
   {
     "id": "056",
+    "firstName": "Armand",
+    "lastName": "Dadoun",
+    "role": "Maître de conférences",
+    "roleConfirmed": false,
     "institution": "Université de Lille",
     "units": [
       "CRDP"
@@ -657,6 +881,10 @@
   },
   {
     "id": "057",
+    "firstName": "Sophie",
+    "lastName": "Le Gac-Pech",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Rennes",
     "units": [
       "IODE"
@@ -669,6 +897,10 @@
   },
   {
     "id": "058",
+    "firstName": "Bertille",
+    "lastName": "Ghandour",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Rennes",
     "units": [
       "IODE"
@@ -682,6 +914,10 @@
   },
   {
     "id": "059",
+    "firstName": "Mélissa",
+    "lastName": "Paulet",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Rennes",
     "units": [
       "IODE"
@@ -694,6 +930,10 @@
   },
   {
     "id": "060",
+    "firstName": "Pierre",
+    "lastName": "Lemay",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Rennes",
     "units": [
       "IODE"
@@ -706,6 +946,10 @@
   },
   {
     "id": "061",
+    "firstName": "Mathieu",
+    "lastName": "Le Bescond de Coatpont",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Rennes",
     "units": [
       "IODE"
@@ -719,6 +963,10 @@
   },
   {
     "id": "062",
+    "firstName": "Nicolas",
+    "lastName": "Binctin",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Poitiers",
     "units": [
       "CECOJI"
@@ -732,6 +980,10 @@
   },
   {
     "id": "063",
+    "firstName": "Céline",
+    "lastName": "Lageot",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Poitiers",
     "units": [
       "CECOJI"
@@ -744,6 +996,10 @@
   },
   {
     "id": "064",
+    "firstName": "Antoine",
+    "lastName": "Bailleux",
+    "role": "Chercheur associé",
+    "roleConfirmed": false,
     "institution": "Université de Poitiers",
     "units": [
       "CECOJI"
@@ -756,6 +1012,10 @@
   },
   {
     "id": "065",
+    "firstName": "Jean-Michel",
+    "lastName": "Bruguière",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Grenoble Alpes / Université de Montpellier (selon collaborations)",
     "units": [],
     "international": false,
@@ -766,6 +1026,10 @@
   },
   {
     "id": "066",
+    "firstName": "Magali",
+    "lastName": "Fontaine",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université Grenoble Alpes",
     "units": [],
     "international": false,
@@ -776,6 +1040,10 @@
   },
   {
     "id": "067",
+    "firstName": "Antoine",
+    "lastName": "Latreille",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université Jean Moulin Lyon 3 / Université Grenoble Alpes (selon collaborations)",
     "units": [],
     "international": false,
@@ -786,6 +1054,10 @@
   },
   {
     "id": "068",
+    "firstName": "Jean-Christophe",
+    "lastName": "Roda",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université Jean Moulin Lyon 3",
     "units": [],
     "international": false,
@@ -796,6 +1068,10 @@
   },
   {
     "id": "069",
+    "firstName": "Audrey",
+    "lastName": "Guinchard",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université Jean Moulin Lyon 3",
     "units": [],
     "international": false,
@@ -806,6 +1082,10 @@
   },
   {
     "id": "070",
+    "firstName": "Nathalie",
+    "lastName": "Martial-Braz",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Université Jean Moulin Lyon 3",
     "units": [],
     "international": false,
@@ -819,6 +1099,10 @@
   },
   {
     "id": "071",
+    "firstName": "Delphine",
+    "lastName": "Poracchia",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Montpellier",
     "units": [],
     "international": false,
@@ -829,6 +1113,10 @@
   },
   {
     "id": "072",
+    "firstName": "Cécile",
+    "lastName": "Pérès",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Montpellier",
     "units": [],
     "international": false,
@@ -839,6 +1127,10 @@
   },
   {
     "id": "073",
+    "firstName": "Johanna",
+    "lastName": "Larrieu",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Bordeaux",
     "units": [],
     "international": false,
@@ -849,6 +1141,10 @@
   },
   {
     "id": "074",
+    "firstName": "Nicolas",
+    "lastName": "Eréséo",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Bordeaux",
     "units": [],
     "international": false,
@@ -859,6 +1155,10 @@
   },
   {
     "id": "075",
+    "firstName": "Éric",
+    "lastName": "Dreyer",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Bordeaux",
     "units": [],
     "international": false,
@@ -869,6 +1169,10 @@
   },
   {
     "id": "076",
+    "firstName": "Valérie",
+    "lastName": "Lasserre",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Nantes",
     "units": [],
     "international": false,
@@ -879,6 +1183,10 @@
   },
   {
     "id": "077",
+    "firstName": "Sophie",
+    "lastName": "Robin-Olivier",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Nantes",
     "units": [],
     "international": false,
@@ -889,6 +1197,10 @@
   },
   {
     "id": "078",
+    "firstName": "Élodie",
+    "lastName": "Putman",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université d'Angers",
     "units": [],
     "international": false,
@@ -900,6 +1212,10 @@
   },
   {
     "id": "079",
+    "firstName": "Éric",
+    "lastName": "Maulin",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Lorraine",
     "units": [],
     "international": false,
@@ -910,6 +1226,10 @@
   },
   {
     "id": "080",
+    "firstName": "Olivier",
+    "lastName": "Cachard",
+    "role": "",
+    "roleConfirmed": false,
     "institution": "Université de Lorraine",
     "units": [],
     "international": false,
@@ -920,6 +1240,10 @@
   },
   {
     "id": "081",
+    "firstName": "Danièle",
+    "lastName": "Bourcier",
+    "role": "Directrice de recherche émérite CNRS",
+    "roleConfirmed": false,
     "institution": "CNRS",
     "units": [],
     "international": false,
@@ -931,6 +1255,10 @@
   },
   {
     "id": "082",
+    "firstName": "Valérie",
+    "lastName": "Peugeot",
+    "role": "Chercheuse / prospectiviste",
+    "roleConfirmed": false,
     "institution": "Orange Labs",
     "units": [
       "Vecam"
@@ -944,6 +1272,10 @@
   },
   {
     "id": "083",
+    "firstName": "Pierre",
+    "lastName": "Trudel",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université de Montréal (Canada)",
     "units": [],
     "international": true,
@@ -954,6 +1286,10 @@
   },
   {
     "id": "084",
+    "firstName": "Karim",
+    "lastName": "Benyekhlef",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université de Montréal (Canada)",
     "units": [
       "Laboratoire de cyberjustice"
@@ -966,6 +1302,10 @@
   },
   {
     "id": "085",
+    "firstName": "Vincent",
+    "lastName": "Gautrais",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Université de Montréal (Canada)",
     "units": [],
     "international": true,
@@ -976,6 +1316,10 @@
   },
   {
     "id": "086",
+    "firstName": "Séverine",
+    "lastName": "Dusollier",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Sciences Po Paris / KU Leuven (Belgique)",
     "units": [],
     "international": true,
@@ -987,6 +1331,10 @@
   },
   {
     "id": "087",
+    "firstName": "Sophie",
+    "lastName": "Stalla-Bourdillon",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "Hors de France",
     "units": [],
     "international": true,
@@ -998,6 +1346,10 @@
   },
   {
     "id": "088",
+    "firstName": "Peggy",
+    "lastName": "Valcke",
+    "role": "Professeure des universités",
+    "roleConfirmed": false,
     "institution": "KU Leuven (Belgique)",
     "units": [],
     "international": true,
@@ -1008,6 +1360,10 @@
   },
   {
     "id": "089",
+    "firstName": "Alessandro",
+    "lastName": "Mantelero",
+    "role": "Professeur des universités",
+    "roleConfirmed": false,
     "institution": "Politecnico di Torino (Italie)",
     "units": [],
     "international": true,
@@ -1019,6 +1375,10 @@
   },
   {
     "id": "090",
+    "firstName": "Winston",
+    "lastName": "Maxwell",
+    "role": "Professeur (HDR)",
+    "roleConfirmed": true,
     "institution": "Télécom Paris (IP Paris)",
     "units": [
       "IRJS-DReDIS"
@@ -1032,6 +1392,10 @@
   },
   {
     "id": "091",
+    "firstName": "Fabrice",
+    "lastName": "Mattatia",
+    "role": "Docteur en droit, expert associé",
+    "roleConfirmed": true,
     "institution": "Ministère de l'Éducation nationale (ex-CERDI Paris-Saclay)",
     "units": [],
     "international": false,
@@ -1044,6 +1408,10 @@
   },
   {
     "id": "092",
+    "firstName": "Tatiana",
+    "lastName": "Kozlovsky",
+    "role": "Doctorante",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -1056,6 +1424,10 @@
   },
   {
     "id": "093",
+    "firstName": "Florent",
+    "lastName": "Lafay",
+    "role": "Docteur en droit",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -1068,6 +1440,10 @@
   },
   {
     "id": "094",
+    "firstName": "Mickaël",
+    "lastName": "Le Borloch",
+    "role": "Docteur en droit",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -1081,6 +1457,10 @@
   },
   {
     "id": "095",
+    "firstName": "Vincent",
+    "lastName": "Lemaire",
+    "role": "Docteur en droit",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -1093,6 +1473,10 @@
   },
   {
     "id": "096",
+    "firstName": "",
+    "lastName": "Lemalet",
+    "role": "Docteur en droit",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -1106,6 +1490,10 @@
   },
   {
     "id": "097",
+    "firstName": "Camille",
+    "lastName": "Madi",
+    "role": "Doctorante",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -1118,6 +1506,10 @@
   },
   {
     "id": "098",
+    "firstName": "Nathalie",
+    "lastName": "Bohbot",
+    "role": "Docteure en droit",
+    "roleConfirmed": true,
     "institution": "Université Paris 1 Panthéon-Sorbonne",
     "units": [
       "IRJS-DReDIS"
@@ -1130,6 +1522,10 @@
   },
   {
     "id": "099",
+    "firstName": "Claire",
+    "lastName": "Bouglé",
+    "role": "Professeure des universités, directrice du laboratoire DANTE",
+    "roleConfirmed": true,
     "institution": "Université Paris-Saclay – UVSQ",
     "units": [
       "DANTE"
@@ -1142,6 +1538,10 @@
   },
   {
     "id": "100",
+    "firstName": "Sandrine",
+    "lastName": "Clavel",
+    "role": "Professeure des universités, directrice adjointe du DANTE",
+    "roleConfirmed": true,
     "institution": "Université Paris-Saclay – UVSQ",
     "units": [
       "DANTE"
@@ -1156,6 +1556,10 @@
   },
   {
     "id": "101",
+    "firstName": "Julie",
+    "lastName": "Traullé",
+    "role": "Responsable des jeunes chercheurs du DANTE",
+    "roleConfirmed": true,
     "institution": "Université Paris-Saclay – UVSQ",
     "units": [
       "DANTE"
@@ -1168,6 +1572,10 @@
   },
   {
     "id": "102",
+    "firstName": "Sébastien",
+    "lastName": "Chaudat",
+    "role": "Doctorant",
+    "roleConfirmed": true,
     "institution": "Université Paris-Saclay – UVSQ",
     "units": [
       "DANTE"
@@ -1181,6 +1589,10 @@
   },
   {
     "id": "103",
+    "firstName": "Françoise",
+    "lastName": "Labarthe",
+    "role": "Professeure des universités",
+    "roleConfirmed": true,
     "institution": "Université Paris-Saclay",
     "units": [
       "CERDI"

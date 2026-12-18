@@ -1,6 +1,0 @@
-services:
-  web:
-    environment:
-      DIRECTORY_PREVIEW: "1"
-    volumes:
-      - ./private/identities.json:/app/private/identities.json:ro

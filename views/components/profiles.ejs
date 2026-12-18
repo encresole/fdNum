@@ -1,8 +1,8 @@
-<p class="note" role="status"><%= members.length %> profil<%= members.length>1?'s':'' %> · Recensement provisoire, sans indication d’adhésion</p>
+<p class="note" role="status"><%= members.length %> membre<%= members.length>1?'s':'' %> de la FDNum</p>
 <div class="profiles"><% for(const m of members){ %>
-<a class="profile" href="/annuaire/<%= m.id %>"><span aria-hidden="true"><%= m.id %></span>
-<div><h3><%= m.name.startsWith('Profil ')?m.institution:m.name %></h3>
-<% if(!m.name.startsWith('Profil ')){ %><%= m.institution %><br><% } %>
+<a class="profile" href="/annuaire/<%= m.id %>"><span aria-hidden="true"><%= (m.firstName.charAt(0) + m.lastName.charAt(0)).toUpperCase() %></span>
+<div><h3><%= m.firstName %> <%= m.lastName %></h3>
+<%= m.institution %><br>
 <%= m.units.join(' · ') %>
 <p><%= m.topics.join(' · ') %></p></div><%- include('arrow') %></a>
 <% } %></div>

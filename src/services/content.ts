@@ -20,7 +20,9 @@ export interface Course {
 
 export interface Researcher {
   id: string;
-  name: string;
+  firstName: string;
+  lastName: string;
+  roleConfirmed: boolean;
   role: string;
   institution: string;
   units: string[];
@@ -60,23 +62,9 @@ const demo = JSON.parse(
   readFileSync(join(__dirname, '../../data/demo.json'), 'utf8'),
 );
 let articles: NewsArticle[] = demo.news;
-const records: Omit<Researcher, 'name' | 'role'>[] = JSON.parse(
+const researchers: Researcher[] = JSON.parse(
   readFileSync(join(__dirname, '../../data/chercheurs.json'), 'utf8'),
 );
-const identities: Record<string, { name: string; role: string }> =
-  process.env.DIRECTORY_PREVIEW === '1'
-    ? JSON.parse(
-        readFileSync(join(__dirname, '../../private/identities.json'), 'utf8'),
-      )
-    : {};
-const researchers = records.map((record) => {
-  const identity = identities[record.id];
-  return {
-    ...record,
-    name: identity?.name || 'Profil ' + record.id,
-    role: identity?.role || '',
-  };
-});
 const courses: Course[] = JSON.parse(
   readFileSync(join(__dirname, '../../data/formations.json'), 'utf8'),
 );
