@@ -4,17 +4,40 @@
 <button id="mobile" aria-controls="primary" aria-expanded="false">Menu <span></span></button>
 <nav id="primary" aria-label="Principale">
 <% const links=[
- ['Accueil','/'],['La Fédération','/federation',['Présentation','Missions','Axes de recherche','Partenaires']],
- ['Annuaire','/annuaire'],['Actualités','/actualites'],['Événements','/evenements'],['Ressources','/ressources',['Légifrance','EUR-Lex','CNIL']],['Contact','/contact']]
+ ['Accueil','/'],
+ ['La Fédération','/federation',[
+   ['Présentation','/federation'],['Missions','/federation#section-1'],
+   ['Axes de recherche','/federation#section-2'],['Partenaires','/federation#section-3'],
+   ['Gouvernance','/federation#section-4'],['Adhésion','/contact#adhesion']
+ ]],
+ ['Annuaire','/annuaire',[
+   ['Chercheurs','/annuaire'],['Établissements','/structures'],
+   ['Laboratoires et structures','/structures#laboratoires']
+ ]],['Formations','/formations'],
+ ['Recherche','/recherche',[
+   ['Publications','/recherche'],['Thèses soutenues','/bibliographie?kind=Th%C3%A8ses'],
+   ['Projets','/recherche#projets'],['Groupes de recherche','/recherche#groupes']
+ ]],
+ ['Actualités','/actualites',[
+   ['À la une','/#latest'],['Toutes les actualités','/actualites'],
+   ['Agenda scientifique','/evenements'],['Soutenances','/evenements?category=Soutenances'],
+   ['Appels à projets','/evenements?category=Appels%20%C3%A0%20projets'],
+   ['Appels à communications','/evenements?category=Appels%20%C3%A0%20communications'],
+   ['Recrutement','/evenements?category=Recrutement'],['Concours de plaidoirie','/evenements#concours']
+ ]],
+ ['Ressources','/ressources',[
+   ['Veille juridique','/ressources'],['Bibliographie','/bibliographie'],
+   ['France','/ressources?kind=France'],['Union européenne','/ressources?kind=Union%20europ%C3%A9enne'],
+   ['Revues spécialisées','/ressources?kind=Revues']
+ ]],['Contact','/contact']]
 for(const [label,url,items] of links){ %>
-<div class="entry <%= path===url || (url!=='/' && path.startsWith(url+'/'))?'active':'' %>">
-<% if(items){ const id=url==='/federation'?'panel':'resources' %>
+<div class="entry <%= path===url || (url!=='/' && path.startsWith(url+'/')) || items?.some(([,href])=>href===path)?'active':'' %>">
+<% if(items){ const id='menu-'+url.slice(1) %>
 <button class="trigger" aria-expanded="false" aria-controls="<%= id %>"><%= label %></button>
 <a class="fallback" href="<%= url %>"><%= label %></a>
 <div id="<%= id %>" class="panel"><div class="wrap">
 <p class="label"><%= label %></p>
-<% items.forEach((item,i)=>{ %><a href="<%= url %>#section-<%= i %>"><%= item %></a><% }) %>
-<% if(id==='panel'){ %><a href="/contact#adhesion">Adhésion</a><% }else{ %><a href="/ressources">Toutes les ressources</a><% } %>
+<% for(const [item,href] of items){ %><a href="<%= href %>"><%= item %></a><% } %>
 </div></div>
 <% }else{ %>
 <a href="<%= url %>" <%- path===url?'aria-current="page"':'' %> class="<%= url==='/contact'?'btn small':'' %>"><%= label %><% if(url==='/contact'){ %> <%- include('../components/arrow') %><% } %></a>

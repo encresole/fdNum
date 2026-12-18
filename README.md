@@ -4,6 +4,15 @@ Prototype de stage L3 pour la Fédération Nationale du Droit du Numérique. [Vo
 
 Le site s’ouvre en mode clair, même si le système utilise le mode sombre. Le bouton lune/soleil mémorise le choix dans le navigateur.
 
+## Portail scientifique
+
+- [Annuaire](http://localhost:3000/annuaire) et [structures](http://localhost:3000/structures) — 103 profils numérotés, dont 95 dans la sélection France. Les affiliations ne prouvent aucune adhésion.
+- [Formations](http://localhost:3000/formations) — carte métropolitaine et filtre pour toutes les zones, 99 entrées.
+- [Recherche](http://localhost:3000/recherche), [bibliographie](http://localhost:3000/bibliographie) et [veille](http://localhost:3000/ressources) — 138 références et 40 sources à contrôler.
+- [Agenda](http://localhost:3000/evenements) — rencontres, soutenances, appels, recrutements et projet de concours.
+
+Consulter [la provenance et les limites des données](docs/DONNEES.md) avant toute diffusion. L’aperçu nominatif est réservé à un poste de travail isolé. Ne jamais le brancher au tunnel public.
+
 ## Mettre à jour le site
 
 ### 1. Windows — tester et envoyer sur GitHub
@@ -76,4 +85,4 @@ Depuis la racine avec Node 24 et npm, lancer `npm ci`, puis `npm run dev`. Ouvri
 
 Lire [l’analyse](docs/ANALYSE_PROJET.md), [le logo](docs/LOGO.md), [le design](docs/DESIGN_SYSTEM.md), [l’architecture](docs/ARCHITECTURE.md), [les intégrations](docs/INTEGRATIONS.md), [les contrôles](docs/TESTS.md), [le déploiement](docs/DEPLOIEMENT.md) et [les suites](docs/ROADMAP.md).
 
-Les membres, publications et événements servent à la démonstration. Ne pas publier sans validation éditoriale. Les fichiers graphiques de la FDNum ne sont pas couverts par la licence du code.
+Les actualités et événements locaux sont fictifs. Les annuaires et références proviennent des documents de travail reçus. Ne pas publier sans validation éditoriale. Les fichiers graphiques de la FDNum ne sont pas couverts par la licence du code.

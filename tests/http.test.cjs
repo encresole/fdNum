@@ -9,6 +9,37 @@ test('Pages publiques, erreurs, échappement et en-têtes', async (t) => {
   const get = (path) =>
     fetch('http://127.0.0.1:' + server.address().port + path);
   assert.deepEqual(await (await get('/health')).json(), { status: 'ok' });
+  for (const [path, count] of [
+    ['/ressources', 40],
+    ['/ressources?kind=Revues', 10],
+    ['/bibliographie', 138],
+    ['/bibliographie?kind=Th%C3%A8ses', 45],
+    ['/ressources?q=zzzzz', 0],
+  ]) {
+    const body = await (await get(path)).text();
+    assert.equal(body.match(/class="reference"/g)?.length || 0, count, path);
+    assert.doesNotMatch(body, /utm_source|href="http:/);
+  }
+  for (const path of [
+    '/ressources?kind=Theses',
+    '/bibliographie?theme=x',
+    '/evenements?category=x',
+  ]) {
+    assert.equal((await get(path)).status, 400);
+  }
+  for (const [filters, count] of [
+    ['', 99],
+    ['level=DU', 11],
+    ['level=M1', 48],
+    ['level=M2', 40],
+    ['region=Corse&level=M1', 1],
+    ['q=zzzzzz', 0],
+  ]) {
+    const body = await (await get('/formations?' + filters)).text();
+    assert.equal(body.match(/class="course"/g)?.length || 0, count, filters);
+    assert.doesNotMatch(body, /mailto:|href="http:/);
+  }
+  assert.equal((await get('/formations?level=invalid')).status, 400);
   for (const path of [
     '/annuaire?sort=x',
     '/annuaire?topic=x',
@@ -31,5 +62,15 @@ test('Pages publiques, erreurs, échappement et en-têtes', async (t) => {
   const res = await get('/annuaire?q=%3Cscript%3E');
   assert.match(res.headers.get('content-security-policy'), /script-src 'self'/);
   assert.match(await res.text(), /&lt;script&gt;/);
-  assert.match(await (await get('/annuaire?q=elise')).text(), /Élise Fabre/);
+  for (const [filters, count] of [
+    ['', 95],
+    ['scope=all', 103],
+    ['scope=international', 8],
+    ['unit=DANTE', 5],
+    ['q=002&topic=Donn%C3%A9es%20personnelles', 1],
+  ]) {
+    const body = await (await get('/annuaire?' + filters)).text();
+    assert.equal(body.match(/class="profile"/g)?.length, count, filters);
+  }
+  assert.equal((await get('/annuaire?unit=unknown')).status, 400);
 });

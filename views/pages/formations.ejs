@@ -1,0 +1,57 @@
+<div class="catalog">
+  <div>
+    <h2>Choisir un cursus</h2>
+    <p>Recherchez un diplôme universitaire, une première année de master ou un parcours spécialisé. La catégorie M2 regroupe aussi des mentions complètes, mastères et doubles diplômes.</p>
+    <form method="get" action="/formations#resultats">
+      <label>Intitulé ou établissement
+        <input type="search" name="q" maxlength="80" value="<%= q %>" placeholder="Ex. cybersécurité, Lyon">
+      </label>
+      <label>Niveau
+        <select name="level">
+          <option value="">Tous les niveaux</option>
+          <% for (const l of levels) { %>
+            <option <%= l===level?'selected':'' %>><%= l %></option>
+          <% } %>
+        </select>
+      </label>
+      <label>Région ou périmètre
+        <select name="region">
+          <option value="">Toutes les zones</option>
+          <% for (const area of areas) { %>
+            <option <%= area===region?'selected':'' %>><%= area %></option>
+          <% } %>
+        </select>
+      </label>
+      <button class="btn">Rechercher</button>
+      <a href="/formations">Réinitialiser</a>
+    </form>
+  </div>
+  <figure>
+    <svg viewBox="0 0 450 435" aria-label="Formations par région métropolitaine" role="group">
+      <% for (const zone of map) { %>
+        <a href="<%= zone.href %>" aria-label="<%= zone.name %> (<%= zone.count %>)" aria-current="<%= zone.name===region?'true':'false' %>">
+          <title><%= zone.name %> · <%= zone.count %></title>
+          <path d="<%= zone.path %>"/>
+          <text x="<%= zone.x %>" y="<%= zone.y %>" text-anchor="middle" dominant-baseline="central"><%= zone.count %></text>
+        </a>
+      <% } %>
+    </svg>
+    <figcaption>Choisissez une région. Les chiffres tiennent compte de la recherche et du niveau appliqués. La Polynésie et les autres périmètres figurent dans le filtre.</figcaption>
+  </figure>
+</div>
+<h2 id="resultats"><%= courses.length || 'Aucune' %> formation<%= courses.length>1?'s':'' %> <%= region?'· '+region:'' %></h2>
+<p class="note">Recensement provisoire. Région estimée selon l’établissement. Vérifiez le campus et l’ouverture du cursus auprès de celui-ci.</p>
+<% for(const course of courses){ %>
+  <article class="course">
+    <strong><%= course.level %></strong>
+    <div>
+      <h3><%= course.title %></h3>
+      <p><%= course.institution %> · <%= course.region %></p>
+    </div>
+    <% if(course.url){ %>
+      <a href="<%= course.url %>" aria-label="Consulter la fiche de la formation <%= course.title %>">Consulter ↗</a>
+    <% } %>
+  </article>
+<% } %>
+<a class="text" href="/formations">Afficher toutes les formations</a>
+<p class="note">Contours IGN Admin Express COG 2018, via <a href="https://github.com/gregoiredavid/france-geojson">France GeoJSON</a>, Licence ouverte. Tracés simplifiés.</p>

@@ -1,6 +1,7 @@
 @use 'navigation';
 @use 'spotlight';
 @use 'footer';
+@use 'catalog';
 $ink: #102a4c;
 $gold: #cda887;
 $line: #d9dee7;
@@ -387,6 +388,8 @@ footer strong {
   }
 }
 .profile span {
+  white-space: nowrap;
+  flex: none;
   background: var(--wash);
   padding: 16px;
   font-weight: bold;

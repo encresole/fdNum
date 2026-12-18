@@ -1,0 +1,1194 @@
+[
+  {
+    "id": "001",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Propriété intellectuelle",
+      "Plateformes et réseaux",
+      "Contrats et économie"
+    ],
+    "bio": "Droit du numérique, intelligence artificielle, propriété intellectuelle, régulation des plateformes, droit du marché"
+  },
+  {
+    "id": "002",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Contrats et économie",
+      "Droit des données"
+    ],
+    "bio": "Droit civil du numérique, données personnelles, communs numériques, économie numérique"
+  },
+  {
+    "id": "003",
+    "institution": "Université Paris-Saclay / Université d'Évry",
+    "units": [
+      "CERDI",
+      "CRLD"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, droit d'auteur, droit du numérique, intelligence artificielle"
+  },
+  {
+    "id": "004",
+    "institution": "Université de Caen Normandie",
+    "units": [
+      "Institut caennais de recherche juridique (ICReJ)"
+    ],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Droit des données"
+    ],
+    "bio": "Droit du numérique, données à caractère personnel, droit civil"
+  },
+  {
+    "id": "005",
+    "institution": "Avignon Université",
+    "units": [
+      "LBNC"
+    ],
+    "international": false,
+    "topics": [
+      "Droit public",
+      "Droit des données"
+    ],
+    "bio": "Droit du numérique (droit des données numériques), droit public, intégration régionale"
+  },
+  {
+    "id": "006",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "École de droit de la Sorbonne"
+    ],
+    "international": false,
+    "topics": [
+      "Droit public"
+    ],
+    "bio": "Administration numérique, droit public du numérique, gouvernement ouvert"
+  },
+  {
+    "id": "007",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit public",
+      "Droit des données"
+    ],
+    "bio": "Administration numérique, gouvernement ouvert, données publiques"
+  },
+  {
+    "id": "008",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Droit d'auteur, création numérique"
+  },
+  {
+    "id": "009",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "CAVEJ"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie",
+      "Technologies juridiques"
+    ],
+    "bio": "Droit des sociétés, informatique juridique, blockchain, legaltech"
+  },
+  {
+    "id": "010",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "École de droit de la Sorbonne"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, droit du numérique (DU Sorbonne IT)"
+  },
+  {
+    "id": "011",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit du numérique"
+    ],
+    "bio": "Droit du numérique (DU Sorbonne IT)"
+  },
+  {
+    "id": "012",
+    "institution": "Université Paris-Panthéon-Assas",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété industrielle, droit du numérique"
+  },
+  {
+    "id": "013",
+    "institution": "Université Paris-Panthéon-Assas",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit public"
+    ],
+    "bio": "Droit public, technologies numériques"
+  },
+  {
+    "id": "014",
+    "institution": "Université de Rennes",
+    "units": [
+      "Faculté de droit et de science politique"
+    ],
+    "international": false,
+    "topics": [
+      "Droit du numérique"
+    ],
+    "bio": "Droit privé, droit du numérique"
+  },
+  {
+    "id": "015",
+    "institution": "Université de Rennes",
+    "units": [
+      "Faculté de droit et de science politique"
+    ],
+    "international": false,
+    "topics": [
+      "Sécurité numérique"
+    ],
+    "bio": "Droit du numérique, cybersécurité"
+  },
+  {
+    "id": "016",
+    "institution": "Université de Montpellier",
+    "units": [
+      "LICeM"
+    ],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Propriété intellectuelle",
+      "Droit des données"
+    ],
+    "bio": "Propriété intellectuelle, droit du numérique, données personnelles"
+  },
+  {
+    "id": "017",
+    "institution": "Université Paris-Saclay",
+    "units": [
+      "Graduate School Droit"
+    ],
+    "international": false,
+    "topics": [
+      "Sécurité numérique",
+      "Plateformes et réseaux"
+    ],
+    "bio": "Droit de l'espace, télécommunications, cyberdéfense"
+  },
+  {
+    "id": "018",
+    "institution": "Université Paris-Saclay – UVSQ",
+    "units": [
+      "DANTE"
+    ],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Propriété intellectuelle",
+      "Droit des données"
+    ],
+    "bio": "Propriété intellectuelle, droit du numérique, données personnelles, logiciels libres"
+  },
+  {
+    "id": "019",
+    "institution": "Université Paris-Saclay",
+    "units": [
+      "Graduate School Droit"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, droit du numérique, droit de l'espace"
+  },
+  {
+    "id": "020",
+    "institution": "Université de Strasbourg",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Économie numérique, contrats numériques"
+  },
+  {
+    "id": "021",
+    "institution": "Université de Strasbourg",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Commerce électronique"
+  },
+  {
+    "id": "022",
+    "institution": "Université de Strasbourg",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Justice numérique"
+    ],
+    "bio": "Cyberjustice, procédure"
+  },
+  {
+    "id": "023",
+    "institution": "Université Toulouse 1 Capitole",
+    "units": [
+      "IRDEIC",
+      "IDP"
+    ],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Droit du numérique, intelligence artificielle, données personnelles"
+  },
+  {
+    "id": "024",
+    "institution": "Université Toulouse 1 Capitole",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Plateformes et réseaux"
+    ],
+    "bio": "Droit des médias, communication numérique"
+  },
+  {
+    "id": "025",
+    "institution": "Université Toulouse 1 Capitole",
+    "units": [
+      "IRIT"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle"
+    ],
+    "bio": "Intelligence artificielle, aide à la décision"
+  },
+  {
+    "id": "026",
+    "institution": "Université d'Ottawa (anciennement Toulouse 1 Capitole)",
+    "units": [],
+    "international": true,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Intelligence artificielle, droit du numérique, régulation des données"
+  },
+  {
+    "id": "027",
+    "institution": "Aix-Marseille Université",
+    "units": [
+      "Faculté de droit"
+    ],
+    "international": false,
+    "topics": [
+      "Plateformes et réseaux"
+    ],
+    "bio": "Droit du numérique, droit de la communication"
+  },
+  {
+    "id": "028",
+    "institution": "Aix-Marseille Université",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Création artistique et numérique, propriété littéraire et artistique"
+  },
+  {
+    "id": "029",
+    "institution": "Aix-Marseille Université",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, droit du numérique, technologies avancées"
+  },
+  {
+    "id": "030",
+    "institution": "Aix-Marseille Université",
+    "units": [
+      "IDA"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle",
+      "Contrats et économie"
+    ],
+    "bio": "Droit des affaires, propriété intellectuelle, numérique"
+  },
+  {
+    "id": "031",
+    "institution": "Université de Lille",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit du numérique"
+    ],
+    "bio": "Droit du numérique"
+  },
+  {
+    "id": "032",
+    "institution": "Université Paris Nanterre",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Droit public"
+    ],
+    "bio": "Droit public du numérique, administration numérique"
+  },
+  {
+    "id": "033",
+    "institution": "Université Paris Nanterre",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Droit du numérique"
+    ],
+    "bio": "Droit du numérique, société de l'information"
+  },
+  {
+    "id": "034",
+    "institution": "Université de La Rochelle",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Sécurité numérique"
+    ],
+    "bio": "Sécurité numérique, tiers de confiance"
+  },
+  {
+    "id": "035",
+    "institution": "Université de Corse Pascal Paoli",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit du numérique"
+    ],
+    "bio": "Droit du numérique"
+  },
+  {
+    "id": "036",
+    "institution": "Avignon Université",
+    "units": [
+      "LBNC"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle",
+      "Droit des données"
+    ],
+    "bio": "Droit du numérique, droit des données numériques, propriété intellectuelle"
+  },
+  {
+    "id": "037",
+    "institution": "IMT Atlantique",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Sécurité numérique"
+    ],
+    "bio": "Gouvernance numérique, cybersécurité, intelligence artificielle"
+  },
+  {
+    "id": "038",
+    "institution": "Université Côte d'Azur",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, nouvelles technologies"
+  },
+  {
+    "id": "039",
+    "institution": "Université Côte d'Azur",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, nouvelles technologies, intelligence artificielle"
+  },
+  {
+    "id": "040",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "CEIPI"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Technologies juridiques"
+    ],
+    "bio": "Intelligence artificielle, LegalTech, transformation numérique, AI Act"
+  },
+  {
+    "id": "041",
+    "institution": "Université Paris-Panthéon-Assas",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle"
+    ],
+    "bio": "Innovation, intelligence artificielle, numérique"
+  },
+  {
+    "id": "042",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Justice numérique"
+    ],
+    "bio": "Justice numérique, preuve électronique"
+  },
+  {
+    "id": "043",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Justice numérique"
+    ],
+    "bio": "Justice numérique, dématérialisation de la justice"
+  },
+  {
+    "id": "044",
+    "institution": "Université Paris-Saclay",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit du numérique"
+    ],
+    "bio": "Gouvernance numérique, droit international du numérique"
+  },
+  {
+    "id": "045",
+    "institution": "Université Paris Cité",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Droit des données"
+    ],
+    "bio": "Santé numérique, données de santé"
+  },
+  {
+    "id": "046",
+    "institution": "Université Sorbonne Paris Nord (ex-Paris 13)",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Technologies juridiques"
+    ],
+    "bio": "Smart contracts, blockchain"
+  },
+  {
+    "id": "047",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie",
+      "Droit des données"
+    ],
+    "bio": "Contrats numériques, droit des données"
+  },
+  {
+    "id": "048",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Propriété intellectuelle",
+      "Droit des données"
+    ],
+    "bio": "Propriété intellectuelle, intelligence artificielle, données"
+  },
+  {
+    "id": "049",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit des contrats, numérique"
+  },
+  {
+    "id": "050",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit de la consommation, numérique"
+  },
+  {
+    "id": "051",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie",
+      "Droit des données"
+    ],
+    "bio": "Droit des contrats, données, numérique"
+  },
+  {
+    "id": "052",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit des contrats, régulation économique, numérique"
+  },
+  {
+    "id": "053",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Intelligence artificielle, données, numérique"
+  },
+  {
+    "id": "054",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Intelligence artificielle, données, numérique"
+  },
+  {
+    "id": "055",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Intelligence artificielle, données, numérique"
+  },
+  {
+    "id": "056",
+    "institution": "Université de Lille",
+    "units": [
+      "CRDP"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Intelligence artificielle, données, numérique"
+  },
+  {
+    "id": "057",
+    "institution": "Université de Rennes",
+    "units": [
+      "IODE"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Contrats, responsabilité, numérique"
+  },
+  {
+    "id": "058",
+    "institution": "Université de Rennes",
+    "units": [
+      "IODE"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Intelligence artificielle, données"
+  },
+  {
+    "id": "059",
+    "institution": "Université de Rennes",
+    "units": [
+      "IODE"
+    ],
+    "international": false,
+    "topics": [
+      "Droit des données"
+    ],
+    "bio": "Données, numérique"
+  },
+  {
+    "id": "060",
+    "institution": "Université de Rennes",
+    "units": [
+      "IODE"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Contrats, responsabilité, numérique"
+  },
+  {
+    "id": "061",
+    "institution": "Université de Rennes",
+    "units": [
+      "IODE"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Données, IA"
+  },
+  {
+    "id": "062",
+    "institution": "Université de Poitiers",
+    "units": [
+      "CECOJI"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle",
+      "Droit des données"
+    ],
+    "bio": "Propriété intellectuelle, droit du numérique et des données"
+  },
+  {
+    "id": "063",
+    "institution": "Université de Poitiers",
+    "units": [
+      "CECOJI"
+    ],
+    "international": false,
+    "topics": [
+      "Droit des données"
+    ],
+    "bio": "Droit du numérique et des données"
+  },
+  {
+    "id": "064",
+    "institution": "Université de Poitiers",
+    "units": [
+      "CECOJI"
+    ],
+    "international": false,
+    "topics": [
+      "Droit des données"
+    ],
+    "bio": "Droit du numérique et des données"
+  },
+  {
+    "id": "065",
+    "institution": "Université Grenoble Alpes / Université de Montpellier (selon collaborations)",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, droit du numérique"
+  },
+  {
+    "id": "066",
+    "institution": "Université Grenoble Alpes",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit du numérique"
+    ],
+    "bio": "Droit du numérique"
+  },
+  {
+    "id": "067",
+    "institution": "Université Jean Moulin Lyon 3 / Université Grenoble Alpes (selon collaborations)",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, droit du numérique"
+  },
+  {
+    "id": "068",
+    "institution": "Université Jean Moulin Lyon 3",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit économique, droit du numérique"
+  },
+  {
+    "id": "069",
+    "institution": "Université Jean Moulin Lyon 3",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Sécurité numérique"
+    ],
+    "bio": "Cybersécurité, droit du numérique"
+  },
+  {
+    "id": "070",
+    "institution": "Université Jean Moulin Lyon 3",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Plateformes et réseaux",
+      "Contrats et économie",
+      "Droit des données"
+    ],
+    "bio": "Commerce électronique, plateformes, données personnelles"
+  },
+  {
+    "id": "071",
+    "institution": "Université de Montpellier",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit des affaires, numérique"
+  },
+  {
+    "id": "072",
+    "institution": "Université de Montpellier",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit des contrats, numérique"
+  },
+  {
+    "id": "073",
+    "institution": "Université de Bordeaux",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Propriété intellectuelle, numérique"
+  },
+  {
+    "id": "074",
+    "institution": "Université de Bordeaux",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit du numérique"
+    ],
+    "bio": "Droit des nouvelles technologies"
+  },
+  {
+    "id": "075",
+    "institution": "Université de Bordeaux",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit des affaires, aspects numériques"
+  },
+  {
+    "id": "076",
+    "institution": "Université de Nantes",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit des contrats, numérique"
+  },
+  {
+    "id": "077",
+    "institution": "Université de Nantes",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Plateformes et réseaux"
+    ],
+    "bio": "Plateformes numériques, travail numérique"
+  },
+  {
+    "id": "078",
+    "institution": "Université d'Angers",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Droit des données"
+    ],
+    "bio": "Données personnelles, numérique"
+  },
+  {
+    "id": "079",
+    "institution": "Université de Lorraine",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Droit public"
+    ],
+    "bio": "Administration numérique"
+  },
+  {
+    "id": "080",
+    "institution": "Université de Lorraine",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Commerce électronique, droit international"
+  },
+  {
+    "id": "081",
+    "institution": "CNRS",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Technologies juridiques"
+    ],
+    "bio": "Intelligence artificielle, informatique juridique"
+  },
+  {
+    "id": "082",
+    "institution": "Orange Labs",
+    "units": [
+      "Vecam"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Gouvernance des données, intelligence artificielle"
+  },
+  {
+    "id": "083",
+    "institution": "Université de Montréal (Canada)",
+    "units": [],
+    "international": true,
+    "topics": [
+      "Plateformes et réseaux"
+    ],
+    "bio": "Gouvernance de l'internet"
+  },
+  {
+    "id": "084",
+    "institution": "Université de Montréal (Canada)",
+    "units": [
+      "Laboratoire de cyberjustice"
+    ],
+    "international": true,
+    "topics": [
+      "Justice numérique"
+    ],
+    "bio": "Cyberjustice"
+  },
+  {
+    "id": "085",
+    "institution": "Université de Montréal (Canada)",
+    "units": [],
+    "international": true,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Contrats électroniques"
+  },
+  {
+    "id": "086",
+    "institution": "Sciences Po Paris / KU Leuven (Belgique)",
+    "units": [],
+    "international": true,
+    "topics": [
+      "Propriété intellectuelle",
+      "Droit des données"
+    ],
+    "bio": "Propriété intellectuelle, données"
+  },
+  {
+    "id": "087",
+    "institution": "Hors de France",
+    "units": [],
+    "international": true,
+    "topics": [
+      "Données personnelles",
+      "Sécurité numérique"
+    ],
+    "bio": "RGPD, cybersécurité"
+  },
+  {
+    "id": "088",
+    "institution": "KU Leuven (Belgique)",
+    "units": [],
+    "international": true,
+    "topics": [
+      "Plateformes et réseaux"
+    ],
+    "bio": "Plateformes numériques, Digital Services Act (DSA)"
+  },
+  {
+    "id": "089",
+    "institution": "Politecnico di Torino (Italie)",
+    "units": [],
+    "international": true,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "AI Act, gouvernance des données"
+  },
+  {
+    "id": "090",
+    "institution": "Télécom Paris (IP Paris)",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle",
+      "Droit des données"
+    ],
+    "bio": "Droit du numérique, intelligence artificielle, régulation des données"
+  },
+  {
+    "id": "091",
+    "institution": "Ministère de l'Éducation nationale (ex-CERDI Paris-Saclay)",
+    "units": [],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Sécurité numérique",
+      "Droit des données"
+    ],
+    "bio": "Droit du numérique, données personnelles, cybersécurité"
+  },
+  {
+    "id": "092",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Intelligence artificielle"
+    ],
+    "bio": "Intelligence artificielle et prédiction en droit privé"
+  },
+  {
+    "id": "093",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Plateformes et réseaux"
+    ],
+    "bio": "Interopérabilité, plateformes numériques structurantes"
+  },
+  {
+    "id": "094",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle",
+      "Plateformes et réseaux"
+    ],
+    "bio": "Droit d'accès à internet, droit d'auteur, hyperliens"
+  },
+  {
+    "id": "095",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Droit public"
+    ],
+    "bio": "Droit public numérique, terminologie juridique du numérique"
+  },
+  {
+    "id": "096",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Technologies juridiques"
+    ],
+    "bio": "CNIL, droit du numérique à l'ère de l'informatique et des libertés"
+  },
+  {
+    "id": "097",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Veille et analyse informationnelles, propriété littéraire et artistique numérique"
+  },
+  {
+    "id": "098",
+    "institution": "Université Paris 1 Panthéon-Sorbonne",
+    "units": [
+      "IRJS-DReDIS"
+    ],
+    "international": false,
+    "topics": [
+      "Droit des données"
+    ],
+    "bio": "Transferts de données"
+  },
+  {
+    "id": "099",
+    "institution": "Université Paris-Saclay – UVSQ",
+    "units": [
+      "DANTE"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit des affaires et nouvelles technologies"
+  },
+  {
+    "id": "100",
+    "institution": "Université Paris-Saclay – UVSQ",
+    "units": [
+      "DANTE"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle",
+      "Contrats et économie",
+      "Justice numérique"
+    ],
+    "bio": "Arbitrage, commerce international, propriété intellectuelle et numérique"
+  },
+  {
+    "id": "101",
+    "institution": "Université Paris-Saclay – UVSQ",
+    "units": [
+      "DANTE"
+    ],
+    "international": false,
+    "topics": [
+      "Contrats et économie"
+    ],
+    "bio": "Droit des affaires et nouvelles technologies"
+  },
+  {
+    "id": "102",
+    "institution": "Université Paris-Saclay – UVSQ",
+    "units": [
+      "DANTE"
+    ],
+    "international": false,
+    "topics": [
+      "Données personnelles",
+      "Droit des données"
+    ],
+    "bio": "Responsabilités en matière de données personnelles, RGPD, cloud personnel"
+  },
+  {
+    "id": "103",
+    "institution": "Université Paris-Saclay",
+    "units": [
+      "CERDI"
+    ],
+    "international": false,
+    "topics": [
+      "Propriété intellectuelle"
+    ],
+    "bio": "Droit privé, propriété intellectuelle et numérique"
+  }
+]

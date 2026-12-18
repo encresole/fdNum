@@ -1,5 +1,5 @@
-<p class="note">Agenda de démonstration</p>
+<p class="note"><%= events.length ? 'Agenda de démonstration' : 'Aucune annonce à venir dans cette rubrique.' %></p>
 <% for(const event of events){ %>
 <article class="event reveal"><time datetime="<%= event.date %>"><%= dateFr(event.date) %></time>
-<div><h3><%= event.title %></h3><p><%= event.description %></p></div><strong><%= event.place %></strong></article>
+<div><small><%= event.category %></small><h3><%= event.title %></h3><p><%= event.description %></p></div><strong><%= event.place %></strong></article>
 <% } %>

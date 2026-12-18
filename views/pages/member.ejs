@@ -1,3 +1,10 @@
-<p class="label">Profil fictif</p><p><%= member.role %> · <%= member.city %></p>
-<h2><%= member.topic %></h2><p><%= member.bio %></p>
+<p class="label">Fiche provisoire · <%= member.international?'Liens internationaux':'France' %></p>
+<% if(member.role){ %><p><%= member.role %></p><% } %>
+<h2>Rattachement recensé</h2>
+<p><%= member.institution %></p>
+<% for(const unit of member.units){ %>
+  <p><a class="text" href="/annuaire?scope=all&amp;unit=<%= encodeURIComponent(unit) %>"><%= unit %> ↗</a></p>
+<% } %>
+<h2>Domaines de recherche</h2><p><%= member.bio %></p>
+<p class="note">Informations à confirmer auprès de l’établissement. La présence dans l’annuaire ne vaut pas adhésion à la FDNum.</p>
 <%- include('../components/link',{href:'/annuaire',label:'Retour à l’annuaire',kind:'text'}) %>

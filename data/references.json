@@ -1,0 +1,1094 @@
+[
+  {
+    "kind": "Revues",
+    "theme": "Revues françaises",
+    "title": "Expertises des systèmes d’information",
+    "detail": "Revue professionnelle mensuelle. Droit et actualité des systèmes d’information : données personnelles, IA, cybersécurité, responsabilité, propriété intellectuelle, régulation et prospective. Son site présente les numéros et sommaires récents.",
+    "url": "https://www.expertises.info/"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues françaises",
+    "title": "L’Essentiel – Droit du numérique",
+    "detail": "Revue mensuelle en ligne de veille juridique : données, IA, marchés numériques, sécurité, services et réseaux de communication, actifs numériques, procédure et droits étrangers. Les numéros sont consultables sur la base Lextenso.",
+    "url": "https://stream.labase-lextenso.fr/l-essentiel-droit-du-numerique"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues françaises",
+    "title": "Revue internationale de droit des données et du numérique (RIDDN)",
+    "detail": "Revue universitaire en accès libre. Données et libertés, régulation de la société numérique, surveillance, neutralité du Net, cybercriminalité, administration numérique, open data et gouvernance publique.",
+    "url": "https://ojs.imodev.org/?journal=RIDDN"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues françaises",
+    "title": "Dalloz IP/IT",
+    "detail": "Droit du numérique et propriété intellectuelle : données personnelles, commerce électronique, circulation de l’information, sécurité informatique, droit d’auteur et propriété industrielle.",
+    "url": "https://boutique.lefebvre-dalloz.fr/dalloz-ip-it.html"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues françaises",
+    "title": "Communication – Commerce électronique",
+    "detail": "Propriété intellectuelle, réseaux, médias, commerce électronique, communications et régulation des contenus. Revue LexisNexis ; vérifier le sommaire de chaque numéro pour la part consacrée au numérique.",
+    "url": "https://www.lexisnexis.fr/"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues françaises",
+    "title": "Revue Lamy droit de l’immatériel",
+    "detail": "Propriété intellectuelle, droit du numérique et médias : données personnelles, IA, cybersécurité, services de confiance, droit d’auteur, marché numérique et droit de la presse.",
+    "url": "https://boutique.lamy-liaisons.fr/produit/lamy/immateriel/revue-lamy-droit-immateriel.html"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues européennes et internationales",
+    "title": "European Data Protection Law Review (EDPL)",
+    "detail": "RGPD, vie privée, transferts de données, libertés publiques, accès à l’information et jurisprudence européenne. Publication en anglais ; accès et options d’abonnement sur le site de l’éditeur.",
+    "url": "https://www.lexxion.eu/en/journals/edpl/"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues européennes et internationales",
+    "title": "JIPITEC — Journal of Intellectual Property, Information Technology and E-Commerce Law",
+    "detail": "Propriété intellectuelle, technologies de l’information et commerce électronique, avec un accent sur le droit de l’Union et les droits européens. Articles principalement en anglais, avec aussi d’autres langues européennes.",
+    "url": "https://www.jipitec.eu/jipitec/en/about"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues européennes et internationales",
+    "title": "European Journal of Law and Technology (EJLT)",
+    "detail": "Droit des technologies, propriété intellectuelle, médias, gouvernance numérique, criminalité, commerce et droits fondamentaux.",
+    "url": "https://www.ejlt.org/index.php/ejlt/about"
+  },
+  {
+    "kind": "Revues",
+    "theme": "Revues européennes et internationales",
+    "title": "Revue du droit des technologies de l’information (RDTI)",
+    "detail": "Contrats informatiques, commerce électronique, concurrence, propriété intellectuelle, cybercriminalité, communications électroniques, vie privée et médias sociaux.",
+    "url": "https://www.youtube.com/watch?v=U4-p3G569SA"
+  },
+  {
+    "kind": "France",
+    "theme": "Données personnelles, vie privée et libertés",
+    "title": "CNIL",
+    "detail": "données personnelles, RGPD, cookies, prospection, vidéosurveillance, IA et ressources pratiques",
+    "url": "https://www.cnil.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Données personnelles, vie privée et libertés",
+    "title": "Légifrance",
+    "detail": "textes législatifs et réglementaires, codes, jurisprudence et conventions",
+    "url": "https://www.legifrance.gouv.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Données personnelles, vie privée et libertés",
+    "title": "Conseil d’État",
+    "detail": "décisions et actualités concernant notamment les données, les services publics numériques et les libertés",
+    "url": "https://www.conseil-etat.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Plateformes, audiovisuel, contenus et communications",
+    "title": "ARCOM",
+    "detail": "audiovisuel, plateformes en ligne, protection des publics, contenus et régulation des médias",
+    "url": "https://www.arcom.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Plateformes, audiovisuel, contenus et communications",
+    "title": "ARCEP",
+    "detail": "communications électroniques, opérateurs, réseaux, internet et régulation postale",
+    "url": "https://www.arcep.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Plateformes, audiovisuel, contenus et communications",
+    "title": "Commission nationale consultative des droits de l’homme (CNCDH)",
+    "detail": "avis et travaux sur les droits fondamentaux, notamment en ligne",
+    "url": "https://www.cncdh.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Cybersécurité et incidents numériques",
+    "title": "ANSSI",
+    "detail": "cybersécurité, recommandations, prévention et réponse aux incidents",
+    "url": "https://cyber.gouv.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Cybersécurité et incidents numériques",
+    "title": "Cybermalveillance.gouv.fr",
+    "detail": "assistance et prévention pour les particuliers, entreprises et collectivités",
+    "url": "https://www.cybermalveillance.gouv.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Droit d’auteur, propriété intellectuelle et création",
+    "title": "INPI",
+    "detail": "brevets, marques, dessins et modèles, propriété industrielle",
+    "url": "https://www.inpi.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Droit d’auteur, propriété intellectuelle et création",
+    "title": "Ministère de la Culture",
+    "detail": "politiques relatives à la création, aux médias et au droit d’auteur",
+    "url": "https://www.culture.gouv.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Droit d’auteur, propriété intellectuelle et création",
+    "title": "Légifrance – Code de la propriété intellectuelle",
+    "detail": "textes applicables",
+    "url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/"
+  },
+  {
+    "kind": "France",
+    "theme": "Travaux parlementaires et politiques publiques",
+    "title": "Assemblée nationale",
+    "detail": "projets et propositions de loi, rapports, questions et débats",
+    "url": "https://www.assemblee-nationale.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Travaux parlementaires et politiques publiques",
+    "title": "Sénat",
+    "detail": "rapports, dossiers législatifs et travaux de contrôle",
+    "url": "https://www.senat.fr/"
+  },
+  {
+    "kind": "France",
+    "theme": "Travaux parlementaires et politiques publiques",
+    "title": "DINUM",
+    "detail": "numérique de l’État, services publics numériques et données publiques",
+    "url": "https://www.numerique.gouv.fr/"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Portail d’entrée : politiques numériques de l’UE",
+    "title": "Économie et société numériques",
+    "detail": "portail général de la Commission",
+    "url": "https://commission.europa.eu/topics/digital-economy-and-society_fr"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Portail d’entrée : politiques numériques de l’UE",
+    "title": "Bâtir l’avenir numérique de l’Europe",
+    "detail": "portail de politique numérique de la Commission",
+    "url": "https://digital-strategy.ec.europa.eu/fr"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Régulation des plateformes et des marchés numériques",
+    "title": "Règlement sur les services numériques (DSA)",
+    "detail": "obligations des intermédiaires et plateformes, contenus illicites, transparence, recours et risques systémiques",
+    "url": "https://digital-strategy.ec.europa.eu/fr/policies/digital-services-act"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Régulation des plateformes et des marchés numériques",
+    "title": "Plateformes et moteurs de recherche de très grande taille",
+    "detail": "suivi des services désignés au titre du DSA et de leurs obligations renforcées",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-vlops"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Régulation des plateformes et des marchés numériques",
+    "title": "Règlement sur les marchés numériques (DMA)",
+    "detail": "obligations applicables aux contrôleurs d’accès (gatekeepers) et règles de concurrence dans les marchés numériques. À consulter sur le portail « Bâtir l’avenir numérique de l’Europe », rubrique Digital Markets Act. Le DSA et le DMA ont des objets distincts",
+    "url": "https://digital-markets-act.ec.europa.eu/"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Intelligence artificielle",
+    "title": "Intelligence artificielle",
+    "detail": "page générale de la Commission sur la politique européenne en matière d’IA",
+    "url": "https://commission.europa.eu/topics/artificial-intelligence_fr"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Intelligence artificielle",
+    "title": "AI Act",
+    "detail": "règlement européen sur l’intelligence artificielle",
+    "url": "https://commission.europa.eu/topics/artificial-intelligence_en"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Données, cloud et gouvernance des données",
+    "title": "Données et informatique en nuage",
+    "detail": "partage et réutilisation des données, économie des données et infrastructures cloud. La rubrique est signalée dans le portail général de la Commission",
+    "url": "https://commission.europa.eu/topics/digital-economy-and-society_fr"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Cybersécurité",
+    "title": "Cybersécurité",
+    "detail": "mesures européennes, résilience, infrastructures critiques et coopération contre les cybermenaces",
+    "url": "https://commission.europa.eu/topics/digital-economy-and-society/cybersecurity_fr"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Cybersécurité",
+    "title": "ENISA",
+    "detail": "Agence de l’Union européenne pour la cybersécurité",
+    "url": "https://www.enisa.europa.eu/"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Transformation numérique, connectivité et souveraineté",
+    "title": "Décennie numérique européenne",
+    "detail": "objectifs de transformation numérique à l’horizon 2030, compétences, services publics, infrastructures et entreprises.",
+    "url": "https://commission.europa.eu/topics/digital-economy-and-society_en"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Transformation numérique, connectivité et souveraineté",
+    "title": "DG CONNECT",
+    "detail": "direction générale de la Commission chargée des réseaux de communication, contenus et technologies",
+    "url": "https://commission.europa.eu/about/departments-and-executive-agencies/communications-networks-content-and-technology/what-we-do-communications-networks-content-and-technology_en"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Transformation numérique, connectivité et souveraineté",
+    "title": "Souveraineté technologique européenne",
+    "detail": "initiatives concernant les capacités et dépendances technologiques de l’Europe",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-tech-sovereignty"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Où consulter les textes et décisions européens ?",
+    "title": "EUR-Lex",
+    "detail": "règlements, directives, décisions et Journal officiel de l’UE",
+    "url": "https://eur-lex.europa.eu/"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Où consulter les textes et décisions européens ?",
+    "title": "CURIA",
+    "detail": "jurisprudence de la Cour de justice de l’Union européenne",
+    "url": "https://curia.europa.eu/"
+  },
+  {
+    "kind": "Union européenne",
+    "theme": "Où consulter les textes et décisions européens ?",
+    "title": "Commission européenne – consultations",
+    "detail": "consultations et appels à contributions, accessibles depuis les pages thématiques ou le portail Have Your Say",
+    "url": "https://have-your-say.ec.europa.eu/"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Christiane Féral-Schuhl (dir.), Cyberdroit : le droit à l’épreuve du numérique, 9e éd., Dalloz, 2026/2027. Ouvrage de référence général : données, commerce en ligne, responsabilité, cybersécurité, cybercriminalité et IA. ISBN 978-2-247-21176-0.",
+    "url": "https://www.lgdj.fr/cyberdroit-2026-2027-9782247211760.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Le Lamy droit du numérique, ouvrage collectif sous la responsabilité de Michel Vivant, Nathalie Mallet-Poujol et Bertrand Warusfel, mise à jour annuelle. Traité pratique couvrant notamment contrats, données, plateformes, logiciels, internet et cybercriminalité.",
+    "url": "https://boutique.lamy-liaisons.fr/produit/lamy/immateriel/le-lamy-droit-du-numerique.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Alain Bensoussan, Informatique, Télécoms, Internet, 6e éd., Éditions Francis Lefebvre, 2017. Traité pratique transversal ; une édition plus récente est annoncée par l’éditeur.",
+    "url": "https://boutique.lefebvre-dalloz.fr/informatique-telecoms-internet.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Suzanne Lequette, Droit du numérique, LGDJ, 2024, 858 p. Synthèse générale sur le numérique comme moyen de communication et comme bien. ISBN 978-2-275-06144-3.",
+    "url": "https://www.lgdj-editions.fr/livres/droit-du-numerique/9782275061443"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Amélie Favreau, L’essentiel du droit du numérique, Gualino, 2024. Manuel de synthèse : données, biens numériques, plateformes, commerce électronique et souveraineté.",
+    "url": "https://www.lgdj.fr/l-essentiel-du-droit-du-numerique-9782297178976.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Arnaud Latil, Le droit du numérique : une approche par les risques, 2e éd., Dalloz, 2024. Approche transversale par les risques et les réponses normatives. ISBN 978-2-247-23708-1.",
+    "url": "https://www.lgdj.fr/le-droit-du-numerique-9782247237081.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Paul Salaün, Droit du numérique : le guide, Bréal, 2025. Panorama pédagogique : données, IA, objets connectés, cybercriminalité et responsabilité. ISBN 978-2-7495-5509-6.",
+    "url": "https://www.lgdj.fr/droit-du-numerique-9782749555096.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Hervé Causse, Droit du numérique, LexisNexis, 2025. Présentation pratique sous forme de questions-réponses.",
+    "url": "https://www.fnac.com/a20684619/Herve-Causse-Droit-du-numerique"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Raphaël Maurel, Droit de l’Internet, Bréal, 2024. Manuel sur les libertés, la responsabilité, les données et la cybercriminalité en ligne.",
+    "url": "https://raphaelmaurel.com/publications/ouvrages.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Raphaël Maurel et Éloïse Petit-Prévost-Weygand, Numérique : le défi juridique du siècle, Éditions de l’Atelier, 2024. Essai de synthèse sur les enjeux juridiques, sociaux et politiques du numérique.",
+    "url": "https://raphaelmaurel.com/publications/ouvrages.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Sydney Chiche-Attali, Guide juridique du numérique, ENI, 3e éd., 2023. Guide pratique couvrant les principaux contrats et usages numériques.",
+    "url": "https://www.editions-eni.fr/livre/guide-juridique-du-numerique-contrats-propriete-intellectuelle-donnees-personnelles-e-commerce-9782409038587"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Alain Hollande et Célia Zolynski, Pratique du droit de l’informatique et du numérique, 7e éd., 2022. Ouvrage pratique sur les contrats informatiques et les usages professionnels."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Yves Bismuth, Le droit de l’informatique, 4e éd., L’Harmattan, 2017. Référence générale historique sur les logiciels, les données, les contrats et les risques informatiques. ISBN 978-2-343-11527-6.",
+    "url": "https://www.lgdj.fr/le-droit-de-l-informatique-9782343115276.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "André Lucas, Jean Devèze et Jean Frayssinet, Droit de l’informatique et de l’Internet, PUF, 2001. Manuel fondateur, désormais historique. ISBN 2-13-051822-2.",
+    "url": "https://catalogue.bnf.fr/ark%3A/12148/cb377051450"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Vincent Fauchoux, Pierre Deprez, Frédéric Dumont et Jean-Michel Bruguière, Le droit de l’Internet, 3e éd., LexisNexis, 2017. Commerce en ligne, données, réseaux sociaux et responsabilité des intermédiaires.",
+    "url": "https://books.google.com/books/about/Le_droit_de_l_internet.html?id=cXOitAEACAAJ"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Céline Castets-Renard, Droit de l’Internet : droit français et européen, 2e éd., LGDJ, 2012. Manuel de droit français et européen de l’internet ; à lire comme référence historique.",
+    "url": "https://www.lgdj.fr/droit-de-l-internet-droit-francais-et-europeen-9782707618177.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Jérôme Huet et Emmanuel Dreyer, Droit de la communication numérique, LGDJ, 2011. Ouvrage général sur les règles de la communication numérique.",
+    "url": "https://www.pantheonsorbonne.fr/page-perso/emmanuel.dreyer%40"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Francis Donnat, Droit européen de l’Internet : réseaux, données, services, LGDJ, 2018. Synthèse des règles européennes sur les réseaux, les données et les services.",
+    "url": "https://www.lgdj-editions.fr/livres/droit-europeen-de-linternet/9782275061184"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Philippe Achilleas, Droit international et européen du numérique, LexisNexis, 2025. Réseaux, contenus, données, cybersécurité, cybercriminalité et cyberdéfense. ISBN 978-2-7110-3623-3.",
+    "url": "https://cdip.bnf.fr/Record.htm?Record=19148790124919669729"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Sylvain Métille et Pauline Meyer, Informatique et droit, 2e éd., Schulthess, 2025. Manuel suisse francophone abordant notamment les données, la cybersécurité et l’IA. ISBN 978-3-7255-8965-4.",
+    "url": "https://www.lgdj.fr/informatique-et-droit-9783725589654.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Alain Bensoussan, Le droit de l’informatique et de la télématique : théorie et pratique, Berger-Levrault, 1985. Référence historique des débuts du droit informatique français.",
+    "url": "https://www.alain-bensoussan.com/wp-content/uploads/2015/08/31390508.pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Ouvrages généraux, droit de l’internet et droit informatique",
+    "title": "Alain Bensoussan, Internet et le droit : aspects juridiques du commerce électronique, Eyrolles, 1996. Ouvrage pionnier sur les questions juridiques liées à internet.",
+    "url": "https://cyber.gouv.fr/sites/default/files/2022-09/anssi_agora41_livret_membres.pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Thibault Douville, Droit des données à caractère personnel, 2e éd., LGDJ, 2026, 936 p. Édition actualisée sur le RGPD, le droit français et les textes européens de la donnée. ISBN 978-2-275-16187-7.",
+    "url": "https://www.lgdj.fr/ebook-droit-des-donnees-a-caractere-personnel-9782275161907.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Thibault Douville, Droit des données à caractère personnel, Gualino, 2020. Première version de son ouvrage, refondue dans les éditions LGDJ de 2023 et 2026."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Guillaume Desgens-Pasanau, La protection des données personnelles : fondamentaux, nouveaux défis, cas d’usages, 6e éd., LexisNexis, 2025. Référence pratique de conformité RGPD. ISBN 978-2-7110-4304-0.",
+    "url": "https://www.lgdj.fr/la-protection-des-donnees-personnelles-9782711043040.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Fabrice Mattatia, RGPD et droit des données personnelles à l’ère de l’IA, Eyrolles, 2026. Mise à jour pratique sur le RGPD et l’IA.",
+    "url": "https://www.editions-eyrolles.com/livre/rgpd-et-droit-des-donnees-personnelles-1"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Aurélie Banck, RGPD : la protection des données à caractère personnel, 6e éd., Gualino, 2025. Fiches et synthèse pratique.",
+    "url": "https://www.lgdj.fr/auteurs/banck-aurelie.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "David Forest, Le droit des données personnelles en schémas, Ellipses, 2024. Manuel pédagogique de droit des données. ISBN 978-2-340-08718-7.",
+    "url": "https://www.lgdj.fr/le-droit-des-donnees-personnelles-en-schemas-9782340087187.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Olivia Tambou, Manuel de droit européen de la protection des données à caractère personnel, Bruylant, 2020. Approche européenne et comparative. ISBN 978-2-8027-6432-8.",
+    "url": "https://www.lgdj.fr/manuel-de-droit-europeen-de-la-protection-des-donnees-a-caractere-personnel-9782802764328.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Cécile de Terwangne et Karen Rosier (dir.), Le règlement général sur la protection des données (RGPD/GDPR) : analyse approfondie, Larcier, 2018. Étude collective du RGPD.",
+    "url": "https://www.lgdj.fr/le-reglement-general-sur-la-protection-des-donnees-rgpd-gdpr-9782807906167.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Anne Debet, Jacques Massot et Nathalie Metallinos, Informatique et libertés : la protection des données à caractère personnel en droit français et européen, LGDJ, 2015. Ouvrage de référence sur l’ancien cadre pré-RGPD."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Matthieu Bourgeois, Droit de la donnée : principes théoriques et approche pratique, LexisNexis, 2017. Approche globale des données personnelles et non personnelles.",
+    "url": "https://www.lgdj.fr/droit-de-la-donnee-9782711026494.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Jean-Michel Bruguière (dir.), L’émergence d’un droit des données, Dalloz, 2023. Études sur la construction d’un droit des données.",
+    "url": "https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/51314-l-emergence-d-un-droit-des-donnees"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Nathalie Martial-Braz et Judith Rochfeld (dir.), Droit des données personnelles : les spécificités du droit français au regard du RGPD, Dalloz, 2019."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Emmanuel Netter, Valère Ndior, Jean-Ferdinand Puyraimond et Suzanne Vergnolle (dir.), Regards sur le nouveau droit des données personnelles, CEPRISCA, 2019, 348 p. ISBN 979-10-97323-05-9.",
+    "url": "https://www.lgdj.fr/regards-sur-le-nouveau-droit-des-donnees-personnelles-9791097323059.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Christina Koumpli, Les données personnelles sensibles, Pedone, 2025. Étude comparée de l’UE, de la France, de l’Allemagne, de la Grèce et du Royaume-Uni.",
+    "url": "https://www.lgdj.fr/les-donnees-personnelles-sensibles-9782233010780.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Jean-Louis Fourgoux et Linda Arcelin, Droit du marché numérique, 2e éd., LGDJ, 2024. Données, plateformes, contenus, publicité et distribution numérique. ISBN 978-2-275-15363-6.",
+    "url": "https://www.lgdj.fr/droit-du-marche-numerique-9782275153636.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Fabrice Mattatia et Denis Berthault (dir.), Code du numérique, 5e éd., LexisNexis, 2025. Recueil de textes et annotations ; comprend les principaux textes français et européens du numérique.",
+    "url": "https://web.lexisnexis.fr/unerevues/pdf/une/rfn2602.pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Collectif Dalloz, Code de la protection des données personnelles 2026, 8e éd., Dalloz, 2025. Code annoté et commenté.",
+    "url": "https://www.lgdj.fr/code-de-la-protection-des-donnees-personnelles-2026-9782247238187.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Jean-Michel Bruguière et Aurore Chaigneau (dir.), Quelle protection des données personnelles en Europe ?, Larcier, 2015.* Ouvrage collectif comparatif."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Céline Castets-Renard et Jessica Eynard (dir.), L’identité numérique : quelle définition pour quelle protection ?, 2020.* Ouvrage collectif consacré aux identités numériques et aux données.",
+    "url": "https://publications.ut-capitole.fr/view/idref/171411935.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Alexandra Debet et Jean-Michel Bruguière (dir.), Informatique, libertés et recherche médicale, CNRS, 2001. Référence historique sur données, recherche et santé.",
+    "url": "https://jlaw.journals.ekb.eg/article_190687_1e774a6b734b917c679d0788b13ab188.pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Pierre Tabatoni (dir.), La protection de la vie privée dans la société de l’information, t. 2, PUF, 2000. Référence historique sur les systèmes électroniques d’information.",
+    "url": "https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e_et_informatique"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Nathalie Mallet-Poujol, La commercialisation des banques de données : contribution à une approche juridique des richesses informationnelles, CNRS, 1993. Ouvrage fondateur sur les bases de données et les richesses informationnelles.",
+    "url": "https://belinrae.inrae.fr/index.php?id=213368&lvl=notice_display"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Données personnelles, données numériques et gouvernance",
+    "title": "Amélie Deleuze, Droit des données personnelles, ouvrage de vulgarisation et de pratique.",
+    "url": "https://documentation.ehesp.fr/index.php?id=339929&lvl=notice_display"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Xavier Delpech (dir.), L’émergence d’un droit des plateformes, Dalloz, 2021. Ouvrage collectif précurseur sur les qualifications et la régulation des plateformes.",
+    "url": "https://www.mafr.fr/ressources/thesaurus/doctrine/lemergence-dun-droit-des-plateformes/"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Brunessen Bertrand (dir.), La régulation juridique des plateformes, Mare & Martin, 2025, 288 p. ISBN 978-2-38600-059-1.",
+    "url": "https://www.lgdj.fr/la-regulation-juridique-des-plateformes-9782386000591.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Marylou Le Roy, La loyauté des plateformes à l’égard des consommateurs, Dalloz, 2023. Thèse publiée, sur la loyauté, les dark patterns et les droits des consommateurs.",
+    "url": "https://www.lgdj.fr/la-loyaute-des-plateformes-a-l-egard-des-consommateurs-9782247223244.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Valère Ndior et Emmanuel Netter, États et réseaux sociaux : contrôler le discours en ligne, LGDJ, 2024, 266 p. ISBN 978-2-275-15645-3.",
+    "url": "https://www.lgdj-editions.fr/livres/etats-et-reseaux-sociaux/9782275156453"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Raphaël Maurel et Éloïse Petit-Prévost-Weygand (dir.), Réseaux sociaux et droit transnational, LexisNexis, 2024. Études sur les règles et pouvoirs privés des réseaux sociaux."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Jean-Pierre Clavier et Alexandra Mendoza-Caminade, Droit du commerce électronique : sites web, blockchains, publicités digitales, contrats électroniques et données personnelles, 2e éd., Bruylant, 2023. ISBN 978-2-39013-394-0.",
+    "url": "https://www.lgdj.fr/droit-du-commerce-electronique-9782390133940.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Hervé Jacquemin et Benoît Docquir (dir.), Le commerce électronique européen, Bruylant. Référence européenne sur les services et transactions en ligne."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Agnès Rabagny-Lagoa, Droit du commerce électronique, Ellipses, 2011. Manuel sur les contrats et les acteurs du commerce en ligne."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Luc Grynbaum, Caroline Le Goffic, Lydia-Haïdara Morlet et Ludovic Pailler, Droit des activités numériques, 2e éd., Dalloz, 2023. Traité de plus de 1 000 pages sur contrats, propriété intellectuelle et contentieux numériques.",
+    "url": "https://www.lgdj.fr/droit-des-activites-numeriques-9782247182275.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Jean-Louis Fourgoux et Linda Arcelin, Droit du marché numérique, 1re éd., LGDJ, 2021. Première édition de l’ouvrage, remplacée par la 2e édition de 2024.",
+    "url": "https://www.e.leclerc/fp/droit-du-marche-numerique-acces-et-regulation-du-marche-numerique-concurrence-distribution-consommation-broche-9782275071763"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Claire Marzo, Réinventer la protection sociale des travailleurs de plateformes numériques, Mare & Martin, 2023. Approche pluridisciplinaire du travail et de la protection sociale. ISBN 978-2-84934-777-5.",
+    "url": "https://mil.u-pec.fr/medias/fichier/lettre-d-info-mil-n-11_1721133531615-pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Claire Marzo, Les mutations du droit social européen au temps du travail de plateformes numériques, PUR, 2025. ISBN 978-2-7535-9926-0.",
+    "url": "https://pur-editions.fr/product/10266/les-mutations-du-droit-social-europeen-au-temps-du-travail-de-plateformes-numeriques"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Matthieu Vicente, Les droits collectifs des travailleurs de plateformes, LGDJ, 2025. Thèse publiée sur syndicalisme, grève et négociation collective. ISBN 978-2-275-16122-8.",
+    "url": "https://www.lgdj.fr/les-droits-collectifs-des-travailleurs-de-plateformes-9782275161228.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Isabelle Daugareilh (dir.), La plateformisation du travail, Bruylant, 2025. Analyse comparée des plateformes et des transformations du travail.",
+    "url": "https://www.lgdj.fr/la-plateformisation-du-travail-9782390134015.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Pascal Kamina, Droit de la communication audiovisuelle et numérique, 2e éd., LGDJ, 2025. Télévision, services à la demande et plateformes de partage audiovisuel. ISBN 978-2-275-16137-2.",
+    "url": "https://www.lgdj.fr/droit-de-la-communication-audiovisuelle-et-numerique-9782275161372.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Sabine Desvaux et Juliette Sénéchal (dir.), Vers un droit neuro-éthique ?, IRJS, 2025.* Influence et manipulation des consommateurs par les services numériques et l’IA.",
+    "url": "https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/59024-vers-un-droit-neuro-ethique?acymversion=5.10.24&addonId=1671178212237&captcha_type=gcaptcha&email=sample%40email.tst&fname=pkfujibs&hidename=0&pageid=45772"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Xavier de Maison Rouge, Les cyberrisques : la gestion juridique des risques à l’ère immatérielle, LexisNexis, 2024.",
+    "url": "https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/56660-les-cyberrisques"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Olivier Iteanu, Quand le digital défie l’État de droit, Eyrolles, 2016. Essai juridique sur libertés, données, droit d’auteur et pouvoir des acteurs numériques.",
+    "url": "https://www.isic-mastercom.fr/wp-content/uploads/2019/02/Quand-le-digital-d%C3%A9fie-lEtat-de-droit.pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Plateformes, réseaux sociaux, économie numérique et commerce électronique",
+    "title": "Valérie-Laure Benabou et Judith Rochfeld, À qui profite le clic ? Le partage de la valeur à l’ère numérique, Odile Jacob, éd. actualisée 2025.",
+    "url": "https://univ-droit.fr/universitaires/5192-benabou-valerie-laure"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Alexandra Bensamoun et Grégoire Loiseau (dir.), Droit de l’intelligence artificielle, 3e éd., LGDJ, 2026, 596 p. ISBN 978-2-275-16202-7.",
+    "url": "https://www.lgdj-editions.fr/livres/droit-de-lintelligence-artificielle/9782275162027"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Céline Castets-Renard et Jessica Eynard (dir.), Un droit de l’intelligence artificielle : entre règles sectorielles et régime général, Bruylant, 2023, 996 p. ISBN 978-2-8027-7208-8.",
+    "url": "https://www.lgdj.fr/un-droit-de-l-intelligence-artificielle-9782802772088.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Sabine Marcellin, Droit de l’intelligence artificielle, 2e éd., Gualino, 2026. ISBN 978-2-297-29128-6.",
+    "url": "https://www.gualino.fr/livres/droit-de-lintelligence-artificielle/9782297291286"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Godefroy Lêmy, Droit de l’intelligence artificielle, Ellipses, 2025. Panorama du droit positif applicable à l’IA. ISBN 978-2-340-10402-0.",
+    "url": "https://www.lgdj.fr/droit-de-l-intelligence-artificielle-9782340104020.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Lucie Cluzel-Métayer, Le droit de l’intelligence artificielle, Dalloz, 2025. Introduction synthétique aux usages, risques et règles de l’IA."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Yannick Meneceur, IA générative et professionnels du droit : comprendre et s’approprier la langue des probables, LexisNexis, 2024. ISBN 978-2-7110-4165-7.",
+    "url": "https://www.eyrolles.com/Entreprise/Livre/ia-generative-et-professionnels-du-droit-9782711041657/"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Collectif, Droit et intelligence artificielle : éthique et exigence de justice, Archives de philosophie du droit, t. 66, Dalloz, 2025. Études comparées et sectorielles.",
+    "url": "https://www.lgdj.fr/droit-et-intelligence-artificielle-9782247239214.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Charly Derave, Benoît Frydman et Nathan Genicot (dir.), L’intelligence artificielle face à l’État de droit, Bruylant, 2024. Algorithmes, gouvernance et droits fondamentaux.",
+    "url": "https://www.bnf.fr/sites/default/files/2026-03/L%27IA%2C%20nouveau%20terrain%20du%20pouvoir%20-%20Bibliographie.pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Alexandra Bensamoun, Droit d’auteur et IA : propositions françaises pour un droit européen, LexisNexis, 2026. ISBN 978-2-7110-4378-1.",
+    "url": "https://www.lgdj.fr/droit-d-auteur-et-ia-propositions-francaises-pour-un-droit-europeen-9782711043781.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Patrick Barban et Magali Jaouen (dir.), Structures et usages de la blockchain, Dalloz, 2024. Ouvrage collectif sur les enjeux juridiques et économiques de la chaîne de blocs.",
+    "url": "https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/53949-structures-et-usages-de-la-blockchain"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Dominique Legeais, Blockchain et crypto-actifs, LexisNexis, 3e éd., 2025."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Irina Parachkévova-Racine, Jean-Baptiste Racine et Thierry Marteu (dir.), Droit et objets connectés / The Law and Connected Objects, Larcier, 2020.",
+    "url": "https://www.lgdj.fr/droit-et-objets-connectes-the-law-and-connected-objects-9782807920552.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Céline Castets-Renard, Droit du marché unique numérique et intelligence artificielle, Bruylant, 2020. Manuel de droit de l’UE sur marché numérique et IA.",
+    "url": "https://www.bibliotheque.nat.tn/BNT/detailstatic.aspx?RSC_BASE=SYRACUSE&RSC_DOCID=2644104&TITLE=droit-du-marche-unique-numerique-et-intelligence-artificielle&_lg=fr-FR"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Céline Castets-Renard, Union européenne et intelligence artificielle, Presses de l’Université Toulouse Capitole, 2019.",
+    "url": "https://univ-droit.fr/universitaires/5103-castets-renard-celine"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Boris Barraud, Éthique de l’intelligence artificielle, L’Harmattan, 2022. Réflexion juridique et éthique sur les systèmes d’IA.",
+    "url": "https://www.bnf.fr/sites/default/files/2026-03/L%27IA%2C%20nouveau%20terrain%20du%20pouvoir%20-%20Bibliographie.pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Guilhem Julia (dir.), Sciences et sens de l’intelligence artificielle, Dalloz, 2020. Approche pluridisciplinaire."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Gérard Haas et Stéphane Astier, Guide juridique de la cybersécurité, ENI, 2024. Obligations, responsabilités et réponse aux incidents cyber. ISBN 978-2-409-04710-7.",
+    "url": "https://www.lgdj.fr/guide-juridique-de-la-cybersecurite-9782409047107.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Jérôme Bossan, Droit de la cybercriminalité, Gualino, 2026. Droit pénal, infractions et procédure applicables à la cybercriminalité.",
+    "url": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001348470&titre_livre=Droit_de_la_cybercriminalit%C3%A9"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "Myriam Quéméner et Yves Charpenel, Cybercriminalité : droit pénal appliqué, Economica, 2010. Référence ancienne sur les infractions informatiques et leur traitement pénal.",
+    "url": "https://bibliotheque.courdejusticeuemoa.org/opac_css/index.php?id=241&lvl=author_see"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Intelligence artificielle, algorithmes, blockchain et objets connectés",
+    "title": "François Gorriez, Le droit de la cybersécurité, Nuvis, 2020. Guide pratique sur les obligations et la gestion juridique de la cybersécurité.",
+    "url": "https://www.librest.com/livres/le-droit-de-la-cybersecurite--guide-des-etapes-reglementaires-pour-proteger-les-donnees-et-les-systemes-d-information-francois-gorriez_0-6572911_9782363671172.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Philippe Le Tourneau, Contrats du numérique : informatiques et électroniques, 13e éd., Dalloz, 2025/2026. Contrats informatiques, cloud, logiciels, plateformes et commerce électronique. ISBN 978-2-247-23724-1.",
+    "url": "https://www.lgdj.fr/contrats-du-numerique-informatiques-et-electroniques-2025-2026-9782247237241.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Philippe Gaudrat et Frédéric Sardain, Traité de droit civil du numérique, t. 1 et 2, Larcier, 2015. Traité doctrinal de droit civil appliqué au numérique.",
+    "url": "https://www.lgdj.fr/traite-de-droit-civil-du-numerique-9782804460624.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Sébastien Canévet et François Pellegrini, Droit des logiciels : logiciels privatifs et logiciels libres, PUF, 2013. Ouvrage de référence sur le logiciel et ses licences. ISBN 978-2-13-062615-2.",
+    "url": "https://www.lgdj.fr/droit-des-logiciels-9782130626152.html"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Fabrice Mattatia, Droit d’auteur et propriété intellectuelle dans le numérique, 4e éd., Eyrolles, 2022. Sites web, logiciels, bases de données, licences libres et contrefaçon. ISBN 978-2-416-00813-9.",
+    "url": "https://www.editions-eyrolles.com/livre/droit-d-auteur-et-propriete-intellectuelle-dans-le-numerique-3"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Bérengère Gleize et Agnès Maffre-Baugé (dir.), La propriété intellectuelle renouvelée par le numérique, Dalloz, 2020. Nouveaux objets, nouvelles prérogatives et contrefaçons en ligne. ISBN 978-2-247-20687-2.",
+    "url": "https://bibliotheque.lefebvre-dalloz.fr/ouvrage/themes-commentaires/propriete-intellectuelle-renouvelee-numerique_9782247206872"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Daniel Buren, Pierre Catala et Philippe Gaudrat (dir.), Le droit à l’épreuve du numérique, PUF, 1998. Recueil fondateur sur les transformations du droit par l’informatique."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Jean-Michel Bruguière, Droit d’auteur et droits voisins, Dalloz, éditions successives. Ouvrage général de propriété littéraire et artistique, essentiel pour les contenus numériques."
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Michel Vivant et Jean-Michel Bruguière, Droit d’auteur et droits voisins, Dalloz, 4e éd., 2019. Avec des développements sur logiciels, plateformes et diffusion numérique.",
+    "url": "https://docnum.univ-lorraine.fr/public/DDOC_T_2022_0376_HAFSA.pdf"
+  },
+  {
+    "kind": "Ouvrages",
+    "theme": "Contrats, logiciels, propriété intellectuelle et communs numériques",
+    "title": "Emmanuel Netter et Aurore Chaigneau (dir.), Les biens numériques, CEPRISCA, 2015. Ouvrage collectif sur la qualification, la propriété et les usages des biens numériques. ISBN 978-2-9533727-8-6.",
+    "url": "https://www.laprocure.com/product/1417545/les-biens-numeriques"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Boris Barraud, Les sources du droit de la communication par Internet, thèse de doctorat en droit, Aix-Marseille, 2016. Thèse sur les sources publiques et privées du droit d’internet.",
+    "url": "https://www.academia.edu/64125623/Les_sources_du_droit_de_la_communication_par_internet_th%C3%A8se_de_doctorat_soutenue_le_1er_juillet_2016_%C3%A0_la_Facult%C3%A9_de_droit_et_de_science_politique_d_Aix_en_Provence"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Aurélien Bamdé, Essai d’une théorie sur l’architecture normative du réseau Internet, thèse, Paris 2, soutenue en 2013 ; publiée chez L’Harmattan en 2014.",
+    "url": "https://www.assas-universite.fr/fr/recherche/soutenances-de-theses/essai-dune-theorie-larchitecture-normative-reseau-internet"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Cynthia Chassigneux, L’encadrement juridique du traitement des données personnelles sur les sites de commerce en ligne, thèse, Paris 2, 2003.",
+    "url": "https://www.diffusiontheses.fr/42573-these-de-chassigneux-cynthia.html"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Jessica Eynard, Les données personnelles : quelle définition pour un régime de protection efficace ?, thèse, Toulouse 1, 2011 ; publiée chez Michalon en 2013.*",
+    "url": "https://catalogue.bnf.fr/ark%3A/12148/cb437459985"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Nicolas Ochoa, Le droit des données personnelles : une police administrative spéciale, thèse, Paris 1, 2014.",
+    "url": "https://www.grafiati.com/en/literature-selections/organs-of-the-administrative-police/dissertation/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Émilie Debaets, Le droit à la protection des données personnelles : recherche sur un droit fondamental, thèse, Paris 1, 2014.",
+    "url": "https://www.grafiati.com/en/literature-selections/protection-de-l%27information-informatique-droit-europeen/dissertation/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Pierre-Yves Marot, Les données et informations à caractère personnel : essai sur la notion et ses fonctions, thèse, Nancy, 2007.",
+    "url": "https://dcs.univ-nantes.fr/medias/fichier/lettredcs_01_1493370687724.pdf?ID_FICHE=1398594&INLINE=FALSE"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Maximilien Lanna, La protection des données à caractère personnel à l’épreuve de l’automesure connectée, thèse, Paris 2, 2019.",
+    "url": "https://revuedlf.com/theses/la-protection-des-donnees-a-caractere-personnel-a-lepreuve-de-lautomesure-connectee/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Suzanne Vergnolle, L’effectivité de la protection des personnes par le droit des données à caractère personnel, thèse, Paris 2, soutenue en 2020.",
+    "url": "https://these.vergnolle.org/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Christina Koumpli, Les données personnelles sensibles : contribution à l’évolution du droit fondamental à la protection des données, thèse, Paris 1, 2019 ; publiée chez Pedone en 2025.",
+    "url": "https://www.lgdj.fr/les-donnees-personnelles-sensibles-9782233010780.html"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Nicolas Chambardon, L’identité numérique de la personne humaine, thèse, Lyon 2, 2018.",
+    "url": "https://openaccess.ersuma.org/biblio/WDJZW5IH"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Julien Rossi, Protection des données personnelles et droit à la vie privée : enquête sur la notion controversée de donnée à caractère personnel, thèse, UTC, 2020. Recherche interdisciplinaire en sciences de l’information et de la communication.",
+    "url": "https://costech.utc.fr/CahiersCostech/article126.html"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Benjamin Laroche, Le big data à l’épreuve du règlement européen général sur la protection des données, thèse, Toulouse 1, 2020.",
+    "url": "https://eddroit.ut-capitole.fr/medias/fichier/avis-de-soutenance-m-laroche_1607081014914-pdf?ID_FICHE=187912&INLINE=FALSE"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Vincent Bertrand, Contrat et données personnelles, thèse, Perpignan Via Domitia, 2021.",
+    "url": "https://openaccess.ersuma.org/biblio/?id=JS5ZYSIG&page=732&page-len=1&sort=author_asc"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Sarah Sadik, La protection des données dans les contrats de cloud computing, thèse, Perpignan, 2023.",
+    "url": "https://www.academia.edu/181001821/Data_protection_in_cloud_computing_contracts"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Malika Ongaro, Le traitement des données à caractère personnel dans le cadre des procédures judiciaires, thèse, Bordeaux, 2021.",
+    "url": "https://oskar-bordeaux.fr/handle/20.500.12278/112198?show=full"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Noémie Véron, Protection des données personnelles et renseignement : contribution à l’identification d’un régime juridique autonome, thèse, Pau, 2021.",
+    "url": "https://fr.scribd.com/document/1058065722/NoemieVeron-1"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Sakré Keke, La démocratie numérique et la protection des données personnelles, thèse, Tours, 2024.",
+    "url": "https://irji.univ-tours.fr/recherche/theses-soutenues/theses-soutenues"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "données, internet et libertés numériques",
+    "title": "Bettina Varence, Les droits de la personnalité et le droit des données à caractère personnel, thèse, Aix-Marseille, soutenue le 4 octobre 2025.",
+    "url": "https://college-doctoral.univ-amu.fr/soutenance/897"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Barbara Gomes, Le droit du travail à l’épreuve des plateformes numériques, thèse, Paris Nanterre, 2018.",
+    "url": "https://ed141.parisnanterre.fr/soutenances/theses-soutenues/droit-prive-these-le-droit-du-travail-a-lepreuve-des-plateformes-numeriques"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Baptiste Martinez, L’encadrement juridique de l’activité d’intermédiation des plateformes : aspects contractuels et concurrentiels, thèse, Toulouse Capitole, 2021.",
+    "url": "https://publications.ut-capitole.fr/id/eprint/44674/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Florian Olbrechts, La plateformisation de l’économie : étude juridique à partir des plateformes numériques de services, thèse, Aix-Marseille, soutenue en 2023.",
+    "url": "https://cde.univ-amu.fr/fr/actualites/soutenance-de-florian-olbrecht"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Miriam Eldaya, Le régime de travail de plateformes, thèse, Université du Littoral, 2023. Relations individuelles et collectives de travail sur les plateformes.",
+    "url": "https://larj.univ-littoral.fr/mercredi-20-12-2023-14h30-soutenance-de-miriam-eldaya-le-droit-social-face-a-leconomie-des-plateformes/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Matthieu Vicente, Les droits collectifs des travailleurs de plateformes, thèse, Strasbourg, 2022 ; publiée chez LGDJ en 2025.",
+    "url": "https://www.afdt-asso.fr/prix-de-these-afdt-2023/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Marylou Le Roy, La loyauté des plateformes à l’égard des consommateurs, thèse, Paris-Saclay, 2021 ; publiée chez Dalloz en 2023.",
+    "url": "https://www.dante.uvsq.fr/soutenance-de-these-de-mme-marylou-le-roy-la-loyaute-des-plateformes-a-legard-des-consommateurs-1"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Loïc Bréhin, Les plateformes numériques en droit privé, thèse, Paris-Panthéon-Assas, soutenue le 7 mai 2026.",
+    "url": "https://www.assas-universite.fr/fr/recherche/soutenances-de-theses/plateformes-numeriques-en-droit-prive"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Mohamed Azzouzi, Le règlement alternatif en ligne des litiges de l’Internet, thèse, Toulouse 1, droit privé. Référence sur la résolution des litiges par les plateformes ODR."
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Céline Mangin, L’expression numérique du consentement contractuel, thèse, Toulouse Capitole, 2020.",
+    "url": "https://eddroit.ut-capitole.fr/accueil/doctorat/soutenances/theses-soutenues"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Marie Dochy, La dématérialisation des actes du procès civil, thèse, Toulouse Capitole, 2019.",
+    "url": "https://publications.ut-capitole.fr/id/eprint/33899/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Thomas Depaepe, Le droit de la preuve face aux techniques numériques en droit privé, thèse, Paris-Saclay, 2023."
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Ronan Pons, La preuve en droit des systèmes d’intelligence artificielle, thèse, Toulouse Capitole–Ottawa, soutenue en 2024.",
+    "url": "https://publications.ut-capitole.fr/id/eprint/50811/"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "plateformes, travail, commerce électronique et justice numérique",
+    "title": "Jean Cattan, Le droit de l’accès aux communications électroniques, thèse publiée, PUAM, 2015. Étudie les réseaux, l’interconnexion, la fibre et l’accès aux services.",
+    "url": "https://public-procure-production.azurewebsites.net/product/1104854/cattan-jean-le-droit-de-l-acces-aux-communications-electroniques"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Jonathan Pouget, La réparation du dommage impliquant une intelligence artificielle, thèse, Aix-Marseille, 2019.",
+    "url": "https://theses.fr/2019AIXM0558.pdf"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Théo Rousseau, Le droit pénal à l’épreuve de l’IA : de l’infraction à la répression numérique, thèse, Université Savoie Mont Blanc, 2024.",
+    "url": "https://fr.scribd.com/document/1058065716/ROUSSEAU-2024-Archivage"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Émilie Guiraud, La création par intelligence artificielle et le droit d’auteur, thèse de droit, Toulouse 1."
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Samuel Merabet, Vers un droit de l’intelligence artificielle, thèse, publiée dans la Nouvelle Bibliothèque des thèses, Dalloz, 2020.",
+    "url": "https://www.mediatheques.strasbourg.eu/doc/IGUANA_2/980597/droit-europeen-de-l-internet-reseaux-donnees-services"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Elhadji Oumar Ndiaye, La protection des bases de données par le droit d’auteur : approche comparative entre le droit français et le droit sénégalais, thèse, Montpellier, 2017.",
+    "url": "https://openaccess.ersuma.org/biblio/DQAXDIUS"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Jean-Nicolas Robin, La matière pénale à l’épreuve du numérique, thèse, Rennes 1, 2017.",
+    "url": "https://syntheses.univ-rennes1.fr/search-theses/thematic-search.html?first_index=110&id=2017&menuKey=theses&submenuKey=dates"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Mohamed Chawki, Le droit pénal à l’épreuve de la cybercriminalité, thèse, Lyon 3, soutenue en 2006.",
+    "url": "https://www.univ-lyon3.fr/mahmoud-chawki-mohamed"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Nadir Ouchene, L’applicabilité de la loi pénale à l’endroit de la cybercriminalité dissimulée, thèse, Paris 2, 2018.",
+    "url": "https://www.assas-universite.fr/fr/recherche/soutenances-de-theses/lapplicabilite-loi-penale-lendroit-cybercriminalite-dissimulee"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Aurélien Serre, Les défis du droit face à l’évolution de la cybercriminalité, thèse, Toulouse Capitole, 2023.",
+    "url": "https://doctorat.univ-toulouse.fr/script/detailSout.pl?mat=70305"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Léa Chabaud, L’arme numérique : essai sur la dématérialisation des infractions pénales, thèse, Montpellier, 2023.",
+    "url": "https://openaccess.ersuma.org/biblio/KWBBT9AJ"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Romain Boos, La lutte contre la cybercriminalité au regard de l’action des États, thèse, Université de Lorraine.",
+    "url": "https://docnum.univ-lorraine.fr/public/DDOC_T_2016_0158_BOOS.pdf"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Estelle De Marco, L’anonymat sur Internet et le droit, thèse, Montpellier 1, 2005.",
+    "url": "https://www.diffusiontheses.fr/lang-en/886-droit-de-l-informatique?orderby=name&orderway=asc&type_product=886"
+  },
+  {
+    "kind": "Thèses",
+    "theme": "IA, propriété intellectuelle et cybercriminalité",
+    "title": "Rym Fassi-Fihri, Les droits et libertés du numérique : des droits fondamentaux en voie d’élaboration, thèse, Bordeaux, 2021 ; publiée par LGDJ en 2022.",
+    "url": "https://www.lgdj.fr/les-droits-et-libertes-du-numerique-des-droits-fondamentaux-en-voie-d-elaboration-9782275119861.html"
+  }
+]

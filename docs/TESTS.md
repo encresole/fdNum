@@ -14,7 +14,13 @@ Inspection à 1440 × 900 avec survol de [Mac chez Apple](https://www.apple.com/
 - Parcours des liens internes et vérification des cibles des fragments sur ordinateur et mobile. Contrôle de largeur après chargement des polices, erreurs JavaScript et console.
 - Tri inverse, filtre thématique, recherche combinée, ouverture d’une fiche puis recherche sans résultat aux cinq formats. Vérification du même parcours sans JavaScript en 390 px.
 
-## Résultats après correction
+## Résultats de la V2
+
+Avec les catalogues publics et les flux désactivés, Chrome 159 a parcouru 210 pages et vérifié 445 ancres sur ordinateur puis sur mobile. Les cinq captures ont été relues. Le parcours couvre aussi les filtres de l’annuaire, la carte des formations en Corse, les thèses et une catégorie vide de l’agenda. Les liens externes restent à contrôler séparément.
+
+Les tests npm et le démarrage Docker avec contrôle de /health ont réussi. L’image publique exclut les identités. Le montage privé facultatif a été testé séparément avec 102 identités.
+
+## Résultats historiques de la V1
 
 Chrome 159.0.8154.59 sous Windows, Playwright sans interface graphique. Les parcours ont réussi, y compris le passage immédiat d’Entrée à Tabulation. Les cinq captures ont été relues. La perspective est rétablie à 768 px. 16 pages et 25 ancres distinctes contrôlées dans chacun des deux parcours de liens. Aucune erreur console ou JavaScript détectée, aucun débordement horizontal mesuré.
 

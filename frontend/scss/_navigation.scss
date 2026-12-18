@@ -59,13 +59,21 @@
 }
 #primary {
   margin-right: 1vw;
-  gap: clamp(16px, 2.3vw, 40px);
+  gap: clamp(14px, 1.45vw, 30px);
   font-size: clamp(0.91rem, 1.12vw, 1.04rem);
   font-weight: bold;
   height: 100%;
 }
 .entry {
   height: 100%;
+}
+@media (min-width: 1151px) {
+  .entry {
+    white-space: nowrap;
+  }
+  .bar.wrap {
+    width: min(94%, 1380px);
+  }
 }
 .entry > a:not(.btn),
 .trigger {
@@ -243,6 +251,9 @@ main::before {
     transition:
       opacity var(--speed),
       visibility var(--speed);
+  }
+  .enhanced #mobile[aria-expanded='false'] + #primary {
+    transition: none;
   }
   .enhanced #mobile[aria-expanded='true'] + #primary {
     visibility: visible;

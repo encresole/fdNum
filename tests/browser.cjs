@@ -35,7 +35,9 @@ async function links(page) {
     );
     const urls = await page
       .locator('a[href]')
-      .evaluateAll((list) => list.map((a) => a.href));
+      .evaluateAll((list) =>
+        list.map((a) => new URL(a.getAttribute('href'), document.baseURI).href),
+      );
     for (const href of urls) {
       const url = new URL(href);
       if (url.origin !== origin) continue;
@@ -108,11 +110,12 @@ async function directory(page) {
   );
   for (const item of await profiles.allTextContents())
     assert.match(item, /Données personnelles/);
-  await q.fill('MORVAN');
+  await q.fill('002');
   await submit();
   assert.equal(await profiles.count(), 1);
   await page.locator('main a[href^="/annuaire/"]').first().click();
-  assert.match(await page.locator('h1').innerText(), /Alice Morvan/);
+  assert.match(page.url(), /annuaire\/002$/);
+  assert.match(await page.locator('main').innerText(), /communs numériques/);
   await page.goBack();
   await q.fill('zzz000');
   await submit();
@@ -162,7 +165,10 @@ async function check(browser, width, height, javaScriptEnabled = true) {
     });
     if (touch || width === 1440) await navigation(page, touch);
     const toggle = page.locator('#theme');
-    assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+    assert.equal(
+      await page.locator('html').getAttribute('data-theme'),
+      'light',
+    );
     await toggle.click();
     await page.reload();
     assert.equal(await toggle.getAttribute('aria-pressed'), 'true');
@@ -182,20 +188,29 @@ async function check(browser, width, height, javaScriptEnabled = true) {
     }
     await stories.nth(1).click();
     assert.equal(await stories.nth(1).getAttribute('aria-expanded'), 'true');
-    assert.equal(await page.locator('.cover:visible').count(), width > 900 ? 3 : 1);
+    assert.equal(
+      await page.locator('.cover:visible').count(),
+      width > 900 ? 3 : 1,
+    );
     await stories.first().press('Enter');
     assert.ok(await page.locator('#story-0').isVisible());
     if (width === 1440) {
       const covers = page.locator('.covers .cover');
       for (const index of [1, 2, 1, 0]) {
-        await covers.nth(index).evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}));
+        await covers
+          .nth(index)
+          .evaluate((el) =>
+            el.scrollIntoView({ block: 'center', behavior: 'instant' }),
+          );
         await page.locator('#story-' + index).waitFor();
         if (index === 1) {
           const left = page.locator('.stories');
           const before = (await covers.first().boundingBox()).y;
           await page.evaluate(() => window.scrollBy(0, 100));
           assert.ok(Math.abs((await left.boundingBox()).y - 110) < 2);
-          assert.ok(Math.abs((await covers.first().boundingBox()).y - before + 100) < 2);
+          assert.ok(
+            Math.abs((await covers.first().boundingBox()).y - before + 100) < 2,
+          );
         }
       }
     }
@@ -219,6 +234,18 @@ async function check(browser, width, height, javaScriptEnabled = true) {
     assert.ok(await page.locator('a[href="/annuaire"]:visible').count());
   }
   await directory(page);
+  await visit(page, '/formations');
+  await page.locator('[name=level]').selectOption('M1');
+  await page.locator('form button').click();
+  await page.locator('svg a[aria-label^="Corse"]').click();
+  assert.equal(await page.locator('.course').count(), 1);
+  await visit(page, '/bibliographie');
+  await page.locator('[name=kind]').selectOption('Thèses');
+  await page.locator('form button').click();
+  assert.equal(await page.locator('.reference').count(), 45);
+  await visit(page, '/evenements');
+  await page.locator('.collections a').last().click();
+  assert.match(await page.locator('main').innerText(), /Aucune annonce/);
   await page.close();
 }
 

@@ -1,1 +1,16 @@
+<p>Dates des rencontres et des soutenances, échéances des appels et des offres de recrutement.</p>
+<nav class="collections" aria-label="Catégories de l’agenda">
+  <a href="/evenements" aria-current="<%= !category %>">Tout</a>
+  <% for (const name of categories) { %>
+    <a href="/evenements?category=<%= encodeURIComponent(name) %>" aria-current="<%= name===category %>"><%= name %></a>
+  <% } %>
+</nav>
+<h2><%= category || 'Prochaines dates' %></h2>
 <%- include('../components/events') %>
+<section id="concours">
+  <h2>Concours national de plaidoirie</h2>
+  <p class="note">Projet pédagogique · Aucune inscription ouverte</p>
+  <p>La FDNum envisage de réunir des formations en droit du numérique autour d’un même cas pratique. Les équipes prépareraient un mémoire écrit puis défendraient leurs arguments devant un jury de praticiens et d’universitaires.</p>
+  <p>Le format envisagé associerait huit à douze formations, avec quatre à cinq étudiants par équipe. Le calendrier, le règlement et les critères de sélection restent à définir.</p>
+  <a class="text" href="/formations">Consulter les formations recensées ↗</a>
+</section>

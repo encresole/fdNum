@@ -6,8 +6,17 @@ const { linkedinTarget } = require('../dist/services/linkedin');
 
 test('Données de démonstration', async () => {
   const members = await content.getResearchers();
-  assert.equal(new Set(members.map((m) => m.id)).size, 6);
-  assert.equal((await content.getEvents()).length, 3);
+  assert.equal(new Set(members.map((m) => m.id)).size, 103);
+  for (const m of members) {
+    assert.doesNotMatch(JSON.stringify(m), /@|à vérifier|pressenti/i);
+    if (process.env.DIRECTORY_PREVIEW !== '1')
+      assert.equal(m.name, 'Profil ' + m.id);
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  assert.deepEqual(
+    await content.getEvents(),
+    require('../data/demo.json').events.filter((e) => e.date >= today),
+  );
   assert.ok((await content.getNews()).every((n) => n.demo));
 });
 

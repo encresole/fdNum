@@ -1,5 +1,28 @@
-<div class="federation"><div><section id="section-0"><h2>Présentation</h2><p>La Fédération Nationale du Droit du Numérique (FDNum) s’intéresse aux questions juridiques soulevées par les technologies numériques.</p></section>
-<section id="section-1"><h2>Missions</h2><p class="note">Propositions à valider par la Fédération</p><p>Faciliter les échanges entre juristes et chercheurs, rendre leurs travaux accessibles et organiser des rencontres autour des usages numériques.</p></section></div><%- include('../components/temple') %></div>
-<section id="section-2"><h2>Axes de recherche</h2><p>Trois thématiques illustrent l’annuaire fictif. Choisissez un axe pour découvrir les profils associés.</p>
+<div class="federation">
+  <div>
+    <section id="section-0">
+      <h2>Une association créée en 2020</h2>
+      <p>La Fédération Nationale du Droit du Numérique (FDNum) a été créée sous le régime de la loi de 1901 pour réunir universitaires, professionnels et étudiants. Dès sa création, elle s’est intéressée aux formations, aux méthodes d’enseignement et aux rencontres scientifiques.</p>
+    </section>
+    <section id="section-1">
+      <h2>Missions</h2>
+      <p class="note">Orientations proposées dans la note de relance</p>
+      <p>Un enseignant qui prépare un séminaire pourrait identifier des collègues travaillant sur le même sujet. Une étudiante pourrait comparer les cursus et repérer les équipes qui publient dans son domaine.</p>
+      <p>Le projet de relance vise à faciliter ces échanges entre établissements, à diffuser les travaux de recherche et à rapprocher les formations universitaires.</p>
+      <%- include('../components/link',{href:'/formations',label:'Explorer les formations',kind:'text'}) %>
+    </section>
+  </div>
+  <%- include('../components/temple') %>
+</div>
+<section id="section-2"><h2>Axes de recherche</h2><p>Ces thèmes regroupent les domaines recensés dans l’annuaire. Choisissez un axe pour découvrir les profils associés.</p>
 <% for(const topic of topics){ %><p><%- include('../components/link',{href:'/annuaire?topic='+encodeURIComponent(topic),label:topic,kind:'text'}) %></p><% } %></section>
-<section id="section-3"><h2>Partenaires</h2><p>La liste des établissements partenaires reste à confirmer.</p></section>
+<section id="section-3">
+  <h2>Partenaires</h2>
+  <p>La note envisage des rencontres avec les autorités de régulation, les juridictions et les professionnels du droit. Les établissements recensés dans le catalogue ne sont pas nécessairement partenaires de la FDNum.</p>
+</section>
+<section id="section-4">
+  <h2>Gouvernance</h2>
+  <p>Le projet de relance propose un bureau chargé de la représentation, de la coordination scientifique, du secrétariat et de la trésorerie. Un comité scientifique réunissant plusieurs universités et laboratoires pourrait l’accompagner.</p>
+  <p>La composition des instances et les modalités d’adhésion restent à confirmer.</p>
+  <%- include('../components/link',{href:'/contact#adhesion',label:'Se renseigner sur l’adhésion',kind:'text'}) %>
+</section>

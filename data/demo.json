@@ -1,54 +1,4 @@
 {
-  "researchers": [
-    {
-      "id": "alice-morvan",
-      "name": "Alice Morvan",
-      "role": "Enseignante-chercheuse",
-      "city": "Rennes",
-      "topic": "Données personnelles",
-      "bio": "Étudie les choix proposés aux patients lors du partage de leurs données de santé."
-    },
-    {
-      "id": "samir-vernet",
-      "name": "Samir Vernet",
-      "role": "Chercheur",
-      "city": "Lyon",
-      "topic": "Intelligence artificielle",
-      "bio": "Analyse les recours ouverts aux personnes confrontées à une décision automatisée."
-    },
-    {
-      "id": "elise-fabre",
-      "name": "Élise Fabre",
-      "role": "Doctorante",
-      "city": "Paris",
-      "topic": "Propriété intellectuelle",
-      "bio": "Consacre sa thèse à la circulation des œuvres dans les jeux vidéo en ligne."
-    },
-    {
-      "id": "gabriel-cardon",
-      "name": "Gabriel Cardon",
-      "role": "Enseignant-chercheur",
-      "city": "Lille",
-      "topic": "Données personnelles",
-      "bio": "Travaille sur la protection de la vie privée des mineurs sur les réseaux sociaux."
-    },
-    {
-      "id": "ines-mareuil",
-      "name": "Inès Mareuil",
-      "role": "Chercheuse",
-      "city": "Lyon",
-      "topic": "Intelligence artificielle",
-      "bio": "Compare les méthodes de documentation des systèmes de classement de candidatures."
-    },
-    {
-      "id": "noe-dumont",
-      "name": "Noé Dumont",
-      "role": "Doctorant",
-      "city": "Rennes",
-      "topic": "Propriété intellectuelle",
-      "bio": "Étudie les licences de logiciels libres et les obligations des distributeurs."
-    }
-  ],
   "news": [
     {
       "title": "Qui peut réutiliser les données de santé ?",
@@ -78,18 +28,21 @@
   "events": [
     {
       "title": "La preuve à l’ère des images de synthèse",
+      "category": "Rencontres",
       "description": "Table ronde sur les moyens de vérifier l’origine d’une image présentée devant un tribunal.",
       "date": "2027-02-04",
       "place": "Paris"
     },
     {
       "title": "Écrire une notice de confidentialité lisible",
+      "category": "Rencontres",
       "description": "Atelier de réécriture à partir de la notice fictive d’une application de santé.",
       "date": "2027-03-16",
       "place": "En ligne"
     },
     {
       "title": "Le droit d’auteur dans les mondes virtuels",
+      "category": "Rencontres",
       "description": "Séminaire autour de la création collective et de la propriété des objets virtuels.",
       "date": "2027-05-13",
       "place": "Rennes"

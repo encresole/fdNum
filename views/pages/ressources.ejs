@@ -1,2 +1,27 @@
-<p>Sélection de démonstration pour consulter les textes français et européens et les dossiers sur la protection des données.</p>
-<% let i=0; for(const [label,href] of [['Légifrance','https://www.legifrance.gouv.fr/'],['EUR-Lex','https://eur-lex.europa.eu/'],['CNIL','https://www.cnil.fr/']]){ %><p id="section-<%= i++ %>"><%- include('../components/link',{label,href,kind:'text'}) %></p><% } %>
+<p><%= books?'Ouvrages et thèses en droit du numérique. Vérifiez les auteurs, les dates et les éditions avant de citer une notice.':'Retrouvez les sources institutionnelles françaises et européennes et les revues spécialisées. Certaines publications nécessitent un abonnement.' %></p>
+<p><%- include('../components/link',{href:books?'/ressources':'/bibliographie',label:books?'Voir la veille juridique':'Explorer la bibliographie',kind:'text'}) %></p>
+<form method="get" action="<%= path %>#selection">
+  <label>Rechercher<input name="q" value="<%= q %>" maxlength="80" placeholder="<%= books?'Auteur, titre, année…':'CNIL, données, règlement…' %>"></label>
+  <label>Collection<select name="kind">
+    <option value="">Toutes les collections</option>
+    <% for(const k of kinds){ %><option <%= k===kind?'selected':'' %>><%= k %></option><% } %>
+  </select></label>
+  <label>Thème<select name="theme">
+    <option value="">Tous les thèmes</option>
+    <% for(const t of themes){ %><option <%= t===theme?'selected':'' %>><%= t %></option><% } %>
+  </select></label>
+  <button class="btn">Rechercher</button>
+  <a href="<%= path %>">Réinitialiser</a>
+</form>
+<h2 id="selection"><%= references.length || 'Aucun' %> résultat<%= references.length>1?'s':'' %></h2>
+<p class="note">Sélection de travail à valider · Liens externes fournis à titre indicatif</p>
+<% for(const r of references){ %>
+  <article class="reference">
+    <small><%= r.kind %> · <%= r.theme %></small>
+    <% if(books){ %><p><%= r.title %></p>
+    <% }else{ %><h3><%= r.title %></h3><p><%= r.detail %></p><% } %>
+    <% if(r.url){ %>
+      <a class="text" href="<%= r.url %>" rel="noreferrer"><%= new URL(r.url).hostname %> ↗</a>
+    <% } %>
+  </article>
+<% } %>
