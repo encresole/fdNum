@@ -1,4 +1,42 @@
-<footer><div class="wrap"><div><strong>FDNum</strong><p>Fédération Nationale du Droit du Numérique</p></div>
-<nav aria-label="Secondaire"><a href="/federation">La Fédération</a><a href="/annuaire">Annuaire</a><a href="/actualites">Actualités</a><a href="/evenements">Événements</a><a href="/ressources">Ressources</a><a href="/contact">Contact et adhésion</a></nav>
-<div><strong>LinkedIn</strong><% if(linkedinUrl){ %><p><a href="<%= linkedinUrl %>">Retrouver la FDNum ↗</a></p><% }else{ %><p>Lien à confirmer</p><% } %></div>
-<small>Prototype FDNum · Contenus de démonstration · <a href="/contact#mentions">Mentions et confidentialité</a></small></div></footer>
+<footer>
+  <div class="signature" aria-hidden="true"><span>FDNum</span></div>
+  <div class="wrap">
+    <nav aria-label="Pied de page">
+      <div>
+        <strong>La Fédération</strong>
+        <a href="/federation">Présentation</a>
+        <a href="/federation#section-1">Missions</a>
+        <a href="/federation#section-2">Axes de recherche</a>
+      </div>
+      <div>
+        <strong>Le réseau</strong>
+        <a href="/annuaire">Annuaire des membres</a>
+        <a href="/federation#section-3">Partenaires</a>
+        <a href="/contact#adhesion">Adhésion</a>
+      </div>
+      <div>
+        <strong>À découvrir</strong>
+        <a href="/actualites">Actualités</a>
+        <a href="/evenements">Événements</a>
+        <a href="/ressources">Ressources</a>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <a href="/contact">Contacter la FDNum</a>
+        <% if(linkedinUrl){ %>
+          <a href="<%= linkedinUrl %>">LinkedIn ↗</a>
+        <% }else{ %>
+          <small>LinkedIn · Lien à confirmer</small>
+        <% } %>
+      </div>
+    </nav>
+    <div class="footer-base">
+      <a href="/">Fédération Nationale du Droit du Numérique</a>
+      <a href="#haut" class="text">Haut de page <%- include('../components/arrow') %></a>
+    </div>
+    <div class="footer-base">
+      <small>Prototype FDNum · Contenus de démonstration</small>
+      <a href="/contact#mentions">Mentions et confidentialité</a>
+    </div>
+  </div>
+</footer>

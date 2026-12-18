@@ -11,6 +11,37 @@
 <section class="wrap block">
 <div class="heading"><h2>Prochains événements</h2><%- include('../components/link',{label:'Tout l’agenda',href:'/evenements',kind:'text'}) %></div>
 <%- include('../components/events') %></section>
-<section class="night"><div class="wrap block split reveal"><div><p class="label">La Fédération</p><h2>Le droit face aux usages numériques</h2></div><div><p>Comment protéger les données personnelles, encadrer les décisions automatisées ou partager une œuvre en ligne ? Explorez ces pistes de recherche et les missions proposées pour la FDNum.</p>
-<%- include('../components/link',{label:'Missions, axes et partenaires',href:'/federation#section-1',kind:'text'}) %></div></div></section>
+<section class="night" id="usages" aria-labelledby="usages-title">
+  <div class="wrap block">
+    <p class="label">La Fédération · Pistes de recherche proposées</p>
+    <h2 id="usages-title">Le droit face aux usages numériques</h2>
+    <div class="topics">
+      <% const questions = [
+        ['Données personnelles', 'Qui peut accéder à mes données de santé une fois qu’elles sont en ligne ?'],
+        ['Intelligence artificielle', 'Comment contester une décision prise par un algorithme ?'],
+        ['Propriété intellectuelle', 'Peut-on partager une œuvre en ligne sans l’accord de son auteur ?']
+      ]; %>
+      <% questions.forEach(([topic, question], i) => { %>
+        <a class="topic reveal" href="/annuaire?topic=<%= encodeURIComponent(topic) %>">
+          <h3><%= question %></h3>
+          <% if (i === 0) { %>
+            <svg class="globe" viewBox="-110 -110 220 220" fill="none" stroke="currentColor" aria-hidden="true">
+              <circle r="100" />
+              <% for(let k=1; k<12; k++){ %>
+                <ellipse rx="<%= 100*Math.sin(k*Math.PI/24) %>" ry="100"/>
+              <% } %>
+              <% for(let k=-11; k<=11; k++){
+                const y=100*Math.sin(k*Math.PI/24);
+                const x=100*Math.cos(k*Math.PI/24); %>
+                <path d="M<%= -x %> <%= y %>h<%= x*2 %>"/>
+              <% } %>
+            </svg>
+          <% } %>
+          <span><%= topic %><%- include('../components/arrow') %></span>
+        </a>
+      <% }) %>
+    </div>
+    <%- include('../components/link',{label:'Missions, axes et partenaires',href:'/federation#section-1',kind:'text'}) %>
+  </div>
+</section>
 <section class="wrap block"><div class="heading"><h2>Annuaire des membres</h2><%- include('../components/link',{label:'Voir l’annuaire',href:'/annuaire',kind:'text'}) %></div><%- include('../components/profiles') %></section>

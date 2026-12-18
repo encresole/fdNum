@@ -161,6 +161,16 @@ async function check(browser, width, height, javaScriptEnabled = true) {
     });
     if (touch || width === 1440) await navigation(page, touch);
     const stories = page.locator('.spotlight button');
+    if (width <= 900) {
+      const first = stories.first();
+      if (touch) await first.tap();
+      else await first.click();
+      assert.equal(await first.getAttribute('aria-expanded'), 'false');
+      assert.equal(await page.locator('.summary:visible').count(), 0);
+      await first.press('Enter');
+      assert.equal(await first.getAttribute('aria-expanded'), 'true');
+      assert.ok(await page.locator('#story-0').isVisible());
+    }
     await stories.nth(1).click();
     assert.equal(await stories.nth(1).getAttribute('aria-expanded'), 'true');
     assert.equal(await page.locator('.cover:visible').count(), width > 900 ? 3 : 1);

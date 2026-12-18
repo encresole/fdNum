@@ -37,7 +37,7 @@ if (section) {
   addEventListener('resize', sync);
   buttons.forEach((button, index) => {
     button.onclick = () => {
-      show(index);
+      show(!desktop.matches && active === index ? -1 : index);
       if (desktop.matches) covers[index].scrollIntoView({ block: 'center' });
     };
   });
