@@ -215,27 +215,43 @@ main::before {
     align-items: center;
     padding: 10px;
   }
-  #mobile[aria-expanded='true'] span {
-    border: none;
-  }
-  #mobile[aria-expanded='true'] span::before,
-  #mobile[aria-expanded='true'] span::after {
-    content: '';
-    display: block;
-    width: 21px;
-    height: 2px;
-    background: var(--ink);
-    rotate: 45deg;
-    translate: 0 4px;
-  }
-  #mobile[aria-expanded='true'] span::after {
-    rotate: -45deg;
-    translate: 0 2px;
-  }
   #mobile span {
-    width: 21px;
-    height: 10px;
-    border-block: 2px solid;
+    position: relative;
+    width: 24px;
+    height: 20px;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 9px 0;
+      background: currentColor;
+      border-radius: 2px;
+      translate: 0 -5px;
+      rotate: 0deg;
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition:
+          rotate 300ms ease-in-out,
+          translate 210ms ease-out 225ms;
+      }
+    }
+
+    &::after {
+      translate: 0 5px;
+    }
+  }
+  #mobile[aria-expanded='true'] span {
+    &::before,
+    &::after {
+      translate: 0 0;
+      rotate: 45deg;
+      transition-delay: 135ms, 0ms;
+    }
+
+    &::after {
+      rotate: -45deg;
+    }
   }
   .enhanced #primary {
     position: absolute;
@@ -250,17 +266,19 @@ main::before {
     padding: 14px 5% 28px;
     visibility: hidden;
     opacity: 0;
+    pointer-events: none;
+    translate: 0 -10px;
     transition:
       opacity var(--speed),
-      visibility var(--speed);
-  }
-  .enhanced #mobile[aria-expanded='false'] + #primary {
-    transition: none;
+      translate 320ms ease-out,
+      visibility 0s var(--speed);
   }
   .enhanced #mobile[aria-expanded='true'] + #primary {
     visibility: visible;
     opacity: 1;
-    transition-property: opacity;
+    pointer-events: auto;
+    translate: 0 0;
+    transition-delay: 0s;
   }
   .entry {
     display: block;
@@ -268,6 +286,109 @@ main::before {
   }
   .entry > a:not(.btn) {
     display: inline-block;
+  }
+  .enhanced .entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 56px;
+    align-items: stretch;
+    row-gap: 4px;
+    margin-bottom: 4px;
+
+    > a:not(.btn) {
+      font: 700 1rem var(--display);
+      letter-spacing: -0.025em;
+
+      &::after {
+        display: none;
+      }
+    }
+
+    &.active > a:not(.btn) {
+      background: var(--wash);
+      box-shadow: inset 3px 0 var(--gold);
+    }
+
+    > .btn {
+      min-height: 52px;
+      margin-top: 8px;
+      border-radius: 12px;
+      justify-content: space-between;
+      padding-inline: 16px;
+    }
+
+    > a:not(.btn),
+    > .trigger {
+      display: flex;
+      align-items: center;
+      min-height: 56px;
+      margin: 0;
+      padding: 0 12px;
+    }
+
+    > a:not(.fallback),
+    .panel {
+      grid-column: 1 / -1;
+    }
+
+    > .trigger {
+      justify-content: center;
+      isolation: isolate;
+      border-radius: 0;
+
+      &::before,
+      &::after {
+        pointer-events: none;
+      }
+
+      span {
+        display: none;
+      }
+
+      &::after {
+        inset: 8px;
+        height: auto;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+        background: linear-gradient(var(--paper), var(--wash));
+        z-index: -1;
+        transform: none;
+        transform-origin: center;
+        transition: transform var(--speed), border-color var(--speed);
+      }
+
+      &::before {
+        margin: 0 0 4px;
+        width: 8px;
+        height: 8px;
+        border-width: 0 2px 2px 0;
+        transition: rotate var(--speed), margin var(--speed);
+      }
+
+      &:hover::after {
+        border-color: var(--gold);
+      }
+
+      &:active::after {
+        transform: scale(0.92);
+      }
+
+      &[aria-expanded='true'] {
+        color: var(--navy);
+
+        &::before {
+          margin: 4px 0 0;
+        }
+
+        &::after {
+          background: var(--gold);
+          border-color: var(--gold);
+        }
+      }
+    }
+
+    &:has(> a:hover, > .trigger:hover) > a:not(.btn) {
+      background-color: var(--wash);
+    }
   }
   .panel {
     position: static;
@@ -281,10 +402,30 @@ main::before {
   .panel .wrap {
     display: flex;
     flex-direction: column;
-    padding: 12px 0 22px;
+    width: 100%;
+    gap: 6px;
+    padding: 0 8px 14px 12px;
   }
   .panel a {
-    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 46px;
+    font: 400 1rem var(--body);
+    background: var(--wash);
+    border-color: transparent;
+    border-radius: 10px;
+
+    &::after {
+      content: '';
+      width: 7px;
+      height: 7px;
+      flex: none;
+      border: solid currentColor;
+      border-width: 1.5px 1.5px 0 0;
+      rotate: 45deg;
+    }
   }
   .panel .label {
     display: none;

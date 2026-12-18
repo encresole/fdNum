@@ -70,6 +70,23 @@ async function navigation(page, touch) {
     await expanded(false);
     await mobile.tap();
     assert.equal(await mobile.getAttribute('aria-expanded'), 'false');
+    await mobile.tap();
+    const arrow = page.locator('[aria-controls="menu-recherche"]');
+    const link = page.locator('.fallback[href="/recherche"]');
+    assert.equal(await arrow.innerText(), '');
+    const box = await arrow.boundingBox();
+    const label = await link.boundingBox();
+    assert.ok(box.width >= 56 && box.height >= 56);
+    assert.ok(label.x + label.width <= box.x);
+    await arrow.tap({ position: { x: 2, y: 3 } });
+    assert.equal(await arrow.getAttribute('aria-expanded'), 'true');
+    await trigger.tap();
+    await expanded(true);
+    assert.equal(await arrow.getAttribute('aria-expanded'), 'false');
+    await trigger.tap();
+    await link.tap({ position: { x: Math.floor(label.width) - 2, y: 24 } });
+    await page.waitForURL('**/recherche');
+    await visit(page, '/');
     return;
   }
   await trigger.hover();
