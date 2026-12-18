@@ -1,0 +1,24 @@
+# Assistants IA locaux
+/.claude/
+/.codex/
+/claude/
+/codex/
+
+# Variables d’environnement
+.env
+.env.*
+!.env.example
+
+# Dépendances et fichiers générés du site
+node_modules/
+/dist/
+/build/
+/.next/
+/.nuxt/
+/.output/
+/coverage/
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
