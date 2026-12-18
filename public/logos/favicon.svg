@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="929 593.5 139 139"><defs></defs><path transform="matrix(1,0,0,-1,944.2572,594.32546)" stroke-width=".25" stroke-linecap="round" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#102A4C" d="M0 0C-7.93 0-14.358-6.428-14.358-14.358"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="929 593.5 139 139">
+<rect x="929.9" y="594.325" width="136.91" height="136.91" rx="14.358" fill="#FFFFFF"/>
+<path transform="matrix(1,0,0,-1,944.2572,594.32546)" stroke-width=".25" stroke-linecap="round" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#102A4C" d="M0 0C-7.93 0-14.358-6.428-14.358-14.358"/>
 <path transform="matrix(1,0,0,-1,1052.454,594.32546)" stroke-width=".25" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#102A4C" d="M0 0H-97.372"/>
 <path transform="matrix(1,0,0,-1,929.8989,608.6836)" stroke-width=".25" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#102A4C" d="M0 0V-108.197"/>
 <path transform="matrix(1,0,0,-1,1066.8123,608.6837)" stroke-width=".25" stroke-linecap="round" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#102A4C" d="M0 0C0 7.93-6.428 14.358-14.358 14.358"/>

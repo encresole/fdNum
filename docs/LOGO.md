@@ -12,7 +12,7 @@ Le fichier de `docs/` était vide lors de l’analyse. L’extraction utilise la
 La planche de docs est désormais complète, empreinte vérifiée. Le graphiste a utilisé #0A2540 et #C3903F et deux symboles JPEG sur blanc. À la demande du porteur du projet, la variante web utilise le bleu nuit #102A4C et le beige doré #CDA887 du cahier des charges, comme le site.
 
 - public/logos/fdnum.svg conserve le rapport 371 × 106, les lettres vectorielles de la déclinaison horizontale et leurs découpes, désormais transparentes.
-- public/logos/favicon.svg conserve le cadre carré de la planche.
+- public/logos/favicon.svg conserve le cadre carré de la planche avec un fond blanc dans les coins arrondis pour rester lisible sur les onglets sombres.
 - Les deux utilisent le même tracé reconstitué du fronton, des colonnes et des pixels. Aucun JPEG ni fond opaque. Garder un support clair pour la lisibilité du bleu nuit.
 
 Cette adaptation reste à faire valider par la Fédération. Les tracés du symbole sont une approximation des images de la planche et pourront être remplacés par les sources du graphiste.
