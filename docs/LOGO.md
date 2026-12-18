@@ -7,11 +7,12 @@ Le fichier de `docs/` était vide lors de l’analyse. L’extraction utilise la
 - Taille de la copie exploitable en octets — 211126
 - SHA-256 — `1536B74BE7BC234044407F9860338C9C196484AF6282ABCFDF2FE727C781BD96`
 
-## Extraction et limites
+## Variante web du prototype
 
-MuPDF a exporté la page avec les lettres en tracés. Les deux SVG conservent uniquement les éléments de leur déclinaison, leurs masques de découpe et leurs transformations. Les rendus ont été contrôlés visuellement sur blanc.
+La planche de docs est désormais complète, empreinte vérifiée. Le graphiste a utilisé #0A2540 et #C3903F et deux symboles JPEG sur blanc. À la demande du porteur du projet, la variante web utilise le bleu nuit #102A4C et le beige doré #CDA887 du cahier des charges, comme le site.
 
-- `public/logos/fdnum.svg` reprend la déclinaison HORIZONTALE en bas à gauche. Rapport 371 × 106, lettrage vectoriel, symbole JPEG intégré de 204 × 154 pixels.
-- `public/logos/favicon.svg` reprend la déclinaison FAVICON en bas à droite. Cadre carré vectoriel et symbole JPEG intégré de 155 × 120 pixels.
+- public/logos/fdnum.svg conserve le rapport 371 × 106, les lettres vectorielles de la déclinaison horizontale et leurs découpes, désormais transparentes.
+- public/logos/favicon.svg conserve le cadre carré de la planche.
+- Les deux utilisent le même tracé reconstitué du fronton, des colonnes et des pixels. Aucun JPEG ni fond opaque. Garder un support clair pour la lisibilité du bleu nuit.
 
-Le lettrage exporté utilise #0A2540 et #C3903F. Conserver ces couleurs dans le logo et utiliser la palette du cahier des charges pour l’interface. Préférer un fond blanc et conserver les proportions. Pour un agrandissement important ou un fond sombre, demander au graphiste les tracés originaux du symbole et une déclinaison adaptée.
+Cette adaptation reste à faire valider par la Fédération. Les tracés du symbole sont une approximation des images de la planche et pourront être remplacés par les sources du graphiste.

@@ -123,6 +123,7 @@ async function directory(page) {
 async function check(browser, width, height, javaScriptEnabled = true) {
   const touch = width === 390;
   const page = await browser.newPage({
+    colorScheme: 'dark',
     baseURL: origin,
     viewport: { width, height },
     isMobile: touch,
@@ -160,6 +161,14 @@ async function check(browser, width, height, javaScriptEnabled = true) {
       animations: 'disabled',
     });
     if (touch || width === 1440) await navigation(page, touch);
+    const toggle = page.locator('#theme');
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+    await toggle.click();
+    await page.reload();
+    assert.equal(await toggle.getAttribute('aria-pressed'), 'true');
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+    await toggle.press('Enter');
+    assert.equal(await toggle.getAttribute('aria-pressed'), 'false');
     const stories = page.locator('.spotlight button');
     if (width <= 900) {
       const first = stories.first();

@@ -16,6 +16,7 @@ $duration: 240ms;
 }
 :root {
   --ink: #{$ink};
+  --navy: #{$ink};
   --gold: #{$gold};
   --line: #{$line};
   --paper: white;
@@ -28,6 +29,25 @@ $duration: 240ms;
   --display: montserrat, -apple-system, 'Segoe UI', sans-serif;
   --body: lato, -apple-system, 'Segoe UI', sans-serif;
 }
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #091829;
+  --ink: #edf3fa;
+  --line: #33475e;
+  --wash: #14283f;
+
+  .brand img {
+    filter: brightness(0) invert(1);
+  }
+
+  .btn:not(.outline):hover {
+    background: var(--gold);
+  }
+
+  .profile:hover span {
+    color: var(--navy);
+  }
+}
 * {
   box-sizing: border-box;
 }
@@ -35,6 +55,7 @@ html {
   scroll-padding-top: 110px;
 }
 body {
+  background: var(--paper);
   margin: 0;
   color: var(--ink);
   font: 1.125rem/1.55 var(--body);
@@ -59,7 +80,7 @@ button {
 :focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 4px;
-  box-shadow: 0 0 0 4px white;
+  box-shadow: 0 0 0 4px var(--paper);
 }
 .wrap {
   width: min(86%, 1344px);
@@ -111,7 +132,7 @@ p {
   min-height: 54px;
   border-radius: var(--radius);
   background: var(--ink);
-  color: white;
+  color: var(--paper);
   border: 1px solid var(--ink);
 }
 .btn.small {
@@ -123,7 +144,7 @@ p {
 }
 .outline {
   color: var(--ink);
-  background: white;
+  background: var(--paper);
   gap: 10px;
 }
 .outline:hover {
@@ -172,7 +193,7 @@ footer a:hover,
   font-size: clamp(1.08rem, 1.48vw, 1.38rem);
   max-width: 43ch;
   margin: 1.25em 0 1.65em;
-  color: #{rgba($ink, 0.85)};
+  color: color-mix(in srgb, var(--ink) 85%, transparent);
 }
 .actions,
 .heading {
@@ -276,7 +297,7 @@ small {
 }
 .night,
 footer {
-  background: var(--ink);
+  background: var(--navy);
   color: white;
 }
 .night .label,
@@ -286,8 +307,13 @@ footer strong {
 }
 .night {
   border-radius: clamp(18px, 3vw, 48px);
-  .label { margin-top: 0; }
-  h2 { max-width: 22ch; text-wrap: balance; }
+  .label {
+    margin-top: 0;
+  }
+  h2 {
+    max-width: 22ch;
+    text-wrap: balance;
+  }
 }
 .topics {
   display: grid;
@@ -305,13 +331,21 @@ footer strong {
   border-radius: calc(2 * var(--radius));
   padding: clamp(22px, 2.5vw, 40px);
   background: #ffffff10;
-  &:hover, &:focus-visible { background: #ffffff1c; }
-  &:first-child { grid-row: span 2; background: #ffffff18; }
+  &:hover,
+  &:focus-visible {
+    background: #ffffff1c;
+  }
+  &:first-child {
+    grid-row: span 2;
+    background: #ffffff18;
+  }
   h3 {
     font: 400 clamp(1.45rem, 2.1vw, 2.2rem)/1.13 var(--body);
     text-wrap: pretty;
   }
-  &:first-child h3 { font-size: clamp(1.85rem, 3.1vw, 3.2rem); }
+  &:first-child h3 {
+    font-size: clamp(1.85rem, 3.1vw, 3.2rem);
+  }
   span {
     display: flex;
     justify-content: space-between;
@@ -321,7 +355,10 @@ footer strong {
     font-weight: bold;
     font-size: 1rem;
   }
-  span svg { rotate: -45deg; flex: none; }
+  span svg {
+    rotate: -45deg;
+    flex: none;
+  }
   .globe {
     position: absolute;
     width: 77%;
@@ -330,18 +367,24 @@ footer strong {
     mask-image: radial-gradient(ellipse at 36% 24%, black 15%, transparent 65%);
     rotate: -26deg;
     stroke-width: 1;
-    stroke-dasharray: .15 2.4;
+    stroke-dasharray: 0.15 2.4;
     stroke-linecap: round;
-    opacity: .44;
-    transition: rotate .8s ease;
+    opacity: 0.44;
+    transition: rotate 0.8s ease;
   }
   @media (prefers-reduced-motion: no-preference) {
-    &:is(:hover, :focus-visible) .globe { rotate: -12deg; }
+    &:is(:hover, :focus-visible) .globe {
+      rotate: -12deg;
+    }
   }
 }
 @media (max-width: 740px) {
-  .topics { grid-template-columns: 1fr; }
-  .topic:first-child { gap: 130px; }
+  .topics {
+    grid-template-columns: 1fr;
+  }
+  .topic:first-child {
+    gap: 130px;
+  }
 }
 .profile span {
   background: var(--wash);
@@ -388,7 +431,7 @@ select {
   width: 100%;
   margin-top: 6px;
   padding: 12px;
-  background: white;
+  background: var(--paper);
   border: 1px solid var(--ink);
   border-radius: var(--radius);
   height: 54px;

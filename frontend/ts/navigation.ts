@@ -1,7 +1,7 @@
 const header = document.querySelector<HTMLElement>('.site-header')!;
 const toggle = header.querySelector<HTMLButtonElement>('#mobile')!;
 const triggers = header.querySelectorAll<HTMLButtonElement>('.trigger');
-const narrow = matchMedia('(max-width: 1000px)');
+const narrow = matchMedia('(max-width: 1150px)');
 let timer: number;
 function panel(active?: HTMLButtonElement) {
   clearTimeout(timer);

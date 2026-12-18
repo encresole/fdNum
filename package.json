@@ -5,7 +5,7 @@
   "main": "dist/server.js",
   "scripts": {
     "test": "npm run build && node --test tests/*.test.cjs",
-    "build": "tsc && tsc -p frontend && sass --no-source-map --style=compressed frontend/scss/main.scss public/css/main.css",
+    "build": "tsc && tsc -p frontend && sass --no-source-map --style=expanded frontend/scss/main.scss public/css/main.css",
     "start": "node --env-file-if-exists=.env dist/server.js",
     "dev": "npm run build && npm start"
   },

@@ -2,7 +2,7 @@
 <defs>
 <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="currentColor" stroke="none"/></pattern>
 <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4 4 0" stroke-width=".8"/></pattern>
-<g id="pillar" fill="white" stroke-width="1.6">
+<g id="pillar" fill="var(--paper)" stroke-width="1.6">
 <path d="M-14 61H14L18 221H-18Z"/>
 <path d="M-10 65-13 218M-5 65-7 218M0 65V218M5 65 7 218M10 65 13 218"/>
 <path fill="currentColor" d="M11 61H15L19 221H13ZM-21 49H21L15 63H-15Z"/>
@@ -19,12 +19,12 @@
 </g>
 <g stroke="var(--gold)" stroke-width="1.5">
 <path d="M40 380H69L163 286M71 331H23M310 140V76L350 36H416M360 168V97L400 57H473L503 27M440 314 594 160H689M490 326 622 194H663M530 334H650L696 288M496 464V497L541 542H629M244 455 164 535H90M214 535 290 459M331 444 275 500H261L207 554H136"/>
-<% for(const [x,y] of [[40,380],[23,331],[416,36],[503,27],[689,160],[663,194],[696,288],[629,542],[90,535],[214,535],[136,554]]){ %><circle cx="<%= x %>" cy="<%= y %>" r="4" fill="white"/><% } %>
+<% for(const [x,y] of [[40,380],[23,331],[416,36],[503,27],[689,160],[663,194],[696,288],[629,542],[90,535],[214,535],[136,554]]){ %><circle cx="<%= x %>" cy="<%= y %>" r="4" fill="var(--paper)"/><% } %>
 </g>
-<g mask="url(#break)" stroke-width="2" fill="white" stroke-linejoin="round">
+<g mask="url(#break)" stroke-width="2" fill="var(--paper)" stroke-linejoin="round">
 <g transform="matrix(1 .39 0 1 430 143)">
 <path d="M0 -1H197V233H0Z" fill="currentColor"/>
-<path d="M0 40H200V230H0Z" fill="url(#hatch)" stroke="white" opacity=".24"/>
+<path d="M0 40H200V230H0Z" fill="url(#hatch)" stroke="var(--paper)" opacity=".24"/>
 <% for(let i=0;i<5;i++){ %><use href="#pillar" x="<%= 12+i*43 %>"/><% } %>
 <path d="M0 4H206V14H0ZM0 20H199V37H0ZM0 40H201V46H0ZM0 231H206V240H0ZM0 243H212V252H0ZM0 255H218V265H0Z"/>
 <path d="M0 22H196V36H0Z" fill="url(#hatch)"/>
@@ -32,7 +32,7 @@
 <g transform="matrix(1 -.22 0 1 100 216)">
 <path d="M0 0 165 -99 330 0V238H0Z"/>
 <path fill="currentColor" d="M10 45H320V230H10Z"/>
-<% for(let i=0;i<5;i++){ %><path fill="url(#grid)" d="M<%= 44+i*54 %> 105h28v125h-28z" stroke="white" opacity=".55"/><% } %>
+<% for(let i=0;i<5;i++){ %><path fill="url(#grid)" d="M<%= 44+i*54 %> 105h28v125h-28z" stroke="var(--paper)" opacity=".55"/><% } %>
 <% for(let i=0;i<6;i++){ %><use href="#pillar" x="<%= 30+i*54 %>"/><% } %>
 <path d="M-5 231H335V241H-5ZM-12 243H342V253H-12ZM-20 255H350V266H-20Z"/>
 <path fill="currentColor" d="M-5 238H335V242H-5ZM-12 250H342V254H-12ZM-20 263H350V268H-20Z"/>

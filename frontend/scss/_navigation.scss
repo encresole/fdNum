@@ -1,8 +1,24 @@
+#theme {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  line-height: 0;
+  &:hover {
+    background: var(--wash);
+  }
+  &[aria-pressed='true'] .moon,
+  &[aria-pressed='false'] .sun {
+    display: none;
+  }
+}
+.brand {
+  margin-right: auto;
+}
 .skip {
   position: fixed;
   top: -100px;
   left: 8px;
-  background: white;
+  background: var(--paper);
   padding: 10px;
   z-index: 11;
 }
@@ -13,7 +29,7 @@
   position: sticky;
   top: 0;
   z-index: 10;
-  background: #ffffffdf;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
   backdrop-filter: saturate(170%) blur(20px);
   border-bottom: 1px solid var(--line);
   transition: background var(--speed);
@@ -35,13 +51,14 @@
   height: auto;
 }
 .scrolled {
-  background: #fffffff5;
+  background: color-mix(in srgb, var(--paper) 96%, transparent);
   box-shadow: var(--shadow);
 }
 .scrolled .bar {
   height: 74px;
 }
 #primary {
+  margin-right: 1vw;
   gap: clamp(16px, 2.3vw, 40px);
   font-size: clamp(0.91rem, 1.12vw, 1.04rem);
   font-weight: bold;
@@ -126,7 +143,7 @@ main::before {
   top: 100%;
   left: 0;
   right: 0;
-  background: white;
+  background: var(--paper);
   box-shadow: var(--shadow);
   visibility: hidden;
   pointer-events: none;
@@ -166,7 +183,7 @@ main::before {
 .trigger[aria-expanded='true'] ~ .panel .wrap {
   transform: none;
 }
-@media (max-width: 1000px) {
+@media (max-width: 1150px) {
   .bar,
   .scrolled .bar {
     height: auto;
@@ -215,7 +232,7 @@ main::before {
     top: 100%;
     left: 0;
     right: 0;
-    background: white;
+    background: var(--paper);
     max-height: 80dvh;
     overflow: auto;
     box-shadow: var(--shadow);

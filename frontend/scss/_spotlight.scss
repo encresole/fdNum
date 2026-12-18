@@ -1,12 +1,20 @@
 .spotlight {
-  .covers:empty { display: none; }
-  h2 { margin-bottom: var(--gap); }
+  .covers:empty {
+    display: none;
+  }
+  h2 {
+    margin-bottom: var(--gap);
+  }
   article {
     border-block-start: 1px solid var(--line);
     padding-block: 20px;
   }
-  article:last-of-type { border-bottom: 1px solid var(--line); }
-  .stories > a { margin-top: 24px; }
+  article:last-of-type {
+    border-bottom: 1px solid var(--line);
+  }
+  .stories > a {
+    margin-top: 24px;
+  }
   button {
     display: none;
     width: 100%;
@@ -17,22 +25,37 @@
     gap: 20px;
     letter-spacing: inherit;
     transition: color var(--speed);
-    &::after { content: '+'; font-size: 1.4rem; }
-    &[aria-expanded='true']::after { content: '−'; }
-    &[aria-expanded='false']:not(:hover) { color: #102a4cbc; }
+    &::after {
+      content: '+';
+      font-size: 1.4rem;
+    }
+    &[aria-expanded='true']::after {
+      content: '−';
+    }
+    &[aria-expanded='false']:not(:hover) {
+      color: color-mix(in srgb, var(--ink) 76%, transparent);
+    }
   }
-  &.interactive button { display: flex; }
+  &.interactive button {
+    display: flex;
+  }
   .summary {
-    p { margin: 12px 0; }
-    small { display: block; }
-    a { margin-top: 12px; }
+    p {
+      margin: 12px 0;
+    }
+    small {
+      display: block;
+    }
+    a {
+      margin-top: 12px;
+    }
   }
   .cover {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     overflow: hidden;
-    background: var(--ink);
+    background: var(--navy);
     border-radius: calc(2 * var(--radius));
     margin-top: 20px;
     color: white;
@@ -40,9 +63,12 @@
       padding: var(--gap);
       font-size: clamp(1.4rem, 2.6vw, 2.6rem);
       line-height: 1.15;
-      letter-spacing: -.04em;
+      letter-spacing: -0.04em;
     }
-    img { width: 100%; height: auto; }
+    img {
+      width: 100%;
+      height: auto;
+    }
     span {
       padding: 18px var(--gap);
       text-align: right;
@@ -70,11 +96,19 @@
       margin: 0;
       box-shadow: var(--shadow);
       transition: opacity var(--speed);
-      &:not(.current) { opacity: .8; }
-      img { min-height: 0; object-fit: cover; }
+      &:not(.current) {
+        opacity: 0.8;
+      }
+      img {
+        min-height: 0;
+        object-fit: cover;
+      }
     }
   }
   @media (prefers-reduced-motion: no-preference) {
-    .summary, .current img { animation: enter .32s backwards; }
+    .summary,
+    .current img {
+      animation: enter 0.32s backwards;
+    }
   }
 }

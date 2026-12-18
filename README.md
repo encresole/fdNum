@@ -2,7 +2,67 @@
 
 Prototype de stage L3 pour la Fédération Nationale du Droit du Numérique. [Voir l’accueil](docs/captures/1440.png) · [Version mobile](docs/captures/390.png).
 
-## Démarrage
+Le site s’ouvre en mode clair, même si le système utilise le mode sombre. Le bouton lune/soleil mémorise le choix dans le navigateur.
+
+## Mettre à jour le site
+
+### 1. Windows — tester et envoyer sur GitHub
+
+Dans PowerShell, depuis le compte de développement sur la branche `main`. Vérifier les fichiers listés avant de valider. Ne jamais ajouter de secret, de jeton Cloudflare ou de fichier `.env`.
+
+```powershell
+Set-Location "$HOME\Projets\fdNum" -ErrorAction Stop
+git status --short --branch
+npm test
+if ($LASTEXITCODE -ne 0) { throw "Échec des tests" }
+git add -- README.md docs frontend public src views tests data package.json package-lock.json Dockerfile compose.yaml tsconfig.json .dockerignore .gitignore .env.example
+git diff --cached --stat
+```
+
+Après vérification, adapter le message du commit.
+
+```powershell
+git commit -m "Mise à jour du site FDNum"
+if ($LASTEXITCODE -ne 0) { throw "Commit non créé" }
+git push origin main
+```
+
+### 2. Ubuntu — déployer depuis GitHub
+
+Une fois le push réussi, copier ce bloc dans le terminal SSH du serveur, connecté avec le compte propriétaire du dépôt. Si les changements sont déjà sur GitHub, commencer ici.
+
+```bash
+cd ~/Projets/fdNum &&
+git pull --ff-only origin main &&
+sudo docker compose up -d --build --wait &&
+sudo docker compose ps &&
+curl -fsS "http://127.0.0.1:3131/health"
+```
+
+Résultat attendu : `healthy` et `{"status":"ok"}`. Le port 3131 correspond à cette installation. Adapter la commande si `PORT` change. Le fichier `.env` du serveur est conservé. Le connecteur Cloudflare tourne séparément et ne nécessite aucun redémarrage pour une mise à jour du site.
+
+### 3. Vérifier le site public depuis Windows
+
+```powershell
+curl.exe -fsS https://fdnum.encresole.dev/health
+Start-Process "https://fdnum.encresole.dev/"
+```
+
+Recharger avec Ctrl + F5 si une ancienne version reste visible.
+
+### Diagnostic sur Ubuntu
+
+```bash
+cd ~/Projets/fdNum
+git status --short --branch
+sudo docker compose ps
+sudo docker compose logs --tail 50 web
+sudo docker logs --tail 20 cloudflared-fdnum
+```
+
+Si Git refuse la mise à jour, examiner les changements locaux avant de continuer. Si la vérification locale réussit mais que le site public reste indisponible, contrôler le tunnel et le DNS. Masquer les identifiants avant tout partage de journaux.
+
+## Démarrage en local
 
 Depuis la racine avec Node 24 et npm, lancer `npm ci`, puis `npm run dev`. Ouvrir http://localhost:3000. Pour modifier la configuration, copier .env.example en .env avant le lancement. Le prototype fonctionne sans compte externe.
 
