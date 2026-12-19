@@ -1,6 +1,8 @@
 # FDNum
 
-Prototype de stage L3 pour la Fédération Nationale du Droit du Numérique. [Voir l’accueil](docs/captures/1440.png) · [Version mobile](docs/captures/390.png).
+[Voir le site](https://fdnum.encresole.dev/) · [Dépôt GitHub](https://github.com/encresole/fdNum)
+
+Prototype de stage L3 pour la Fédération Nationale du Droit du Numérique. [Lire le compte rendu fonctionnel et technique](docs/COMPTE_RENDU.md).
 
 Le site s’ouvre en mode clair, même si le système utilise le mode sombre. Le bouton lune/soleil mémorise le choix dans le navigateur.
 

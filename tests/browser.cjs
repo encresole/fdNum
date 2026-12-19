@@ -177,7 +177,7 @@ async function check(browser, width, height, javaScriptEnabled = true) {
       );
     }
     await page.screenshot({
-      path: 'docs/captures/' + width + '.png',
+      path: 'build/captures/' + width + '.png',
       animations: 'disabled',
     });
     if (touch || width === 1440) await navigation(page, touch);

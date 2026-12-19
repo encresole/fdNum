@@ -14,5 +14,5 @@ Aucune liste de personnes, catégorie de membres, mission détaillée, statistiq
 La note de relance présente la FDNum comme une association créée en 2020 sous le régime de la loi de 1901. Le site devient un outil de mise en relation scientifique et pédagogique. Les deux classeurs fournissent des recensements provisoires de chercheurs et de cursus. Le document de veille fournit des sources et une bibliographie. Voir [DONNEES.md](DONNEES.md).
 
 La gouvernance, les coopérations, le concours et les groupes interuniversitaires restent des propositions. La note ne donne pas mandat de changer de domaine, de déployer un CMS ou de publier les coordonnées recensées. Le contact institutionnel, les conditions d’adhésion et les annonces officielles restent à fournir.
-## Décisions provisoires
-Membres fictifs et contenus éditoriaux signalés, aucun envoi. Inspection Playwright des pages de Docker et Apple à 1440 × 900 : chez Docker accroche latérale, particules, contraste de sections et actualités regroupées ; chez Apple navigation fine par familles, visuel central isolé, titres serrés et action courte. Retenir la composition dissymétrique, une navigation extensible légère et un dessin architectural original.
+
+Le [compte rendu du site](COMPTE_RENDU.md) distingue les fonctionnalités disponibles, les données de démonstration et les décisions restantes.
